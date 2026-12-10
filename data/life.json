@@ -1,0 +1,8590 @@
+{
+  "updated": "2026-12-10",
+  "aliases": {
+    "泡水米": "泡水的米",
+    "白飯": "飯",
+    "小麥粉": "麵粉",
+    "壯壯蘑菇汁": "壯壯蘑菇汁液",
+    "蒸蛤蠣": "蒸蛤蜊",
+    "碗豆": "豌豆",
+    "絕招密藥": "絕招秘藥",
+    "淨淨蘑菇胞子": "淨淨蘑菇孢子"
+  },
+  "recipes": [
+    {
+      "id": "r1",
+      "name": "鐵錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 1,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "礦石",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r2",
+      "name": "鐵錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 1,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "鐵礦石",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r3",
+      "name": "鋼錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 16,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "煤炭",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r4",
+      "name": "合金鋼錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 3
+        },
+        {
+          "name": "銅礦石",
+          "qty": 15
+        },
+        {
+          "name": "煤炭",
+          "qty": 8
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r5",
+      "name": "焦油",
+      "group": "金屬加工",
+      "out": 5,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "原木",
+          "qty": 50
+        },
+        {
+          "name": "黏土",
+          "qty": 25
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r6",
+      "name": "特殊鋼錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 600,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "合金鋼錠",
+          "qty": 4
+        },
+        {
+          "name": "白銅礦石",
+          "qty": 20
+        },
+        {
+          "name": "煤炭",
+          "qty": 12
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r7",
+      "name": "銀合金錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 600,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "特殊鋼錠",
+          "qty": 4
+        },
+        {
+          "name": "銀礦石",
+          "qty": 20
+        },
+        {
+          "name": "煤炭",
+          "qty": 16
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r8",
+      "name": "隕鐵錠",
+      "group": "金屬加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 600,
+      "station": "金屬加工設備",
+      "materials": [
+        {
+          "name": "銀合金錠",
+          "qty": 5
+        },
+        {
+          "name": "隕鐵礦石",
+          "qty": 20
+        },
+        {
+          "name": "煤炭",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r9",
+      "name": "木材",
+      "group": "木材加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 1.5,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "原木",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r10",
+      "name": "木材+",
+      "group": "木材加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 18,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 3
+        },
+        {
+          "name": "樹液",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r11",
+      "name": "高級木材",
+      "group": "木材加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "木材+",
+          "qty": 3
+        },
+        {
+          "name": "高級原木",
+          "qty": 15
+        },
+        {
+          "name": "樹液",
+          "qty": 8
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r12",
+      "name": "高級木材+",
+      "group": "木材加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 600,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "高級木材",
+          "qty": 4
+        },
+        {
+          "name": "高級原木+",
+          "qty": 20
+        },
+        {
+          "name": "樹液",
+          "qty": 12
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r13",
+      "name": "柔軟木材",
+      "group": "木材加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 480,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "高級木材+",
+          "qty": 15
+        },
+        {
+          "name": "柔軟原木+",
+          "qty": 30
+        },
+        {
+          "name": "樹液",
+          "qty": 30
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r14",
+      "name": "堅硬木材",
+      "group": "木材加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 480,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "高級木材+",
+          "qty": 15
+        },
+        {
+          "name": "堅硬原木+",
+          "qty": 30
+        },
+        {
+          "name": "樹液",
+          "qty": 30
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r15",
+      "name": "最高級木材",
+      "group": "木材加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 600,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "高級木材+",
+          "qty": 5
+        },
+        {
+          "name": "最高級原木",
+          "qty": 20
+        },
+        {
+          "name": "樹液",
+          "qty": 16
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r16",
+      "name": "最高級木材+",
+      "group": "木材加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 600,
+      "station": "木材加工設備",
+      "materials": [
+        {
+          "name": "最高級木材",
+          "qty": 5
+        },
+        {
+          "name": "最高級原木+",
+          "qty": 20
+        },
+        {
+          "name": "樹液",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r17",
+      "name": "皮革",
+      "group": "皮革加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 1,
+      "station": "皮革加工設備",
+      "materials": [
+        {
+          "name": "生皮",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r18",
+      "name": "皮革+",
+      "group": "皮革加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 16,
+      "station": "皮革加工設備",
+      "materials": [
+        {
+          "name": "皮革",
+          "qty": 3
+        },
+        {
+          "name": "單寧粉末",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r19",
+      "name": "高級皮革",
+      "group": "皮革加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "皮革加工設備",
+      "materials": [
+        {
+          "name": "皮革+",
+          "qty": 3
+        },
+        {
+          "name": "高級生皮",
+          "qty": 15
+        },
+        {
+          "name": "單寧粉末",
+          "qty": 8
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r20",
+      "name": "高級皮革+",
+      "group": "皮革加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 600,
+      "station": "皮革加工設備",
+      "materials": [
+        {
+          "name": "高級皮革",
+          "qty": 4
+        },
+        {
+          "name": "高級生皮+",
+          "qty": 20
+        },
+        {
+          "name": "單寧粉末",
+          "qty": 12
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r21",
+      "name": "最高級皮革",
+      "group": "皮革加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 600,
+      "station": "皮革加工設備",
+      "materials": [
+        {
+          "name": "高級皮革+",
+          "qty": 5
+        },
+        {
+          "name": "最高級生皮",
+          "qty": 20
+        },
+        {
+          "name": "單寧粉末",
+          "qty": 16
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r22",
+      "name": "最高級皮革+",
+      "group": "皮革加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 600,
+      "station": "皮革加工設備",
+      "materials": [
+        {
+          "name": "最高級皮革",
+          "qty": 5
+        },
+        {
+          "name": "最高級生皮+",
+          "qty": 20
+        },
+        {
+          "name": "單寧粉末",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r23",
+      "name": "布料",
+      "group": "布料加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 1.5,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "羊毛",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r24",
+      "name": "絲綢",
+      "group": "布料加工",
+      "out": 2,
+      "level": 1,
+      "skill": null,
+      "minutes": 3,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "蜘蛛網",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r25",
+      "name": "布料+",
+      "group": "布料加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 18,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 3
+        },
+        {
+          "name": "羊毛",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r26",
+      "name": "高級布料",
+      "group": "布料加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "布料+",
+          "qty": 3
+        },
+        {
+          "name": "高級羊毛",
+          "qty": 15
+        },
+        {
+          "name": "羊毛",
+          "qty": 8
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r27",
+      "name": "厚布料",
+      "group": "布料加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "厚實羊毛",
+          "qty": 50
+        },
+        {
+          "name": "高級羊毛",
+          "qty": 100
+        },
+        {
+          "name": "蜂蠟",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r28",
+      "name": "高級絲綢",
+      "group": "布料加工",
+      "out": 2,
+      "level": 2,
+      "skill": null,
+      "minutes": 360,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "絲綢",
+          "qty": 4
+        },
+        {
+          "name": "壯壯蘑菇汁液",
+          "qty": 8
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r29",
+      "name": "高級布料+",
+      "group": "布料加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 600,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "高級布料",
+          "qty": 4
+        },
+        {
+          "name": "高級羊毛+",
+          "qty": 20
+        },
+        {
+          "name": "羊毛",
+          "qty": 12
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r30",
+      "name": "植物纖維",
+      "group": "布料加工",
+      "out": 10,
+      "level": 3,
+      "skill": null,
+      "minutes": 60,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "長莖",
+          "qty": 150
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r31",
+      "name": "繩索",
+      "group": "布料加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 120,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "植物纖維",
+          "qty": 45
+        },
+        {
+          "name": "蜂蠟",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r32",
+      "name": "最高級布料",
+      "group": "布料加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 600,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "高級布料+",
+          "qty": 5
+        },
+        {
+          "name": "最高級羊毛",
+          "qty": 20
+        },
+        {
+          "name": "羊毛",
+          "qty": 16
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r33",
+      "name": "最高級絲綢",
+      "group": "布料加工",
+      "out": 2,
+      "level": 4,
+      "skill": null,
+      "minutes": 720,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "高級絲綢",
+          "qty": 4
+        },
+        {
+          "name": "最高級蜘蛛網",
+          "qty": 20
+        },
+        {
+          "name": "壯壯蘑菇汁液",
+          "qty": 16
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r34",
+      "name": "堅固繩索",
+      "group": "布料加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 300,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "繩索",
+          "qty": 6
+        },
+        {
+          "name": "植物纖維",
+          "qty": 90
+        },
+        {
+          "name": "蜂蠟",
+          "qty": 8
+        },
+        {
+          "name": "焦油",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r35",
+      "name": "最高級布料+",
+      "group": "布料加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 600,
+      "station": "布料加工設備",
+      "materials": [
+        {
+          "name": "最高級布料",
+          "qty": 5
+        },
+        {
+          "name": "最高級羊毛+",
+          "qty": 20
+        },
+        {
+          "name": "羊毛",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r36",
+      "name": "新芽蘑菇汁液",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 1,
+      "skill": null,
+      "minutes": 1,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "新芽蘑菇孢子",
+          "qty": 10
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r37",
+      "name": "壯壯蘑菇粉末",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 1,
+      "skill": null,
+      "minutes": 5,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "壯壯蘑菇",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r38",
+      "name": "壯壯蘑菇汁液",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 1,
+      "skill": null,
+      "minutes": 10,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "壯壯蘑菇孢子",
+          "qty": 10
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r39",
+      "name": "光輝結晶",
+      "group": "藥品加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 20,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "幽靈螢火蟲",
+          "qty": 3
+        },
+        {
+          "name": "魔力藥草",
+          "qty": 10
+        },
+        {
+          "name": "黏土",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r40",
+      "name": "新芽蘑菇孢子",
+      "group": "藥品加工",
+      "out": 15,
+      "level": 2,
+      "skill": null,
+      "minutes": 10,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "新芽蘑菇",
+          "qty": 30
+        },
+        {
+          "name": "紙",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r41",
+      "name": "壯壯蘑菇孢子",
+      "group": "藥品加工",
+      "out": 15,
+      "level": 2,
+      "skill": null,
+      "minutes": 10,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "壯壯蘑菇",
+          "qty": 30
+        },
+        {
+          "name": "紙",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r42",
+      "name": "咻咻蘑菇孢子",
+      "group": "藥品加工",
+      "out": 15,
+      "level": 2,
+      "skill": null,
+      "minutes": 12,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "咻咻蘑菇",
+          "qty": 30
+        },
+        {
+          "name": "紙",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r43",
+      "name": "咻咻蘑菇汁液",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 2,
+      "skill": null,
+      "minutes": 60,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "咻咻蘑菇孢子",
+          "qty": 10
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r44",
+      "name": "火苗結晶",
+      "group": "藥品加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 20,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "夕陽蝴蝶",
+          "qty": 3
+        },
+        {
+          "name": "魔力藥草",
+          "qty": 10
+        },
+        {
+          "name": "黏土",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r45",
+      "name": "膠",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 2,
+      "skill": null,
+      "minutes": 240,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "高級生皮",
+          "qty": 30
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r46",
+      "name": "躲躲花粉末",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 3,
+      "skill": null,
+      "minutes": 30,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "躲躲花",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r47",
+      "name": "淨淨蘑菇孢子",
+      "group": "藥品加工",
+      "out": 15,
+      "level": 3,
+      "skill": null,
+      "minutes": 50,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "淨淨蘑菇",
+          "qty": 30
+        },
+        {
+          "name": "紙",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r48",
+      "name": "淨淨蘑菇汁液",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 3,
+      "skill": null,
+      "minutes": 120,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "淨淨蘑菇孢子",
+          "qty": 10
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r49",
+      "name": "冰霜結晶",
+      "group": "藥品加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 20,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "白霜金龜子",
+          "qty": 3
+        },
+        {
+          "name": "魔力藥草",
+          "qty": 10
+        },
+        {
+          "name": "黏土",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r50",
+      "name": "魔力起爆劑",
+      "group": "藥品加工",
+      "out": 10,
+      "level": 3,
+      "skill": null,
+      "minutes": 180,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "蘊含魔力的石頭",
+          "qty": 50
+        },
+        {
+          "name": "魔力藥草",
+          "qty": 50
+        },
+        {
+          "name": "閃閃發亮的苔蘚",
+          "qty": 25
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r51",
+      "name": "封印的憤怒的碎片",
+      "group": "藥品加工",
+      "out": 10,
+      "level": 3,
+      "skill": null,
+      "minutes": 90,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "憤怒的碎片",
+          "qty": 10
+        },
+        {
+          "name": "紙",
+          "qty": 10
+        },
+        {
+          "name": "封印結晶",
+          "qty": 5
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r52",
+      "name": "封印的遺忘的碎片",
+      "group": "藥品加工",
+      "out": 10,
+      "level": 3,
+      "skill": null,
+      "minutes": 90,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "遺忘的碎片",
+          "qty": 10
+        },
+        {
+          "name": "紙",
+          "qty": 10
+        },
+        {
+          "name": "封印結晶",
+          "qty": 5
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r53",
+      "name": "封印的野性的碎片",
+      "group": "藥品加工",
+      "out": 10,
+      "level": 3,
+      "skill": null,
+      "minutes": 90,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "野性的碎片",
+          "qty": 10
+        },
+        {
+          "name": "紙",
+          "qty": 10
+        },
+        {
+          "name": "封印結晶",
+          "qty": 5
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r54",
+      "name": "傷痕花粉末",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 4,
+      "skill": null,
+      "minutes": 50,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "傷痕花",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r55",
+      "name": "增幅蘑菇孢子",
+      "group": "藥品加工",
+      "out": 15,
+      "level": 4,
+      "skill": null,
+      "minutes": 60,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "增幅蘑菇",
+          "qty": 30
+        },
+        {
+          "name": "紙",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r56",
+      "name": "增幅蘑菇汁液",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 4,
+      "skill": null,
+      "minutes": 180,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "增幅蘑菇孢子",
+          "qty": 10
+        },
+        {
+          "name": "咻咻蘑菇汁液",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r57",
+      "name": "電氣結晶",
+      "group": "藥品加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 20,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "落葉蛾",
+          "qty": 3
+        },
+        {
+          "name": "魔力藥草",
+          "qty": 10
+        },
+        {
+          "name": "黏土",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r58",
+      "name": "鎮靜草粉末",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 5,
+      "skill": null,
+      "minutes": 60,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "鎮靜草",
+          "qty": 20
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r59",
+      "name": "柔柔蘑菇孢子",
+      "group": "藥品加工",
+      "out": 15,
+      "level": 5,
+      "skill": null,
+      "minutes": 70,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "柔柔蘑菇",
+          "qty": 30
+        },
+        {
+          "name": "紙",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r60",
+      "name": "柔柔蘑菇汁液",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 5,
+      "skill": null,
+      "minutes": 240,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "柔柔蘑菇孢子",
+          "qty": 10
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r61",
+      "name": "封印結晶",
+      "group": "藥品加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 20,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "黃昏蜻蜓",
+          "qty": 3
+        },
+        {
+          "name": "魔力藥草",
+          "qty": 10
+        },
+        {
+          "name": "黏土",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r62",
+      "name": "幻影粉末",
+      "group": "藥品加工",
+      "out": 5,
+      "level": 5,
+      "skill": null,
+      "minutes": 60,
+      "station": "藥品加工設備",
+      "materials": [
+        {
+          "name": "遭雷擊的樹枝",
+          "qty": 20
+        },
+        {
+          "name": "蝴蝶蜻蜓",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r63",
+      "name": "美乃滋",
+      "group": "食材加工",
+      "out": 3,
+      "level": 1,
+      "skill": null,
+      "minutes": 1.5,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "雞蛋",
+          "qty": 10
+        },
+        {
+          "name": "食用油",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r64",
+      "name": "麵粉",
+      "group": "食材加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 20,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "小麥",
+          "qty": 15
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r65",
+      "name": "起司",
+      "group": "食材加工",
+      "out": 3,
+      "level": 2,
+      "skill": null,
+      "minutes": 20,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "牛奶",
+          "qty": 6
+        },
+        {
+          "name": "鹽",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r66",
+      "name": "麵",
+      "group": "食材加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 50,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "麵粉",
+          "qty": 3
+        },
+        {
+          "name": "雞蛋",
+          "qty": 5
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r67",
+      "name": "鮮奶油",
+      "group": "食材加工",
+      "out": 3,
+      "level": 3,
+      "skill": null,
+      "minutes": 50,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "牛奶",
+          "qty": 12
+        },
+        {
+          "name": "雞蛋",
+          "qty": 6
+        },
+        {
+          "name": "糖",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r68",
+      "name": "泡水的豆子",
+      "group": "食材加工",
+      "out": 5,
+      "level": 4,
+      "skill": null,
+      "minutes": 40,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "黃豆",
+          "qty": 30
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r69",
+      "name": "豆腐",
+      "group": "食材加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 110,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "泡水的豆子",
+          "qty": 3
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        },
+        {
+          "name": "鹽",
+          "qty": 2
+        },
+        {
+          "name": "布料",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r70",
+      "name": "豆乳",
+      "group": "食材加工",
+      "out": 3,
+      "level": 4,
+      "skill": null,
+      "minutes": 110,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "泡水的豆子",
+          "qty": 3
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 3
+        },
+        {
+          "name": "鹽",
+          "qty": 1
+        },
+        {
+          "name": "食用油",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r71",
+      "name": "熟成的大塊肉",
+      "group": "食材加工",
+      "out": 1,
+      "level": 4,
+      "skill": null,
+      "minutes": 300,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "大塊肉",
+          "qty": 1
+        },
+        {
+          "name": "藥草",
+          "qty": 6
+        },
+        {
+          "name": "大蒜",
+          "qty": 2
+        },
+        {
+          "name": "鹽",
+          "qty": 2
+        },
+        {
+          "name": "胡椒",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r72",
+      "name": "泡水的米",
+      "group": "食材加工",
+      "out": 5,
+      "level": 5,
+      "skill": null,
+      "minutes": 20,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "稻米",
+          "qty": 30
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 6
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r73",
+      "name": "飯",
+      "group": "食材加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 150,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "泡水的米",
+          "qty": 8
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r74",
+      "name": "乾燥茶葉",
+      "group": "食材加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 120,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "茶葉",
+          "qty": 30
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r75",
+      "name": "發酵茶葉",
+      "group": "食材加工",
+      "out": 3,
+      "level": 5,
+      "skill": null,
+      "minutes": 240,
+      "station": "食材加工設備",
+      "materials": [
+        {
+          "name": "乾燥茶葉",
+          "qty": 5
+        },
+        {
+          "name": "布料",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/processing/"
+    },
+    {
+      "id": "r76",
+      "name": "水煮蛋",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "雞蛋",
+          "qty": 1
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r77",
+      "name": "美乃滋炒肉",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 4
+        },
+        {
+          "name": "高麗菜",
+          "qty": 1
+        },
+        {
+          "name": "美乃滋",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r78",
+      "name": "烤肉",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 4
+        },
+        {
+          "name": "藥草",
+          "qty": 2
+        },
+        {
+          "name": "鹽",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r79",
+      "name": "烤整顆馬鈴薯",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "馬鈴薯",
+          "qty": 4
+        },
+        {
+          "name": "藥草",
+          "qty": 2
+        },
+        {
+          "name": "糖",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r80",
+      "name": "馬鈴薯沙拉",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "馬鈴薯",
+          "qty": 4
+        },
+        {
+          "name": "高麗菜",
+          "qty": 2
+        },
+        {
+          "name": "美乃滋",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r81",
+      "name": "煎蛋",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "雞蛋",
+          "qty": 1
+        },
+        {
+          "name": "鹽",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r82",
+      "name": "蘋果汁",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "蘋果",
+          "qty": 4
+        },
+        {
+          "name": "藥草",
+          "qty": 2
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        },
+        {
+          "name": "糖",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r83",
+      "name": "蘋果沙拉",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "蘋果",
+          "qty": 4
+        },
+        {
+          "name": "高麗菜",
+          "qty": 2
+        },
+        {
+          "name": "美乃滋",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r84",
+      "name": "擠著吃的點心",
+      "group": "料理",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 3
+        },
+        {
+          "name": "藥草",
+          "qty": 1
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r85",
+      "name": "牛奶燉豬肉",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 8
+        },
+        {
+          "name": "牛奶",
+          "qty": 4
+        },
+        {
+          "name": "大蒜",
+          "qty": 2
+        },
+        {
+          "name": "藥草",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r86",
+      "name": "玉米茶",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "玉米",
+          "qty": 16
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r87",
+      "name": "炒蔬菜",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "馬鈴薯",
+          "qty": 8
+        },
+        {
+          "name": "洋蔥",
+          "qty": 3
+        },
+        {
+          "name": "高麗菜",
+          "qty": 6
+        },
+        {
+          "name": "藥草",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r88",
+      "name": "起司玉米",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "玉米",
+          "qty": 10
+        },
+        {
+          "name": "起司",
+          "qty": 2
+        },
+        {
+          "name": "藥草",
+          "qty": 2
+        },
+        {
+          "name": "糖",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r89",
+      "name": "起司鍋",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 8
+        },
+        {
+          "name": "起司",
+          "qty": 2
+        },
+        {
+          "name": "馬鈴薯",
+          "qty": 4
+        },
+        {
+          "name": "鹽",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r90",
+      "name": "瑞可塔起司沙拉",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "高麗菜",
+          "qty": 4
+        },
+        {
+          "name": "起司",
+          "qty": 2
+        },
+        {
+          "name": "美乃滋",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r91",
+      "name": "蘋果舒芙蕾",
+      "group": "料理",
+      "out": 1,
+      "level": 2,
+      "skill": 5,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "蘋果",
+          "qty": 8
+        },
+        {
+          "name": "麵粉",
+          "qty": 2
+        },
+        {
+          "name": "雞蛋",
+          "qty": 4
+        },
+        {
+          "name": "糖",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r92",
+      "name": "奶油醬牛排",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 10,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 10
+        },
+        {
+          "name": "鮮奶油",
+          "qty": 2
+        },
+        {
+          "name": "大蒜",
+          "qty": 2
+        },
+        {
+          "name": "胡椒",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r93",
+      "name": "冰草莓飲",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 10,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "冰",
+          "qty": 10
+        },
+        {
+          "name": "草莓",
+          "qty": 6
+        },
+        {
+          "name": "藥草",
+          "qty": 3
+        },
+        {
+          "name": "糖",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r94",
+      "name": "馬鈴薯湯",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 10,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "馬鈴薯",
+          "qty": 12
+        },
+        {
+          "name": "牛奶",
+          "qty": 5
+        },
+        {
+          "name": "藥草",
+          "qty": 3
+        },
+        {
+          "name": "胡椒",
+          "qty": 6
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r95",
+      "name": "蒸蛤蜊",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 10,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "貝類",
+          "qty": 10
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 5
+        },
+        {
+          "name": "檸檬",
+          "qty": 4
+        },
+        {
+          "name": "藥草",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r96",
+      "name": "蒜香橄欖油義大利麵",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 10,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "大蒜",
+          "qty": 7
+        },
+        {
+          "name": "麵",
+          "qty": 2
+        },
+        {
+          "name": "洋蔥",
+          "qty": 2
+        },
+        {
+          "name": "胡椒",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r97",
+      "name": "蘋果鮮奶油蛋糕",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 10,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "蘋果",
+          "qty": 12
+        },
+        {
+          "name": "鮮奶油",
+          "qty": 2
+        },
+        {
+          "name": "麵粉",
+          "qty": 4
+        },
+        {
+          "name": "糖",
+          "qty": 9
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r98",
+      "name": "白肉魚奶油煎魚",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 15,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "布雷夫尼鯉魚",
+          "qty": 5
+        },
+        {
+          "name": "銀鯽魚",
+          "qty": 3
+        },
+        {
+          "name": "馬鈴薯",
+          "qty": 5
+        },
+        {
+          "name": "麵粉",
+          "qty": 3
+        },
+        {
+          "name": "檸檬",
+          "qty": 5
+        },
+        {
+          "name": "鹽",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r99",
+      "name": "馬賽魚湯",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 15,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "彩虹鱒魚",
+          "qty": 4
+        },
+        {
+          "name": "香魚",
+          "qty": 4
+        },
+        {
+          "name": "番茄",
+          "qty": 6
+        },
+        {
+          "name": "貝類",
+          "qty": 5
+        },
+        {
+          "name": "洋蔥",
+          "qty": 2
+        },
+        {
+          "name": "大蒜",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r100",
+      "name": "鯖魚與鮭魚排",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 15,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "鯖魚",
+          "qty": 5
+        },
+        {
+          "name": "鮭魚",
+          "qty": 3
+        },
+        {
+          "name": "美乃滋",
+          "qty": 2
+        },
+        {
+          "name": "蘆筍",
+          "qty": 4
+        },
+        {
+          "name": "鹽",
+          "qty": 2
+        },
+        {
+          "name": "胡椒",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r101",
+      "name": "鯰魚炸魚薯條",
+      "group": "料理",
+      "out": 1,
+      "level": 3,
+      "skill": 15,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "鯰魚",
+          "qty": 6
+        },
+        {
+          "name": "馬鈴薯",
+          "qty": 6
+        },
+        {
+          "name": "麵粉",
+          "qty": 3
+        },
+        {
+          "name": "豌豆",
+          "qty": 4
+        },
+        {
+          "name": "檸檬",
+          "qty": 2
+        },
+        {
+          "name": "鹽",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r102",
+      "name": "沙威瑪",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "清淡的肉",
+          "qty": 10
+        },
+        {
+          "name": "黃豆",
+          "qty": 12
+        },
+        {
+          "name": "麵粉",
+          "qty": 3
+        },
+        {
+          "name": "高麗菜",
+          "qty": 5
+        },
+        {
+          "name": "檸檬",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r103",
+      "name": "豆乳刨冰",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "豆乳",
+          "qty": 4
+        },
+        {
+          "name": "冰",
+          "qty": 10
+        },
+        {
+          "name": "檸檬",
+          "qty": 2
+        },
+        {
+          "name": "糖",
+          "qty": 6
+        },
+        {
+          "name": "藥草",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r104",
+      "name": "豆乳防風草蛋糕",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "豆乳",
+          "qty": 4
+        },
+        {
+          "name": "防風草",
+          "qty": 6
+        },
+        {
+          "name": "鮮奶油",
+          "qty": 2
+        },
+        {
+          "name": "麵粉",
+          "qty": 4
+        },
+        {
+          "name": "糖",
+          "qty": 9
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r105",
+      "name": "豆腐排",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "豆腐",
+          "qty": 5
+        },
+        {
+          "name": "防風草",
+          "qty": 6
+        },
+        {
+          "name": "大蒜",
+          "qty": 4
+        },
+        {
+          "name": "胡椒",
+          "qty": 3
+        },
+        {
+          "name": "食用油",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r106",
+      "name": "豆腐麵",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "豆腐",
+          "qty": 5
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 5
+        },
+        {
+          "name": "洋蔥",
+          "qty": 5
+        },
+        {
+          "name": "白蘿蔔",
+          "qty": 1
+        },
+        {
+          "name": "鹽",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r107",
+      "name": "帕瑪森肉排",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "清淡的肉",
+          "qty": 10
+        },
+        {
+          "name": "起司",
+          "qty": 3
+        },
+        {
+          "name": "番茄",
+          "qty": 1
+        },
+        {
+          "name": "胡椒",
+          "qty": 1
+        },
+        {
+          "name": "鹽",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r108",
+      "name": "綠茶",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 13,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "乾燥茶葉",
+          "qty": 8
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r109",
+      "name": "鱸魚辣魚湯",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 20,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "鱸魚",
+          "qty": 6
+        },
+        {
+          "name": "白蘿蔔",
+          "qty": 4
+        },
+        {
+          "name": "洋蔥",
+          "qty": 6
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 5
+        },
+        {
+          "name": "辣椒粉",
+          "qty": 4
+        },
+        {
+          "name": "胡椒",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r110",
+      "name": "大盛宴:不滅之火的紅酒燉牛肉",
+      "group": "料理",
+      "out": 1,
+      "level": 4,
+      "skill": 25,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "盛宴材料:不滅之火",
+          "qty": 4
+        },
+        {
+          "name": "熟成的大塊肉",
+          "qty": 8
+        },
+        {
+          "name": "厚實的馬鈴薯",
+          "qty": 24
+        },
+        {
+          "name": "番茄",
+          "qty": 16
+        },
+        {
+          "name": "洋蔥",
+          "qty": 16
+        },
+        {
+          "name": "防風草",
+          "qty": 16
+        },
+        {
+          "name": "鹽",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r111",
+      "name": "肉派",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "清淡的肉",
+          "qty": 10
+        },
+        {
+          "name": "豌豆",
+          "qty": 2
+        },
+        {
+          "name": "防風草",
+          "qty": 6
+        },
+        {
+          "name": "麵粉",
+          "qty": 4
+        },
+        {
+          "name": "牛奶",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r112",
+      "name": "咖哩飯",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "肉",
+          "qty": 10
+        },
+        {
+          "name": "飯",
+          "qty": 3
+        },
+        {
+          "name": "胡蘿蔔",
+          "qty": 3
+        },
+        {
+          "name": "馬鈴薯",
+          "qty": 8
+        },
+        {
+          "name": "咖哩粉",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r113",
+      "name": "南瓜派",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "南瓜",
+          "qty": 10
+        },
+        {
+          "name": "生薑",
+          "qty": 2
+        },
+        {
+          "name": "鮮奶油",
+          "qty": 3
+        },
+        {
+          "name": "麵粉",
+          "qty": 4
+        },
+        {
+          "name": "糖",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r114",
+      "name": "南瓜湯",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "南瓜",
+          "qty": 10
+        },
+        {
+          "name": "馬鈴薯",
+          "qty": 6
+        },
+        {
+          "name": "洋蔥",
+          "qty": 6
+        },
+        {
+          "name": "生薑",
+          "qty": 2
+        },
+        {
+          "name": "鮮奶油",
+          "qty": 5
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r115",
+      "name": "紅茶",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "發酵茶葉",
+          "qty": 8
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 4
+        },
+        {
+          "name": "布料",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r116",
+      "name": "番茄燉飯",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "飯",
+          "qty": 4
+        },
+        {
+          "name": "番茄",
+          "qty": 2
+        },
+        {
+          "name": "洋蔥",
+          "qty": 3
+        },
+        {
+          "name": "起司",
+          "qty": 8
+        },
+        {
+          "name": "鹽",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r117",
+      "name": "綠茶可麗餅蛋糕",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 17,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "乾燥茶葉",
+          "qty": 10
+        },
+        {
+          "name": "草莓",
+          "qty": 6
+        },
+        {
+          "name": "鮮奶油",
+          "qty": 6
+        },
+        {
+          "name": "麵粉",
+          "qty": 4
+        },
+        {
+          "name": "糖",
+          "qty": 6
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r118",
+      "name": "金銀辣魚湯",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 23,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "金鱗魚",
+          "qty": 4
+        },
+        {
+          "name": "銀鯽魚",
+          "qty": 4
+        },
+        {
+          "name": "白蘿蔔",
+          "qty": 6
+        },
+        {
+          "name": "裝水的瓶子",
+          "qty": 5
+        },
+        {
+          "name": "洋蔥",
+          "qty": 10
+        },
+        {
+          "name": "辣椒粉",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r119",
+      "name": "紙包鱒魚",
+      "group": "料理",
+      "out": 1,
+      "level": 5,
+      "skill": 23,
+      "minutes": null,
+      "station": "食物製作台",
+      "materials": [
+        {
+          "name": "棕鱒魚",
+          "qty": 6
+        },
+        {
+          "name": "蘆筍",
+          "qty": 4
+        },
+        {
+          "name": "大蒜",
+          "qty": 6
+        },
+        {
+          "name": "檸檬",
+          "qty": 5
+        },
+        {
+          "name": "鹽",
+          "qty": 2
+        },
+        {
+          "name": "胡椒",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r120",
+      "name": "旅行者點心",
+      "group": "料理",
+      "out": 1,
+      "level": 0,
+      "skill": 1,
+      "minutes": null,
+      "station": "直接製作",
+      "materials": [
+        {
+          "name": "雞蛋",
+          "qty": 1
+        },
+        {
+          "name": "肉",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cooking/"
+    },
+    {
+      "id": "r121",
+      "name": "染色劑",
+      "group": "製藥",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "裝水的瓶子",
+          "qty": 3
+        },
+        {
+          "name": "染色劑基底",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r122",
+      "name": "自動恢復藥水",
+      "group": "製藥",
+      "out": 5,
+      "level": 1,
+      "skill": 2,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "恢復藥水",
+          "qty": 5
+        },
+        {
+          "name": "分解的裝備零件",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r123",
+      "name": "高級恢復藥水",
+      "group": "製藥",
+      "out": 5,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "血紅藥草",
+          "qty": 6
+        },
+        {
+          "name": "新芽蘑菇汁液",
+          "qty": 5
+        },
+        {
+          "name": "咻咻蘑菇",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r124",
+      "name": "絕招秘藥",
+      "group": "製藥",
+      "out": 3,
+      "level": 1,
+      "skill": 4,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "毅力草",
+          "qty": 10
+        },
+        {
+          "name": "咻咻蘑菇汁液",
+          "qty": 3
+        },
+        {
+          "name": "白花蝶",
+          "qty": 6
+        },
+        {
+          "name": "鍊金術碎屑",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r125",
+      "name": "暴擊秘藥",
+      "group": "製藥",
+      "out": 3,
+      "level": 1,
+      "skill": 4,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "四葉草",
+          "qty": 10
+        },
+        {
+          "name": "咻咻蘑菇汁液",
+          "qty": 3
+        },
+        {
+          "name": "錢幣瓢蟲",
+          "qty": 6
+        },
+        {
+          "name": "鍊金術碎屑",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r126",
+      "name": "防寒繃帶",
+      "group": "製藥",
+      "out": 5,
+      "level": 1,
+      "skill": 5,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "繃帶",
+          "qty": 5
+        },
+        {
+          "name": "壯壯蘑菇粉末",
+          "qty": 3
+        },
+        {
+          "name": "冰霜結晶",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r127",
+      "name": "封印繃帶",
+      "group": "製藥",
+      "out": 5,
+      "level": 1,
+      "skill": 5,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "繃帶",
+          "qty": 5
+        },
+        {
+          "name": "壯壯蘑菇粉末",
+          "qty": 3
+        },
+        {
+          "name": "封印結晶",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r128",
+      "name": "耐熱繃帶",
+      "group": "製藥",
+      "out": 5,
+      "level": 1,
+      "skill": 5,
+      "minutes": null,
+      "station": "藥水製作台",
+      "materials": [
+        {
+          "name": "繃帶",
+          "qty": 5
+        },
+        {
+          "name": "壯壯蘑菇粉末",
+          "qty": 3
+        },
+        {
+          "name": "火苗結晶",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/pharmacy/"
+    },
+    {
+      "id": "r129",
+      "name": "平刃匕首",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r130",
+      "name": "長佩劍",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r131",
+      "name": "短劍",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "木材",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r132",
+      "name": "輕型拳套",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r133",
+      "name": "銳刃雙劍",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r134",
+      "name": "雙手巨劍",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "木材",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r135",
+      "name": "重型雙劍",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 3
+        },
+        {
+          "name": "皮革+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r136",
+      "name": "單手斧",
+      "group": "鍛造",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 3
+        },
+        {
+          "name": "木材+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/forging/"
+    },
+    {
+      "id": "r137",
+      "name": "曲型豎琴",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 3
+        },
+        {
+          "name": "鐵錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r138",
+      "name": "花瓣摺扇",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r139",
+      "name": "凱爾特魯特琴",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 3
+        },
+        {
+          "name": "鐵錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r140",
+      "name": "短弓",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 3
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r141",
+      "name": "輕型弩",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r142",
+      "name": "輕盈長弓",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 3
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r143",
+      "name": "古代環刃",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材+",
+          "qty": 2
+        },
+        {
+          "name": "鋼錠",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r144",
+      "name": "巨木長弓",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材+",
+          "qty": 3
+        },
+        {
+          "name": "皮革+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r145",
+      "name": "平背魯特琴",
+      "group": "木工",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材+",
+          "qty": 3
+        },
+        {
+          "name": "鋼錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/woodworking/"
+    },
+    {
+      "id": "r146",
+      "name": "大理石治癒魔杖",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r147",
+      "name": "木製魔杖",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r148",
+      "name": "水晶法杖",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r149",
+      "name": "雪霜法球",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r150",
+      "name": "鈍首長棍",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "木材",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r151",
+      "name": "圓首手杖",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "木材",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r152",
+      "name": "圓盤線圈",
+      "group": "魔法工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "武器製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/magic-craft/"
+    },
+    {
+      "id": "r153",
+      "name": "鱗甲上衣",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 3
+        },
+        {
+          "name": "布料",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r154",
+      "name": "鱗甲下著",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "布料",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r155",
+      "name": "鱗甲手套",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "絲綢",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r156",
+      "name": "鱗甲靴",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r157",
+      "name": "鱗甲頭盔",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鐵錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r158",
+      "name": "鎖甲上衣",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 3
+        },
+        {
+          "name": "布料+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r159",
+      "name": "鎖甲下著",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 2
+        },
+        {
+          "name": "布料+",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r160",
+      "name": "鎖甲手套",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 2
+        },
+        {
+          "name": "絲綢",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r161",
+      "name": "鎖甲靴",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r162",
+      "name": "鎖甲頭盔",
+      "group": "重甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "鋼錠",
+          "qty": 2
+        },
+        {
+          "name": "皮革+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/heavy-armor/"
+    },
+    {
+      "id": "r163",
+      "name": "皮甲上衣",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革",
+          "qty": 3
+        },
+        {
+          "name": "布料",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r164",
+      "name": "皮甲下著",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革",
+          "qty": 2
+        },
+        {
+          "name": "布料",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r165",
+      "name": "皮甲手套",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革",
+          "qty": 2
+        },
+        {
+          "name": "絲綢",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r166",
+      "name": "皮甲靴",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r167",
+      "name": "皮革頭盔",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r168",
+      "name": "厚皮甲上衣",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革+",
+          "qty": 3
+        },
+        {
+          "name": "布料+",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r169",
+      "name": "厚皮甲下著",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革+",
+          "qty": 2
+        },
+        {
+          "name": "布料+",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r170",
+      "name": "厚皮甲手套",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革+",
+          "qty": 2
+        },
+        {
+          "name": "絲綢",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r171",
+      "name": "厚皮甲靴",
+      "group": "輕甲",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "皮革+",
+          "qty": 2
+        },
+        {
+          "name": "鋼錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/light-armor/"
+    },
+    {
+      "id": "r172",
+      "name": "戰鬥服上衣",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 3
+        },
+        {
+          "name": "鐵錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r173",
+      "name": "戰鬥服下著",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r174",
+      "name": "戰鬥服手套",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 2
+        },
+        {
+          "name": "絲綢",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r175",
+      "name": "戰鬥服鞋子",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 2
+        },
+        {
+          "name": "鐵錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r176",
+      "name": "戰鬥服頭盔",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 2
+        },
+        {
+          "name": "皮革",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r177",
+      "name": "厚布戰鬥服上衣",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料+",
+          "qty": 3
+        },
+        {
+          "name": "鋼錠",
+          "qty": 1
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r178",
+      "name": "厚布戰鬥服下著",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料+",
+          "qty": 2
+        },
+        {
+          "name": "皮革+",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r179",
+      "name": "厚布戰鬥服手套",
+      "group": "布衣",
+      "out": 1,
+      "level": 1,
+      "skill": 3,
+      "minutes": null,
+      "station": "防具製作台",
+      "materials": [
+        {
+          "name": "布料+",
+          "qty": 2
+        },
+        {
+          "name": "絲綢",
+          "qty": 3
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/cloth-armor/"
+    },
+    {
+      "id": "r180",
+      "name": "感性柱子裝飾箱",
+      "group": "手工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "裝飾製作台",
+      "materials": [
+        {
+          "name": "裝飾製作零件",
+          "qty": 2
+        },
+        {
+          "name": "原木",
+          "qty": 10
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/handicraft/"
+    },
+    {
+      "id": "r181",
+      "name": "感性迷你花盆裝飾箱",
+      "group": "手工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "裝飾製作台",
+      "materials": [
+        {
+          "name": "裝飾製作零件",
+          "qty": 2
+        },
+        {
+          "name": "圓葉幼苗",
+          "qty": 1
+        },
+        {
+          "name": "黏土",
+          "qty": 4
+        },
+        {
+          "name": "生命的魔力石",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/handicraft/"
+    },
+    {
+      "id": "r182",
+      "name": "感性超迷你花盆裝飾箱",
+      "group": "手工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "裝飾製作台",
+      "materials": [
+        {
+          "name": "裝飾製作零件",
+          "qty": 2
+        },
+        {
+          "name": "圓葉幼苗",
+          "qty": 1
+        },
+        {
+          "name": "黏土",
+          "qty": 2
+        },
+        {
+          "name": "生命的魔力石",
+          "qty": 2
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/handicraft/"
+    },
+    {
+      "id": "r183",
+      "name": "感性牆(門)裝飾箱",
+      "group": "手工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "裝飾製作台",
+      "materials": [
+        {
+          "name": "木材",
+          "qty": 2
+        },
+        {
+          "name": "原木",
+          "qty": 6
+        },
+        {
+          "name": "紙",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/handicraft/"
+    },
+    {
+      "id": "r184",
+      "name": "感性牆(窗戶)裝飾箱",
+      "group": "手工藝",
+      "out": 1,
+      "level": 1,
+      "skill": 1,
+      "minutes": null,
+      "station": "裝飾製作台",
+      "materials": [
+        {
+          "name": "布料",
+          "qty": 1
+        },
+        {
+          "name": "原木",
+          "qty": 5
+        },
+        {
+          "name": "紙",
+          "qty": 4
+        }
+      ],
+      "source": "https://starmoon.game-db.tw/life/handicraft/"
+    }
+  ],
+  "trades": [
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "購買",
+      "name": "肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "購買",
+      "name": "鹽",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "購買",
+      "name": "糖",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "購買",
+      "name": "蘋果",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "購買",
+      "name": "高麗菜",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "購買",
+      "name": "食用油",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "迪莉絲",
+      "kind": "購買",
+      "name": "血紅藥草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "迪莉絲",
+      "kind": "購買",
+      "name": "新芽蘑菇",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "瑪姆斯汀",
+      "kind": "購買",
+      "name": "生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "瑪姆斯汀",
+      "kind": "購買",
+      "name": "布料",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "瑪姆斯汀",
+      "kind": "購買",
+      "name": "獨角仙",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "安黛莉",
+      "kind": "購買",
+      "name": "聖水",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1500
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "Lv.65以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "麗莎",
+      "kind": "購買",
+      "name": "強化秘藥乳化劑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 7500
+        }
+      ],
+      "limit": "20",
+      "reset": "每週",
+      "condition": "生活分數11000；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "蘿拉",
+      "kind": "以物易物",
+      "name": "旅行者點心",
+      "out": 1,
+      "cost": [
+        {
+          "name": "麥爾坎的鬆軟羊毛枕頭",
+          "qty": 1
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "迪恩",
+      "kind": "以物易物",
+      "name": "高級羊毛",
+      "out": 4,
+      "cost": [
+        {
+          "name": "寵物飼料",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "迪莉絲",
+      "kind": "以物易物",
+      "name": "四葉草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "咻咻蘑菇",
+          "qty": 3
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "麗莎",
+      "kind": "以物易物",
+      "name": "高級鍊金術再燃燒催化劑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "蘋果汁",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "麗莎",
+      "kind": "以物易物",
+      "name": "高級鍊金術再燃燒催化劑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鍊金術碎屑",
+          "qty": 3
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "麗莎",
+      "kind": "以物易物",
+      "name": "稀有鍊金術再燃燒催化劑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "高級鍊金術再燃燒催化劑",
+          "qty": 15
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "雷納德",
+      "kind": "以物易物",
+      "name": "暴擊秘藥",
+      "out": 1,
+      "cost": [
+        {
+          "name": "美乃滋炒肉",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "瑪姆斯汀",
+      "kind": "以物易物",
+      "name": "空白樂譜",
+      "out": 1,
+      "cost": [
+        {
+          "name": "羊毛",
+          "qty": 50
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "瑪姆斯汀",
+      "kind": "以物易物",
+      "name": "麥爾坎的鬆軟羊毛枕頭",
+      "out": 1,
+      "cost": [
+        {
+          "name": "蜘蛛網",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "瑪姆斯汀",
+      "kind": "以物易物",
+      "name": "多用途製作台設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "專業營火套組",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "安黛莉",
+      "kind": "以物易物",
+      "name": "聖水",
+      "out": 10,
+      "cost": [
+        {
+          "name": "凱琳特製全麥麵包",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "梅文",
+      "kind": "以物易物",
+      "name": "聖水",
+      "out": 1,
+      "cost": [
+        {
+          "name": "凱琳特製全麥麵包",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "愛麗沙",
+      "kind": "以物易物",
+      "name": "鍊金術碎屑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "雞蛋",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "愛麗沙",
+      "kind": "以物易物",
+      "name": "鍊金術碎屑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "薰衣草花",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "愛麗沙",
+      "kind": "以物易物",
+      "name": "麵粉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "雞蛋",
+          "qty": 3
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "愛麗沙",
+      "kind": "以物易物",
+      "name": "麵粉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "薰衣草花",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "以物易物",
+      "name": "凱琳特製全麥麵包",
+      "out": 3,
+      "cost": [
+        {
+          "name": "牛奶",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "凱琳",
+      "kind": "以物易物",
+      "name": "食材加工設備設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "麵粉",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "佛格斯",
+      "kind": "以物易物",
+      "name": "鐵礦石",
+      "out": 1,
+      "cost": [
+        {
+          "name": "分解的裝備零件",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "佛格斯",
+      "kind": "以物易物",
+      "name": "煤炭",
+      "out": 3,
+      "cost": [
+        {
+          "name": "分解的裝備零件",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "提爾克那",
+      "npc": "佛格斯",
+      "kind": "以物易物",
+      "name": "合金鋼錠",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鋼錠",
+          "qty": 2
+        }
+      ],
+      "limit": "4",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "艾爾文",
+      "kind": "以物易物",
+      "name": "單寧粉末",
+      "out": 5,
+      "cost": [
+        {
+          "name": "生皮",
+          "qty": 5
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "艾爾文",
+      "kind": "以物易物",
+      "name": "高級原木",
+      "out": 1,
+      "cost": [
+        {
+          "name": "高級皮革",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "艾爾文",
+      "kind": "以物易物",
+      "name": "高級木材",
+      "out": 4,
+      "cost": [
+        {
+          "name": "炒蔬菜",
+          "qty": 1
+        }
+      ],
+      "limit": "2",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "艾爾文",
+      "kind": "以物易物",
+      "name": "皮革加工設備設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "布料+",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "特蕾西",
+      "kind": "以物易物",
+      "name": "生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "原木",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "特蕾西",
+      "kind": "以物易物",
+      "name": "高級生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "原木",
+          "qty": 10
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "特蕾西",
+      "kind": "以物易物",
+      "name": "樹液",
+      "out": 4,
+      "cost": [
+        {
+          "name": "高級原木",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "特蕾西",
+      "kind": "以物易物",
+      "name": "特蕾西的原木音樂盒",
+      "out": 1,
+      "cost": [
+        {
+          "name": "蒸蛤蜊",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜加德走廊",
+      "npc": "特蕾西",
+      "kind": "以物易物",
+      "name": "木材加工設備設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "幼蟲",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "鹽",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "糖",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "高麗菜",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "食用油",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "蘋果",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "大蒜",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "胡椒",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 2000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "檸檬",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "番茄",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 6800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "蘆筍",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "購買",
+      "name": "豌豆",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "血紅藥草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "箭花",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "魔力藥草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "毅力草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "壯壯蘑菇粉末",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "壯壯蘑菇汁液",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "咻咻蘑菇",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "咻咻蘑菇汁液",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "購買",
+      "name": "新芽蘑菇汁液",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "購買",
+      "name": "生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "購買",
+      "name": "高級生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "購買",
+      "name": "布料",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "購買",
+      "name": "滴答螢火蟲",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "購買",
+      "name": "白花蝶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "購買",
+      "name": "蜂蠟",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "生活分數7000以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "克莉絲",
+      "kind": "購買",
+      "name": "聖水",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1500
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "Lv.65以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "芙蘿拉",
+      "kind": "以物易物",
+      "name": "無主的小說書",
+      "out": 1,
+      "cost": [
+        {
+          "name": "格莉娜手工蛋糕",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "以物易物",
+      "name": "格莉娜手工蛋糕",
+      "out": 1,
+      "cost": [
+        {
+          "name": "牛奶燉豬肉",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "以物易物",
+      "name": "格莉娜的蘋果奶茶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鮮奶油",
+          "qty": 4
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "格莉娜",
+      "kind": "以物易物",
+      "name": "食品製作台設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "蘋果舒芙蕾",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "馬努斯",
+      "kind": "以物易物",
+      "name": "生命的魔力石",
+      "out": 1,
+      "cost": [
+        {
+          "name": "寵物飼料",
+          "qty": 10
+        }
+      ],
+      "limit": "2",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "裝飾製作零件",
+      "out": 2,
+      "cost": [
+        {
+          "name": "牛奶燉豬肉",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "皮革",
+      "out": 6,
+      "cost": [
+        {
+          "name": "特蕾西的原木音樂盒",
+          "qty": 1
+        }
+      ],
+      "limit": "2",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "愛心幣",
+      "out": 1,
+      "cost": [
+        {
+          "name": "真愛魚",
+          "qty": 5
+        }
+      ],
+      "limit": "2",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "火焰魔法榴彈",
+      "out": 1,
+      "cost": [
+        {
+          "name": "暗影幽靈魚",
+          "qty": 5
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "閃電魔法榴彈",
+      "out": 1,
+      "cost": [
+        {
+          "name": "暗影幽靈魚",
+          "qty": 5
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "風魔法榴彈",
+      "out": 1,
+      "cost": [
+        {
+          "name": "暗影幽靈魚",
+          "qty": 5
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "瓦爾特",
+      "kind": "以物易物",
+      "name": "酸蝕魔法榴彈",
+      "out": 1,
+      "cost": [
+        {
+          "name": "暗影幽靈魚",
+          "qty": 5
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "火苗結晶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鍊金術碎屑",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "冰霜結晶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鍊金術碎屑",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "電氣結晶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鍊金術碎屑",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "光輝結晶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鍊金術碎屑",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "封印結晶",
+      "out": 1,
+      "cost": [
+        {
+          "name": "鍊金術碎屑",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "未加工黃金原石",
+      "out": 7,
+      "cost": [
+        {
+          "name": "強化再燃燒催化劑",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "史蒂華",
+      "kind": "以物易物",
+      "name": "未加工黃金原石",
+      "out": 7,
+      "cost": [
+        {
+          "name": "稀有鍊金再燃燒催化劑",
+          "qty": 50
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "西蒙",
+      "kind": "以物易物",
+      "name": "染色劑基底",
+      "out": 1,
+      "cost": [
+        {
+          "name": "高級絲綢",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "西蒙",
+      "kind": "以物易物",
+      "name": "布料加工設備設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "幽靈螢火蟲",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "西蒙",
+      "kind": "以物易物",
+      "name": "防禦製作台設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "雕琢橄欖石S",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "西蒙",
+      "kind": "以物易物",
+      "name": "布料+",
+      "out": 10,
+      "cost": [
+        {
+          "name": "完美繃帶",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "羅傑姆",
+      "kind": "以物易物",
+      "name": "絲綢",
+      "out": 4,
+      "cost": [
+        {
+          "name": "瑞可塔起司沙拉",
+          "qty": 1
+        }
+      ],
+      "limit": "2",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "羅傑姆",
+      "kind": "以物易物",
+      "name": "高級絲綢",
+      "out": 4,
+      "cost": [
+        {
+          "name": "奶油醬牛排",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "傑米",
+      "kind": "以物易物",
+      "name": "高級布料",
+      "out": 4,
+      "cost": [
+        {
+          "name": "蘋果舒芙蕾",
+          "qty": 1
+        }
+      ],
+      "limit": "2",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "傑米",
+      "kind": "以物易物",
+      "name": "高級布料+",
+      "out": 4,
+      "cost": [
+        {
+          "name": "蘋果鮮奶油蛋糕",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "阿蘭雯",
+      "kind": "以物易物",
+      "name": "絕招秘藥",
+      "out": 1,
+      "cost": [
+        {
+          "name": "馬鈴薯沙拉",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "阿蘭雯",
+      "kind": "以物易物",
+      "name": "精靈的痕跡",
+      "out": 1,
+      "cost": [
+        {
+          "name": "職業大師勳章",
+          "qty": 1
+        }
+      ],
+      "limit": "不限",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "奈麗絲",
+      "kind": "以物易物",
+      "name": "高級生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "銅礦石",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "奈麗絲",
+      "kind": "以物易物",
+      "name": "特殊鋼錠",
+      "out": 1,
+      "cost": [
+        {
+          "name": "合金鋼錠",
+          "qty": 2
+        }
+      ],
+      "limit": "4",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "蕾拉",
+      "kind": "以物易物",
+      "name": "紙",
+      "out": 10,
+      "cost": [
+        {
+          "name": "無主的小說書",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "卡利克斯",
+      "kind": "以物易物",
+      "name": "皮革+",
+      "out": 10,
+      "cost": [
+        {
+          "name": "格莉娜的蘋果奶茶",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "卡利克斯",
+      "kind": "以物易物",
+      "name": "檸檬",
+      "out": 3,
+      "cost": [
+        {
+          "name": "不死粉末",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "杜巴頓",
+      "npc": "卡利克斯",
+      "kind": "以物易物",
+      "name": "胡椒",
+      "out": 2,
+      "cost": [
+        {
+          "name": "不死粉末",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "冰霜峽谷",
+      "npc": "卡琳",
+      "kind": "以物易物",
+      "name": "寵物飼料",
+      "out": 10,
+      "cost": [
+        {
+          "name": "馬鈴薯湯",
+          "qty": 3
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "貝類",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "冰",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "草莓",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "胡椒",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 2000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "番茄",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 6800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "蘆筍",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "豌豆",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "高級生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "高級生皮+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "獨角仙",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "滴答螢火蟲",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "購買",
+      "name": "蜂蠟",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "生活分數7000以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "購買",
+      "name": "四葉草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 750
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "購買",
+      "name": "躲躲花",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 150
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "購買",
+      "name": "躲躲花粉末",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "凱雅拉",
+      "kind": "以物易物",
+      "name": "凝聚的風",
+      "out": 3,
+      "cost": [
+        {
+          "name": "高級木材+",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "凱雅拉",
+      "kind": "以物易物",
+      "name": "毒囊",
+      "out": 3,
+      "cost": [
+        {
+          "name": "高級木材+",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "凱雅拉",
+      "kind": "以物易物",
+      "name": "高級暴擊秘藥",
+      "out": 1,
+      "cost": [
+        {
+          "name": "冰草莓飲",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "凱雅拉",
+      "kind": "以物易物",
+      "name": "裝水的瓶子",
+      "out": 50,
+      "cost": [
+        {
+          "name": "聖水",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "以物易物",
+      "name": "四葉草",
+      "out": 3,
+      "cost": [
+        {
+          "name": "健康飲料",
+          "qty": 1
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "以物易物",
+      "name": "廢墟的魔力石",
+      "out": 1,
+      "cost": [
+        {
+          "name": "生命的魔力石",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "以物易物",
+      "name": "峽谷的魔力石",
+      "out": 1,
+      "cost": [
+        {
+          "name": "生命的魔力石",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "康納",
+      "kind": "以物易物",
+      "name": "愛心幣",
+      "out": 1,
+      "cost": [
+        {
+          "name": "燈籠鮟鱇魚",
+          "qty": 5
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "以物易物",
+      "name": "健康飲料",
+      "out": 1,
+      "cost": [
+        {
+          "name": "淨淨蘑菇孢子",
+          "qty": 5
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "以物易物",
+      "name": "四葉草",
+      "out": 8,
+      "cost": [
+        {
+          "name": "蒜香橄欖油義大利麵",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "以物易物",
+      "name": "藥品加工設備設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "毒囊",
+          "qty": 3
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "基利安",
+      "kind": "以物易物",
+      "name": "藥品製作台設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "夕陽蝴蝶",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "阿爾米斯",
+      "kind": "以物易物",
+      "name": "銀合金錠",
+      "out": 1,
+      "cost": [
+        {
+          "name": "特殊鋼錠",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "伺服器共用；S1實際開放以客戶端為準",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "阿爾米斯",
+      "kind": "以物易物",
+      "name": "銅礦石",
+      "out": 10,
+      "cost": [
+        {
+          "name": "白銅礦石",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "阿爾米斯",
+      "kind": "以物易物",
+      "name": "金屬加工設備設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "煤炭",
+          "qty": 20
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "阿爾米斯",
+      "kind": "以物易物",
+      "name": "武器製作台設計圖(3級)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "耐熱繃帶",
+          "qty": 5
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "庫漢",
+      "npc": "阿爾米斯",
+      "kind": "以物易物",
+      "name": "聖水",
+      "out": 10,
+      "cost": [
+        {
+          "name": "解除詛咒藥水",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "萊爾特丘陵",
+      "npc": "休馬斯",
+      "kind": "以物易物",
+      "name": "古樸的包裝紙",
+      "out": 1,
+      "cost": [
+        {
+          "name": "裝水的瓶子",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "萊爾特丘陵",
+      "npc": "休馬斯",
+      "kind": "以物易物",
+      "name": "優秀繃帶",
+      "out": 5,
+      "cost": [
+        {
+          "name": "沙威瑪",
+          "qty": 1
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "高級生皮+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "最高級生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "最高級蜘蛛絲",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "錢幣瓢蟲",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "單寧粉末",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "樹液",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "購買",
+      "name": "蜂蠟",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "血紅藥草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "箭花",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "四葉草",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 750
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "傷痕花",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "傷痕花粉末",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "增幅蘑菇",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "購買",
+      "name": "增幅蘑菇汁液",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "清淡的肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "貝類",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "鹽",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "辣椒粉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "大蒜",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "檸檬",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "白蘿蔔",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "聖水",
+      "out": 1,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 10
+        }
+      ],
+      "limit": "20",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "寵物飼料",
+      "out": 1,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 10
+        }
+      ],
+      "limit": "20",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "馬鈴薯沙拉",
+      "out": 2,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 5
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "蘋果汁",
+      "out": 2,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 5
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "蘋果沙拉",
+      "out": 2,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 5
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "烤肉",
+      "out": 2,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 5
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "美乃滋炒肉",
+      "out": 2,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 5
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "料理材料選擇箱",
+      "out": 1,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 40
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "支配的圖樣選擇箱",
+      "out": 1,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 40
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "染色劑選擇箱",
+      "out": 1,
+      "cost": [
+        {
+          "name": "愛心幣",
+          "qty": 40
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "珍妮佛",
+      "kind": "購買",
+      "name": "共鳴板",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "4",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "以物易物",
+      "name": "最高級絲綢",
+      "out": 5,
+      "cost": [
+        {
+          "name": "最高級木材",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "以物易物",
+      "name": "礦山的魔力石",
+      "out": 1,
+      "cost": [
+        {
+          "name": "生命的魔力石",
+          "qty": 1
+        }
+      ],
+      "limit": "5",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "吉爾摩",
+      "kind": "以物易物",
+      "name": "曠野的魔力石",
+      "out": 1,
+      "cost": [
+        {
+          "name": "生命的魔力石",
+          "qty": 1
+        }
+      ],
+      "limit": "10",
+      "reset": "每日",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "史恩",
+      "kind": "以物易物",
+      "name": "裝水的瓶子",
+      "out": 10,
+      "cost": [
+        {
+          "name": "傷痕花",
+          "qty": 10
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "史恩",
+      "kind": "以物易物",
+      "name": "用心準備的花束",
+      "out": 1,
+      "cost": [
+        {
+          "name": "古樸的包裝紙",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "艾頓",
+      "kind": "以物易物",
+      "name": "銀合金錠",
+      "out": 10,
+      "cost": [
+        {
+          "name": "鱸魚辣魚湯",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "艾琳",
+      "kind": "以物易物",
+      "name": "銀合金錠",
+      "out": 1,
+      "cost": [
+        {
+          "name": "特殊鋼錠",
+          "qty": 3
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "艾琳",
+      "kind": "以物易物",
+      "name": "銀合金錠",
+      "out": 1,
+      "cost": [
+        {
+          "name": "合金鋼錠",
+          "qty": 30
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "貝蒂",
+      "kind": "以物易物",
+      "name": "落葉蛾",
+      "out": 10,
+      "cost": [
+        {
+          "name": "用心準備的花束",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "班克爾",
+      "npc": "康格",
+      "kind": "以物易物",
+      "name": "卓越恢復藥水",
+      "out": 10,
+      "cost": [
+        {
+          "name": "豆乳防風草蛋糕",
+          "qty": 1
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "山米爾平原",
+      "npc": "伊萊恩",
+      "kind": "以物易物",
+      "name": "皮革+",
+      "out": 3,
+      "cost": [
+        {
+          "name": "隕鐵礦石",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "山米爾平原",
+      "npc": "伊萊恩",
+      "kind": "以物易物",
+      "name": "柔軟原木",
+      "out": 3,
+      "cost": [
+        {
+          "name": "最高級原木+",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "山米爾平原",
+      "npc": "伊萊恩",
+      "kind": "以物易物",
+      "name": "堅硬原木",
+      "out": 3,
+      "cost": [
+        {
+          "name": "最高級原木+",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "砂紙",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 9000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "生活分數7000以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "蜂蠟",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3600
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "生活分數7000以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "蝴蝶蜻蜓",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "羊毛",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 500
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "生活分數7000以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "最高級生皮+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "錢幣瓢蟲",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "最高級生皮",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "最高級蜘蛛網",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 900
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "裝飾製作零件",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 5000
+        }
+      ],
+      "limit": "25",
+      "reset": "每週",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "裝飾製作零件+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 18000
+        }
+      ],
+      "limit": "16",
+      "reset": "每週",
+      "condition": "裝飾分數1900以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "高級裝飾製作零件",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 35000
+        }
+      ],
+      "limit": "7",
+      "reset": "每週",
+      "condition": "裝飾分數5500以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "座標轉換計",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 550000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "裝飾分數2600以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "購買",
+      "name": "魔力訊號加速器",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 750000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "裝飾分數5200以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "美乃滋炒肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "3",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "馬鈴薯沙拉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "3",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 250
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "清淡的肉",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 400
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "大蒜",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "草莓",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "檸檬",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "胡蘿蔔",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 4200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "番茄",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 6800
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "生薑",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 7300
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "高登",
+      "kind": "購買",
+      "name": "白蘿蔔",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 10000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "佛瑞哲",
+      "kind": "購買",
+      "name": "鹽",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1000
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "佛瑞哲",
+      "kind": "購買",
+      "name": "糖",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 1200
+        }
+      ],
+      "limit": "30",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "購買",
+      "name": "裂葉幼苗",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 13500
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "裝飾分數4200以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "購買",
+      "name": "複葉幼苗",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 5000
+        }
+      ],
+      "limit": "10",
+      "reset": "每週",
+      "condition": "裝飾分數200以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "購買",
+      "name": "尖葉幼苗",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 7500
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "裝飾分數2600以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "購買",
+      "name": "圓葉幼苗",
+      "out": 1,
+      "cost": [
+        {
+          "name": "金幣",
+          "qty": 3000
+        }
+      ],
+      "limit": "10",
+      "reset": "每週",
+      "condition": "裝飾分數50以上",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "以物易物",
+      "name": "變形的魔力石",
+      "out": 7,
+      "cost": [
+        {
+          "name": "生命的魔力石",
+          "qty": 7
+        }
+      ],
+      "limit": "5",
+      "reset": "每週",
+      "condition": "伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "以物易物",
+      "name": "最高級皮革+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "南瓜湯",
+          "qty": 2
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "以物易物",
+      "name": "最高級木材+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "南瓜湯",
+          "qty": 2
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "以物易物",
+      "name": "裝飾製作零件+",
+      "out": 3,
+      "cost": [
+        {
+          "name": "南瓜湯",
+          "qty": 1
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "裝飾分數1900以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛蓮",
+      "kind": "以物易物",
+      "name": "高級裝飾製作零件",
+      "out": 3,
+      "cost": [
+        {
+          "name": "綠茶可麗餅蛋糕",
+          "qty": 2
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "裝飾分數5500以上；伺服器共用",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "艾莉娜",
+      "kind": "以物易物",
+      "name": "最高級布料+",
+      "out": 1,
+      "cost": [
+        {
+          "name": "綠茶可麗餅蛋糕",
+          "qty": 2
+        }
+      ],
+      "limit": "2",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "以物易物",
+      "name": "箭花",
+      "out": 10,
+      "cost": [
+        {
+          "name": "藍色繡球花",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "以物易物",
+      "name": "躲躲花",
+      "out": 10,
+      "cost": [
+        {
+          "name": "藍色繡球花",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "以物易物",
+      "name": "傷痕花",
+      "out": 10,
+      "cost": [
+        {
+          "name": "藍色繡球花",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "以物易物",
+      "name": "鎮靜草",
+      "out": 10,
+      "cost": [
+        {
+          "name": "藍色繡球花",
+          "qty": 10
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "艾明馬夏",
+      "npc": "黛兒",
+      "kind": "以物易物",
+      "name": "禮物用花束",
+      "out": 1,
+      "cost": [
+        {
+          "name": "黏土",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "毒囊",
+      "out": 2,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 20000
+        }
+      ],
+      "limit": "不限",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "染色劑基底",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 80000
+        }
+      ],
+      "limit": "3",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "喵喵魔法榴彈",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 80000
+        }
+      ],
+      "limit": "不限",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "可愛貓耳",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 4000000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "伐木工頭巾",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 4000000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "伐木工制服(女性用)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 4000000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "伐木工制服(男性用)",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 4000000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "購買",
+      "name": "伐木工靴",
+      "out": 1,
+      "cost": [
+        {
+          "name": "喵幣",
+          "qty": 4000000
+        }
+      ],
+      "limit": "1",
+      "reset": "每週",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "以物易物",
+      "name": "新芽蘑菇",
+      "out": 1,
+      "cost": [
+        {
+          "name": "血紅藥草",
+          "qty": 1
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "以物易物",
+      "name": "愛心幣",
+      "out": 1,
+      "cost": [
+        {
+          "name": "擠著吃的點心",
+          "qty": 1
+        }
+      ],
+      "limit": "3",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "以物易物",
+      "name": "鹽",
+      "out": 2,
+      "cost": [
+        {
+          "name": "旅行者點心",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "以物易物",
+      "name": "糖",
+      "out": 2,
+      "cost": [
+        {
+          "name": "繃帶",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    },
+    {
+      "region": "地下城",
+      "npc": "貓商人",
+      "kind": "以物易物",
+      "name": "高麗菜",
+      "out": 2,
+      "cost": [
+        {
+          "name": "恢復藥水",
+          "qty": 100
+        }
+      ],
+      "limit": "1",
+      "reset": "每日",
+      "condition": "",
+      "source": "https://starmoon.game-db.tw/game-data/special-shops/"
+    }
+  ],
+  "counts": {
+    "recipes": 184,
+    "processing": 75,
+    "trades": 243,
+    "npcs": 46,
+    "regions": 10,
+    "buy": 129,
+    "exchange": 114
+  },
+  "scope": "第三方台服資料首批收錄；75 條加工配方；其他製作與特殊商店僅部分。未收錄不代表不存在；名稱別名及開放狀態以客戶端為準。"
+}

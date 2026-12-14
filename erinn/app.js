@@ -31,7 +31,7 @@ function toggle(i){saved=saved.includes(i)?saved.filter(x=>x!==i):[...saved,i];p
 const heading=(i,t,l='',a='查看更多')=>'<div class="line"><h2>'+icon(i)+t+'</h2>'+(l?'<a href="#'+l+'">'+a+'　→</a>':'')+'</div>'
 const form='<form class="search" onsubmit="event.preventDefault();search(this.q.value)">'+icon('search')+'<input name="q" type="search" aria-label="搜尋攻略" placeholder="搜尋職業、符文、副本或素材…" autocomplete="off"><button class="go">搜尋</button></form>'
 function search(s){const target='#guides/'+encodeURIComponent(s.trim());if(location.hash===target)render();else location.hash=target}
-function feed(n){return '<div class="box feed">'+news.slice(0,n).map(([d,c,t],i)=>'<button class="item" onclick="read('+(100+i)+')"><time>'+d+'</time><span class="tag t'+c+'">'+c+'</span><strong>'+t+'</strong><span>›</span></button>').join('')+'</div>'}
+function feed(n){return '<div class="box feed">'+news.map(([d,c,t],i)=>({d,c,t,i})).sort((a,b)=>b.d.localeCompare(a.d)||b.i-a.i).slice(0,n).map(({d,c,t,i})=>'<button class="item" onclick="read('+(100+i)+')"><time>'+d+'</time><span class="tag t'+c+'">'+c+'</span><strong>'+t+'</strong><span>›</span></button>').join('')+'</div>'}
 function read(i){let [c,t,s,k,...ps]=i>=100?news[i-100]:rows[i]
 $('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>2026.12.14 查核 · '+(kr?'韓服日期以 KST 為準':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
 dialog.showModal();dialog.scrollTop=0}

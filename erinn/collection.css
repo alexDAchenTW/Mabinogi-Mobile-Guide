@@ -1,0 +1,178 @@
+#codexBook{--bg:#faf9f4;--panel:#fffefa;--sub:#f0f5ef;--line:#dbe3da;--text:#243c38;--muted:#546e65;--gold:#176554;--teal:#237665;--orange:#865411;--radius:14px}
+#codexBook *{box-sizing:border-box}
+#codexBook{scroll-behavior:smooth}
+#codexBook{margin:0;background:radial-gradient(ellipse at 80% 0%,#faf9f4 0%,transparent 45%),var(--bg);color:var(--text);font:15px/1.65 system-ui,"Microsoft JhengHei",sans-serif}
+#codexBook button,#codexBook input,#codexBook select{font:inherit}
+#codexBook button,#codexBook a,#codexBook input,#codexBook select{outline-offset:4px}
+#codexBook button{cursor:pointer;color:inherit;border:1px solid var(--line);background:var(--sub);border-radius:8px;padding:9px 13px}
+#codexBook button:hover{border-color:var(--gold)}
+#codexBook button[aria-pressed=true],#codexBook .active{background:#dcefe6;border-color:var(--gold);color:#124e42}
+#codexBook button:focus-visible,#codexBook a:focus-visible,#codexBook input:focus-visible,#codexBook select:focus-visible{outline:2px solid var(--teal)}
+#codexBook a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+#codexBook h1,#codexBook h2,#codexBook h3,#codexBook p{margin:0}
+#codexBook h1{font-size:clamp(30px,5vw,48px);line-height:1.2;letter-spacing:-.03em}
+#codexBook h2{font-size:23px;line-height:1.4}
+#codexBook h3{font-size:16px}
+#codexBook small,#codexBook .muted{color:var(--muted)}
+#codexBook .eyebrow{font-size:12px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+#codexBook .wrap{max-width:1440px;padding:0 28px;margin:auto}
+#codexBook .header{padding:38px 0 24px;border-bottom:1px solid var(--line)}
+#codexBook .hero{display:flex;justify-content:space-between;align-items:end;gap:24px}
+#codexBook .hero p{color:var(--muted);max-width:760px;margin-top:13px}
+#codexBook .stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+#codexBook .stat{background:#fffefa;border:1px solid var(--line);border-radius:10px;padding:10px 17px;min-width:110px}
+#codexBook .stat b{display:block;font-size:23px;line-height:1.2;color:var(--gold)}
+#codexBook .stat span{font-size:12px;color:var(--muted)}
+#codexBook .nav{display:flex;gap:8px;flex-wrap:wrap;padding:16px 0;position:sticky;top:0;z-index:3;background:#faf9f4f5;border-bottom:1px solid var(--line)}
+#codexBook .nav button{min-width:110px}
+#codexBook .main{padding:24px 0 48px}
+#codexBook .layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:20px;align-items:start}
+#codexBook .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+#codexBook .sidebar{padding:16px;position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}
+#codexBook .sidebar h3{margin-bottom:12px}
+#codexBook .field{width:100%;color:var(--text);background:#ffffff;border:1px solid #cbd8cf;border-radius:8px;padding:9px 11px;min-width:0}
+#codexBook input::placeholder{color:#61776c}
+#codexBook .family{margin-top:17px}
+#codexBook .family-label{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.06em;margin-bottom:5px}
+#codexBook .classBtn{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;margin:4px 0;padding:8px 10px;background:transparent}
+#codexBook .dot{color:var(--gold);font-size:11px}
+#codexBook .topline{display:flex;align-items:start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#codexBook .pill{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:2px 10px;font-size:12px;color:var(--muted)}
+#codexBook .korean{font-size:13px;color:var(--muted);margin-left:7px;font-weight:400}
+#codexBook .notice{background:#e9f3ed;border-left:3px solid var(--teal);padding:11px 14px;margin:14px 0;color:#31564a;font-size:13px}
+#codexBook .tabs{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0}
+#codexBook .build-title{font-size:18px;color:var(--gold);font-weight:700}
+#codexBook .build-meta{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 16px}
+#codexBook .slot-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+#codexBook .slot{min-height:128px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:6px;background:linear-gradient(145deg,#fffef9,#f3f7f2);border:1px solid var(--line);padding:13px;border-radius:10px;position:relative}
+#codexBook .slot[data-type=武器]{border-color:#d0ae71}
+#codexBook .slot[data-type=徽章]{border-color:#d0ae71}
+#codexBook .slot-type{color:var(--muted);font-size:12px}
+#codexBook .slot-icon{width:28px;height:28px;display:grid;place-items:center;border:1px solid #a57b36;border-radius:8px;background:#fcf2dc;color:var(--gold);font-size:15px;line-height:1}
+#codexBook .slot button.rname{background:none;border:0;padding:0;text-align:left;color:var(--gold);font-weight:700;overflow-wrap:anywhere}
+#codexBook .slot .own{font-size:12px;color:var(--muted);margin-top:auto}
+#codexBook .own input{accent-color:var(--teal);margin-right:6px}
+#codexBook .slot .field{font-size:13px;padding:6px;margin-top:3px}
+#codexBook .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+#codexBook .primary{background:var(--gold);color:#ffffff;border-color:var(--gold);font-weight:700}
+#codexBook .section{margin-top:20px}
+#codexBook .split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#codexBook .tablewrap{overflow-x:auto}
+#codexBook table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+#codexBook th{color:var(--muted);font-size:12px;font-weight:600;background:#e7f1e9}
+#codexBook th,#codexBook td{padding:11px 12px;border-bottom:1px solid #dde5db;vertical-align:top}
+#codexBook td b{color:var(--gold)}
+#codexBook .rune-link{border:0;background:none;color:var(--gold);padding:0;text-align:left;font-weight:700}
+#codexBook .rune-link:hover{text-decoration:underline}
+#codexBook .progress{height:8px;border-radius:999px;background:#dde6dc;overflow:hidden;margin:9px 0 14px}
+#codexBook .progress>div{height:100%;background:var(--teal);transition:width .2s}
+#codexBook .filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:16px 0}
+#codexBook .catalog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+#codexBook .rune-card{border:1px solid var(--line);border-radius:10px;background:#fffefa;padding:12px;min-width:0}
+#codexBook .rune-card p{font-size:13px;margin:8px 0;min-height:42px;color:var(--muted)}
+#codexBook .rune-card .rune-link{font-size:16px}
+#codexBook .cardtop{display:flex;gap:8px;align-items:center;justify-content:space-between}
+#codexBook .collection-line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#codexBook .collection-line label{font-size:13px}
+#codexBook .collection-line input{accent-color:var(--teal)}
+#codexBook .source-list li{margin:10px 0}
+#codexBook .foot{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:12px}
+#codexBook .hide{display:none!important}
+#codexBook dialog{color:var(--text);background:var(--panel);border:1px solid var(--gold);border-radius:14px;padding:22px;width:min(540px,calc(100% - 32px))}
+#codexBook dialog::backdrop{background:#000b}
+#codexBook dialog p{margin:12px 0}
+#codexBook #toast{position:fixed;bottom:24px;right:24px;background:#eaf4ea;border:1px solid var(--teal);padding:10px 18px;border-radius:10px;z-index:10;max-width:calc(100% - 48px)}
+#codexBook .compare-select{display:flex;flex-wrap:wrap;gap:10px;margin:15px 0}
+#codexBook .compare-select select{width:auto;flex:1;min-width:150px}
+#codexBook #compareTable td{min-width:155px}
+#codexBook #compareTable td:first-child{min-width:92px;color:var(--muted)}
+@media(max-width:1100px){#codexBook .slot-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:760px){#codexBook .wrap{padding:0 14px}
+#codexBook .header{padding:24px 0 16px}
+#codexBook .hero{display:block}
+#codexBook .stats{gap:6px}
+#codexBook .stat{min-width:0;flex:1;padding:8px}
+#codexBook .stat b{font-size:19px}
+#codexBook .stat span{font-size:11px}
+#codexBook .layout{display:block}
+#codexBook .sidebar{position:static;max-height:none;margin-bottom:14px}
+#codexBook .sidebar .family{display:inline-block;vertical-align:top;width:calc(50% - 6px);margin:10px 3px 0}
+#codexBook .classBtn{font-size:13px}
+#codexBook .panel{padding:14px}
+#codexBook .slot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#codexBook .split{grid-template-columns:1fr}
+#codexBook .filters{grid-template-columns:1fr 1fr}
+#codexBook .filters input{grid-column:1/-1}
+#codexBook .nav{overflow-x:auto;flex-wrap:nowrap}
+#codexBook .nav button{min-width:92px;padding:8px}
+#codexBook .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#codexBook .rune-card{padding:10px}
+#codexBook .rune-card p{min-height:0}
+#codexBook .main{padding-top:14px}
+}
+@media(max-width:380px){#codexBook .catalog-grid{grid-template-columns:1fr}
+#codexBook .slot-grid{grid-template-columns:1fr 1fr}
+#codexBook .stat b{font-size:17px}
+}
+@media print{#codexBook{background:white;color:black}
+#codexBook .nav,#codexBook .sidebar,#codexBook .actions,#codexBook .own,#codexBook .filters,#codexBook .foot,#codexBook dialog{display:none!important}
+#codexBook .layout{display:block}
+#codexBook .panel,#codexBook .slot{background:white;border-color:#bbb;color:black}
+#codexBook .slot button.rname,#codexBook .rune-link,#codexBook .build-title{color:black}
+#codexBook .muted,#codexBook .slot-type,#codexBook .korean,#codexBook .notice{color:#555}
+#codexBook .slot-grid{grid-template-columns:repeat(5,1fr)}
+#codexBook .header{padding:10px 0}
+#codexBook .wrap{padding:0}
+#codexBook .panel{break-inside:avoid}
+#codexBook .stat{background:white;color:black}
+#codexBook .stat b{color:black}
+}
+#codexBook .life-filters{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:16px 0}
+#codexBook .life-filters>.field{flex:1 1 180px;min-width:0;width:auto}
+#codexBook .life-qty{flex:0 1 140px;color:var(--muted);font-size:13px}
+#codexBook .life-qty .field{width:100%;margin-top:4px}
+#codexBook .life-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:12px}
+#codexBook .life-card{background:var(--sub);border:1px solid var(--line);padding:13px;border-radius:var(--radius);min-width:0;overflow-wrap:anywhere}
+#codexBook .life-card h3{font-size:16px;margin:0 0 6px}
+#codexBook .life-card p{margin:6px 0}
+#codexBook .life-mats{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#codexBook .life-mat{font-size:13px;padding:5px 8px;white-space:normal;overflow-wrap:anywhere;text-align:left;color:var(--teal)}
+#codexBook .life-meta,#codexBook .life-src{font-size:12px;color:var(--muted)}
+#codexBook .life-src{color:var(--teal)}
+#codexBook .life-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+#codexBook .life-detail{border:1px solid var(--gold);background:var(--panel);border-radius:var(--radius);padding:16px;margin-bottom:16px}
+#codexBook .life-detail h3,#codexBook .life-resultgroup h3{margin:10px 0}
+#codexBook .life-detail details,#codexBook #lifeMatResults details{margin-top:14px}
+#codexBook .life-detail summary,#codexBook #lifeMatResults summary{cursor:pointer;color:var(--gold)}
+#codexBook .life-table{width:100%;min-width:650px;border-collapse:collapse;font-size:14px}
+#codexBook .life-table th,#codexBook .life-table td{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#codexBook .life-resultgroup{margin:18px 0}
+#codexBook .life-empty{color:var(--muted);padding:16px}
+#codexBook .tablewrap{overflow-x:auto}
+@media(max-width:600px){#codexBook .life-filters>.field,#codexBook .life-qty{flex-basis:100%}
+#codexBook .life-detail{padding:12px}
+}
+#codexBook .tr-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin:12px 0}
+#codexBook .tr-stats strong{font-size:23px;color:var(--gold)}
+#codexBook .tr-star{padding:4px 8px;font-size:19px;line-height:1.2;color:var(--gold);flex:none;min-width:33px}
+#codexBook .tr-star[aria-pressed="true"]{color:#8b6016;background:#fdf2da;border-color:#d3b574}
+#codexBook .tr-mat-wrap{display:inline-flex;align-items:center;gap:2px;max-width:100%;flex-wrap:wrap}
+#codexBook .tr-fields{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#codexBook .tr-fields label{flex:1 1 90px;min-width:0;font-size:12px;color:var(--muted)}
+#codexBook .tr-fields label:last-child{flex-basis:100%}
+#codexBook .tr-input{width:100%;min-width:0;margin-top:4px}
+#codexBook .tr-count{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+#codexBook .tr-count strong{font-variant-numeric:tabular-nums}
+#codexBook #tracker progress{width:100%;height:8px;accent-color:var(--teal)}
+#codexBook .tr-log{border-top:1px solid var(--line);padding:9px 0;overflow-wrap:anywhere;display:grid;gap:4px}
+#codexBook .tr-log .tr-star{justify-self:start}
+#codexBook .tr-pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#codexBook #tracker summary{cursor:pointer;color:var(--gold);padding:6px 0}
+#codexBook #tracker .topline{align-items:flex-start}
+#codexBook #tracker article.panel>h3{margin-top:26px}
+#codexBook .tr-mat-wrap .life-mat{max-width:100%}
+@media(max-width:600px){#codexBook .tr-stats{grid-template-columns:1fr}
+#codexBook .tr-count button{min-height:36px}
+}
+

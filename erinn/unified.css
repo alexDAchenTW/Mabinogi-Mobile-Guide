@@ -1,0 +1,56 @@
+[hidden]{display:none!important}
+#codexBook{width:min(1180px,89%);margin:0 auto;min-height:65vh}
+#codexBook h2,#codexBook h3{display:block;letter-spacing:.02em;line-height:1.45}
+#codexBook .book-title{display:flex;align-items:center;gap:15px;margin-top:30px}
+#codexBook .book-title h1{color:#1a493f;font-size:30px;text-shadow:none;margin:0;line-height:1.4}
+#codexBook .book-title span{color:#196251;background:#e5f0e9;padding:4px 12px;font-size:13px;border-radius:20px}
+#codexBook .panel{box-shadow:0 3px 12px #2f503809}
+#codexBook .sidebar{top:12px;max-height:calc(100vh - 24px)}
+#codexBook .classBtn.active,#codexBook button[aria-pressed=true],#codexBook button.primary{background:#196251;color:#fff;border-color:#196251}
+#codexBook button.active .korean,#codexBook button[aria-pressed=true] .korean{color:#e7f5ee}
+#codexBook .pill{padding:4px 10px;line-height:1.45}
+#codexBook .slot{background:linear-gradient(145deg,#fffefa,#edf4ec)}
+#codexBook .rune-card,#codexBook .life-card{background:#fafbf6}
+#codexBook .rune-card:hover,#codexBook .life-card:hover{border-color:#91b4a4}
+#codexBook .slot-icon{background:#ffefce;color:#805715}
+#codexBook .filters{align-items:stretch}
+#codexBook .tr-star[aria-pressed=true]{background:#fff0ce;color:#8d5810;border-color:#b69453}
+#codexBook input[type=checkbox]{width:16px;height:16px}
+#codexBook label{margin:0}
+#codexBook .view{scroll-margin-top:180px}
+#codexBook dialog{margin:auto}
+#codexBook dialog::backdrop{background:#0b2826a3}
+#codexBook details{padding:14px}
+#codexBook .topline>*{min-width:0}
+#codexBook button{overflow-wrap:anywhere}
+#codexBook .tablewrap{overflow:auto}
+#codexBook .main{padding-top:18px}
+#codexBook .tr-stats{min-width:0}
+#codexBook .tr-log,.life-grid,.life-card,.layout>*{min-width:0}
+#region .wrap{align-items:center;gap:6px 18px}
+#region a{white-space:nowrap}
+#region a.active{color:#ffdf9b;text-decoration:underline;text-underline-offset:5px}
+.global-hits{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+@media(max-width:1100px){#region .wrap{gap:6px 12px;font-size:13px}}
+@media(max-width:960px){#region .wrap{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between}#region strong{display:none}#region .switch{grid-column:5/6;text-align:right}}
+@media(max-width:760px){#codexBook{width:92%}#codexBook .sidebar{max-height:none}#codexBook .book-title{margin-top:20px}#codexBook .book-title h1{font-size:25px}#region .wrap{display:flex;gap:6px 0;justify-content:start}#region .wrap a{width:25%;text-align:center;font-size:13px}#region .wrap a.switch{width:auto;margin-left:auto;color:#ffdf9b}#region strong{display:block;width:auto;font-size:12px}#region a.active{text-underline-offset:2px}#codexBook .field{font-size:16px}#codexBook .filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{header,#region,footer,.book-title{display:none!important}}
+#atlas .poster:nth-child(1):before{background-image:url(0.webp)}
+#atlas .poster:nth-child(2):before{background-image:url(1.webp)}
+#atlas .poster:nth-child(3):before{background-image:url(2.webp)}
+.odds-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.odds{padding:18px 23px;margin-bottom:18px;min-width:0}
+.odds h3{margin:0 0 15px;font-size:21px}
+.odds a{color:#196251;text-decoration:underline}
+.odds p{font-size:14px;color:#51685f}
+.odds-bar{display:grid;grid-template-columns:74px 1fr 95px;align-items:center;gap:5px;font-variant-numeric:tabular-nums}
+.odds-bar b{text-align:right;font-size:14px}
+.odds meter{width:100%;accent-color:#196251}
+.odds meter::-webkit-meter-optimum-value{background:#268575}
+.odds button:disabled{opacity:.5;cursor:default}
+.odds label{max-width:100%;margin:6px 0}
+.odds select,.odds input{min-width:0}
+@media(max-width:820px){.odds-grid{display:block}.odds{padding:14px}.odds .filters{margin:10px 0}}
+@media(max-width:760px){#region .wrap strong{flex:1 0 50%;order:-2;text-align:left}#region .wrap a.switch{flex:1 0 50%;order:-1;text-align:right}#region .wrap a:not(.switch){width:25%}.search input{font-size:14px}}
+.chance-hot{color:white;background:#195449bd;padding:4px 10px;border-radius:18px}
+@media(max-width:540px){.hot{font-size:11px}.chance-hot{padding:4px 6px}.drop strong{grid-row:1/4}.drop .tag,.drop b{grid-column:2}.drop{row-gap:4px}}

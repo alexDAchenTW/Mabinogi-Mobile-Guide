@@ -1,0 +1,57 @@
+const anchorData={time:'',url:'',checked:'2026-12-14',reset:''}
+const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
+const loot=[]
+function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
+const sc='死卡斯',ka='卡布拉克',ru='倫達深淵',dec='符文刻印裝飾 ★10／★10+、符文結合裝飾 ★10／★10+',stat='雕像箱（銅／銀／金）、雕像箱（銅／銀／金，可交易一次版）、雕像箱（原版／鑽石）'
+for(let [z,k,s] of [[sc,'p48',true],[ka,'p46',false]]){
+add(z,'非常困難 · 通關',k,'★7～10 武器／防具／飾品／徽章符文*'+(s?3:4)+'、★10 超越精髓、S2 神秘地下城次元鑰匙*'+(s?1:2)+'、賽季經驗*'+(s?200:300)+'、聖騎士神器（隨機色）、光之痕跡*120、'+(s?'月光護身符碎片、★8～10 防具／飾品賦予卷軸、S2 穩定次元鑰匙碎片*50':'遠征證明・卡布拉克*30、★8～10 武器賦予卷軸、S2 穩定次元鑰匙、上鎖神秘骰子 3983（精英～史詩）'))
+add(z,'非常困難 · 特殊',k,'★10 神話裝備、金色聖騎士神器、精英料理配方、'+(s?'赤月賦予卷軸 ★10、盛宴材料・狂風、Lost Moonscape 時裝部位、海淵裝備配方':'★10+ 傳說裝備、魔力龍鱗、'+dec))
+add(z,'重複通關',k,'愛心代幣*3、金幣*1200、賽季經驗*'+(s?'200':'300、魔物討伐證明*400'))
+add(z,'重複特殊',k,stat+(s?'':'、'+dec+'、卡拉格龍騎士時裝部位／選擇箱'))
+}
+add(ru,'通關','oq5','深淵高級～稀有神秘骰子 3983（武器／防具／飾品）*各 1、金幣*100000、賽季經驗*200')
+add(ru,'通關特殊','oq5','海淵裝備配方、海淵裝備、精英料理配方、★8～10 防具賦予卷軸、★8～10 飾品賦予卷軸、★10 神話裝備、'+dec+'、職業大師獎章、盛宴材料・不滅之火')
+add(ru,'重複特殊','oq5',dec+'、摩爾海盜時裝部位／可交易箱')
+for(let [z,x] of [['幻影錨地','幻象'],['瘋狂洞窟','捕食'],['散落水道','深海']])add(ru+'・'+z,'通關／重複特殊','oq5',x+'魔力石')
+for(let h of [false,true]){
+let t=h?'困難':'入門'
+add(ru,t+' · 計時','oq5','深淵'+(h?'稀有':'高級')+'神秘骰子 3983（武器／防具／飾品）*各 1、倫達許願壺*3、深海化石*'+(h?90:80))
+add(ru,t+' · 重複通關','oq5','賽季經驗*200、愛心代幣、魔物討伐證明*'+(h?200:100)+'、金幣*'+(h?150:100))
+add(ru,t+' · 週結算','oq5','深淵稀有神秘骰子 3983（武器／防具／飾品）*各 3、倫達許願壺*'+(h?2:1)+'、深海化石*'+(h?90:80)+'、深海化石袋、符文碎片*'+(h?150:100)+'、S2 次元鑰匙碎片*'+(h?80:40)+'、S2 穩定次元鑰匙碎片*'+(h?40:20)+'、增幅碎片*'+(h?50:30)+'、未知 ★10 武器符文碎片*2、未知 ★10 防具符文碎片*3、未知 ★10 飾品符文碎片*2、未知 ★10 徽章符文碎片、★10 超越精髓碎片*'+(h?8:5)+'、寵物裝備共鳴圖樣')
+}
+for(let z of ['紫洞','紅洞','藍洞'])add(z,'台服社群紀錄','forum',z==='藍洞'?'精靈痕跡*未定、蘑菇洞金幣*未定、魔像洞印章*未定':'金幣*未定、徽章符文*未定、符文碎片*未定'+(z==='紫洞'?'、巨大符文碎片*未定':''))
+function lootPage(){return heading('book','掉落物圖鑑')+'<p>'+(kr?'韓服 S2 公告紀錄，請勿套用至台服。':'台服 S1 社群整理，尚未逐項獲官方確認。點選來源核對原表。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(loot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(loot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
+function results(){let q=$('#find').value.toLowerCase().trim().split(/\s+/),a=loot.filter(r=>r[0].includes($('#zone').value)&&r[1].includes($('#mode').value)&&q.every(x=>r.join(' ').toLowerCase().includes(x)))
+$('#found').innerHTML='<p>'+a.length+' / '+loot.length+' 筆</p><div class="box">'+a.map(([z,m,x,n,k])=>'<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong><b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群'}[k])+' ↗</a></div>').join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
+const period=2175*60000,duration=900000
+const tw=t=>new Date(t+28800000).toISOString().slice(0,16),stamp=t=>tw(t).replace('T',' '),ms=x=>Date.parse(x+'+08:00')
+function cutoff(t){let d=new Date(t+28800000),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+(10-d.getUTCDay())%7, -2);return b<=t?b+604800000:b}
+function tracking(){let m=get('manual')[0],a=anchorData.time?ms(anchorData.time):0,t=Math.max(m||0,a||0),now=Date.now()
+if(!t||t<ms(anchorData.reset)||now>=cutoff(t)||t>now+3600000)return null
+let start=t+Math.max(0,Math.floor((now-t-duration)/period)+1)*period
+return {start,t,manual:t===m,end:cutoff(t)}}
+function tracker(){return heading('tool','紫洞追蹤')+'<p>台服 · 通往深淵的黑色坑洞　｜　台灣時間 UTC+8</p><div class="box purple"><div id="clock"></div><div id="maps"></div></div><details open><summary>校準開洞時間</summary><p>請輸入遊戲地圖顯示的開啟時間，或本次維護後親眼看到的開洞時刻。不能用發現時間或維護結束時間代替。</p><input type="datetime-local" id="anchor" aria-label="台服開洞時間"> <button class="go" onclick="calibrate()">套用時間</button> <button class="pill" onclick="put(\'manual\',[]);tick(true)">清除個人校準</button><output id="feedback"></output></details><details open><summary>進場與掉落</summary><p>先完成一次深淵入門。社群紀錄指出，開洞前約一小時可在城鎮地圖查看預告。建議預先集合，再依序完成女神庭園、冰霜峽谷、雲海曠野。紫洞與一般探索次數分開。</p><p>社群觀測每 36 小時 15 分開一次，持續 15 分鐘。本站保守地在週三 06:00 停止前一週的推算。臨時維護後請重新校準，遊戲內預告優先。通關狀態依場次保存在此瀏覽器。</p><a class="pill" href="#loot/紫洞">紫洞掉落物 →</a><p><a href="'+wiki+'" target="_blank" rel="noopener">社群時刻表 ↗</a>　<a href="https://mmd-tw.com/" target="_blank" rel="noopener">MMD 看板 ↗</a>　'+link('tw2')+'</p><small>查核日期 '+anchorData.checked+'</small></details>'}
+function calibrate(){let t=ms($('#anchor').value),now=Date.now();if(!Number.isFinite(t)||t>now+3600000||cutoff(t)<=now||t<ms(anchorData.reset)){$('#feedback').textContent='請填入本週三重置後的有效時刻，最晚可填未來一小時。';return}put('manual',[t]);tick(true);$('#feedback').textContent='已儲存於此瀏覽器。'}
+function toggleMap(i,t){let a=get('map'+t);put('map'+t,a.includes(i)?a.filter(x=>x!==i):[...a,i]);tick(true)}
+function tick(force=false){let c=$('#clock');if(!c)return;let r=tracking(),now=Date.now(),ok=r&&r.start<r.end,t=ok?r.start:0,left=t-now
+if(!ok)c.innerHTML='<h2>開洞時間待確認</h2><p>目前缺少維護後可驗證的時刻。可先核對遊戲地圖，再用下方欄位啟動倒數。</p>'
+else{let sec=Math.max(0,Math.ceil((left>0?left:left+duration)/1000)),clock=[Math.floor(sec/3600),Math.floor(sec/60)%60,sec%60].map(x=>String(x).padStart(2,'0')).join(':')
+c.innerHTML='<small>'+(r.manual?'個人校準':'<a href="'+anchorData.url+'" target="_blank" rel="noopener">社群紀錄 ↗</a>')+' · '+stamp(r.t)+'</small><h2>'+(t===r.t?'校準場次':'週期推估')+' · 距'+(left>0?'開啟':'結束')+' '+clock+'</h2><p>'+stamp(t)+' – '+stamp(t+duration).slice(11)+'</p>'+[1,2,3,4].filter(i=>t+i*period<r.end).map(i=>'<div>預估　'+stamp(t+i*period)+' – '+stamp(t+i*period+duration).slice(11)+'</div>').join('')}
+let box=$('#maps');if(force||box.dataset.key!==String(t)){box.dataset.key=t;let a=get('map'+t);box.innerHTML=ok?'<h3>本場進度 '+a.length+' / 3</h3>'+['女神庭園','冰霜峽谷','雲海曠野'].map((x,i)=>'<label><input type="checkbox" '+(a.includes(i)?'checked':'')+' onchange="toggleMap('+i+','+t+')"> '+x+'</label>').join(''):'';if($('#feedback'))$('#feedback').textContent=''}}
+setInterval(()=>tick(),1000)
+if(!kr){
+const holes=loot.filter(r=>r[4]==='forum')
+loot.length=0
+const b='巴里深淵'
+for(let [level,qty] of [['入門',50],['困難',80],['非常困難',100]])add(b,level+' · 限時挑戰','v1',(qty===50?'高級':'稀有')+'秘術骰 3205（武器／防具／飾品）*各 1、巴里深淵許願壺*3、深淵的魔石*'+qty)
+add(b,'一般通關','v1','高級～稀有秘術骰（武器／防具／飾品）*各 1、金幣*100000、上鎖菁英／史詩秘術骰')
+add(b,'非常困難 · 每區週結算上限','v1','深淵的魔石*100、巴里深淵許願壺*3、符文碎片*200、次元鑰匙碎片*120、穩定的次元鑰匙碎片*70、增幅碎片*70')
+add(b,'重複通關 · 特殊','v1','內弗隆雕像箱（銅／銀／金／原版／鑽石）*機率')
+add('週幾地下城 IV','週日 · 閃耀洞穴','v4','黃金錠堆*8')
+add('週幾地下城 IV','週日 · 璀璨宅邸','v4','粗糙的寶石')
+add('週幾地下城 IV','週日 · 燦爛遺跡','v4','高級～史詩鍊金術再燃燒催化劑')
+add('深層地下城','出口茉莉 · 玩家回報','v4','材料*未定、料理*未定、聖水*未定')
+add('城市兼職','艾明馬夏','v4','聖水*2、金幣*3240、愛心幣*2、兼職經驗*150')
+add('定期委託','冒險家公會 · 週結算','v4','菁英催化劑、秘術骰 3205、共鳴的圖紙*2')
+loot.push(...holes)
+}else{for(let i=loot.length-1;i>=0;i--)if(loot[i][4]==='forum')loot.splice(i,1)}

@@ -7,14 +7,14 @@ const s1Odds=[
  [60,39.6,0.4],
  [90,10]
 ]
-// S1 only. All 27 results for each slot match on 2026-12-15.
+// S1 only. All 27 results for each slot match on 2026-12-16.
 const slotOdds={武器:s1Odds,防具:s1Odds,飾品:s1Odds,徽章:s1Odds}
 const shardOdds=[13,45,13,12,7,3,2.5,2,1.5,1]
 const oddsSource='https://now.nexon.com/service/mabimobile-tw?page='
-const runePage=oddsSource+'6b73cdd3-d706-4326-8a18-9fedde7e3024'
+const runePage=oddsSource+'292e72c1-799d-4e87-bf90-04925a88f96c'
 const chestPage=oddsSource+'aa9ebae9-baf9-4650-aca7-dbe156f89013'
-const petPage=oddsSource+'8e1adc49-beed-4e05-babb-64e7afb8dd03'
-const petItems=['貓的鈴鐺項圈','兔子的雛菊花冠','浣熊的條紋圍巾','博美犬的小緞帶','小狐狸的楓葉斗篷','小熊的蜂蜜罐','幼狼的月亮墜飾','獵犬的遊戲用圓盤','貓頭鷹的小棲木','西施犬的小頭冠','倉鼠的點心袋']
+const petPage=oddsSource+'258d71d5-779e-4995-9df9-b37f974656f2'
+const petItems=['貓的鈴鐺項圈','兔子的雛菊花冠','浣熊的條紋圍巾','博美犬的小緞帶','小狐狸的楓葉斗篷','小熊的蜂蜜罐','幼狼的月亮墜飾','獵犬的遊戲用圓盤','貓頭鷹的小棲木','西施犬的小頭冠','倉鼠的點心袋','小熊貓的條紋緞帶']
 const petLevels=['高級','稀有','菁英','史詩','傳說']
 const petRates=petItems.map(()=>[45,30,20,4.7,0.3])
 function petUpdate(){
@@ -32,14 +32,14 @@ function petPanel(){
  <label>目標稀有度　<select id="petGrade" onchange="petUpdate()">${petLevels.map((x,i)=>'<option value="'+i+'"'+(i===4?' selected':'')+'>'+x+(i===4?'':'以上')+'</option>').join('')}</select></label>
  <label>鑑定次數　<input type="number" id="petN" min="1" max="1000000" value="10" oninput="petUpdate()"></label></div>
  <div id="petDist"></div><output id="petResult" aria-live="polite"></output>
- <p>上表為台服 11 件寵物裝備逐項核對的單次鑑定機率。累積機率假設各次獨立且機率固定。每件鑑定費 1 萬金幣，另計製作或購買成本。</p>
+ <p>上表為台服 ${petItems.length} 件寵物裝備逐項核對的單次鑑定機率。累積機率假設各次獨立且機率固定。每件鑑定費 1 萬金幣，另計製作或購買成本。</p>
  <a href="${petPage}" target="_blank" rel="noopener">NEXON NOW · 未鑑定寵物裝備 ↗</a>　<a href="${sources.petGuideTW}" target="_blank" rel="noopener">台服鑑定與交易規則 ↗</a></section>`
 }
 const chanceAtLeastOnce=(percent,trials)=>percent>=100?100:-100*Math.expm1(trials*Math.log1p(-percent/100))
 const pretty=n=>Number(n.toFixed(6)).toLocaleString('zh-TW',{maximumFractionDigits:6})
 const riskLabel=p=>p>99.999999&&p<100?'>99.999999%':pretty(p)+'%'
 function probabilityPage(){
-return heading('star','台服機率與實測')+'<p class="muted">台服 S1 · NEXON NOW 查核 2026.12.15　｜　數值可能因版本或條件改變。</p>'+
+return heading('star','台服機率與實測')+'<p class="muted">台服 S1 · NEXON NOW 查核 2026.12.16 · 符文晉階及寵物鑑定採 12/16 維護後公告表　｜　數值可能因版本或條件改變。</p>'+
 '<div class="odds-grid"><section class="box odds"><h3>賽季 1 符文晉階</h3><div class="filters"><label>部位　<select id="runeSlot" onchange="oddsUpdate()">'+Object.keys(slotOdds).map(x=>'<option>'+x+'</option>').join('')+'</select></label><label>材料等級　<select id="starLevel" onchange="oddsUpdate()">'+s1Odds.map((r,i)=>'<option value="'+i+'" '+(i===5?'selected':'')+'>★'+(i+2)+'</option>').join('')+'</select></label></div><div id="starDist"></div><p>台服 S1 四部位已逐表核對，相同星級的分布一致，含連續晉階。其他賽季不適用。</p><a target="_blank" rel="noopener" href="'+runePage+'">NEXON NOW · 符文晉階 ↗</a></section>'+
 '<section class="box odds"><h3>符文碎片寶箱</h3><div id="shardDist"></div><p>每箱期望值 <b>'+pretty(shardOdds.reduce((sum,p,i)=>sum+p*15*(i+1)/100,0))+'</b> 片。期望值是長期平均，每箱實際數量依上表分布。</p><a target="_blank" rel="noopener" href="'+chestPage+'">NEXON NOW · 符文碎片寶箱 ↗</a></section></div>'+
 '<section class="box odds"><h3>至少成功一次的機率</h3><div class="filters"><label>目標　<select id="goalOdds" onchange="oddsUpdate()"><option value="weapon">所選符文晉階至 ★8</option><option value="box">單箱取得 150 片</option><option value="custom">自訂單次機率</option></select></label><label id="customLabel" hidden>單次機率 %　<input id="singleOdds" type="number" min="0" max="100" step="any" oninput="oddsUpdate()"></label><label>嘗試次數　<input id="tries" type="number" min="1" max="1000000" value="10" oninput="oddsUpdate()"></label></div><output id="oddsAnswer" aria-live="polite"></output><p>假設每次獨立且機率固定，計算 1 − (1 − p)ⁿ。符文每次從上方所選材料等級開始，不含保底、累積加成或將結果接續晉階。</p></section>'+

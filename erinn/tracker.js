@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-15',reset:''}
+const anchorData={time:'',url:'',checked:'2026-12-16',reset:'2026-12-16T06:00'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
@@ -20,9 +20,9 @@ add(ru,t+' · 重複通關','oq5','賽季經驗*200、愛心代幣、魔物討�
 add(ru,t+' · 週結算','oq5','深淵稀有神秘骰子 3983（武器／防具／飾品）*各 3、倫達許願壺*'+(h?2:1)+'、深海化石*'+(h?90:80)+'、深海化石袋、符文碎片*'+(h?150:100)+'、S2 次元鑰匙碎片*'+(h?80:40)+'、S2 穩定次元鑰匙碎片*'+(h?40:20)+'、增幅碎片*'+(h?50:30)+'、未知 ★10 武器符文碎片*2、未知 ★10 防具符文碎片*3、未知 ★10 飾品符文碎片*2、未知 ★10 徽章符文碎片、★10 超越精髓碎片*'+(h?8:5)+'、寵物裝備共鳴圖樣')
 }
 for(let z of ['紫洞','紅洞','藍洞'])add(z,'台服社群紀錄','forum',z==='藍洞'?'精靈痕跡*未定、蘑菇洞金幣*未定、魔像洞印章*未定':'金幣*未定、徽章符文*未定、符文碎片*未定'+(z==='紫洞'?'、巨大符文碎片*未定':''))
-function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 公告紀錄，請勿套用至台服。':'台服 S1 · 2026.12.15 查核。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(loot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(loot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
+function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 公告紀錄，請勿套用至台服。':'台服 S1 · 12/16 冬季活動預定維護後至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(loot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(loot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
 function results(){let q=$('#find').value.toLowerCase().trim().split(/\s+/),a=loot.filter(r=>r[0].includes($('#zone').value)&&r[1].includes($('#mode').value)&&q.every(x=>r.join(' ').toLowerCase().includes(x)))
-$('#found').innerHTML='<p>'+a.length+' / '+loot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
+$('#found').innerHTML='<p>'+a.length+' / '+loot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
 const period=2175*60000,duration=900000
 const tw=t=>new Date(t+28800000).toISOString().slice(0,16),stamp=t=>tw(t).replace('T',' '),ms=x=>Date.parse(x+'+08:00')
 function cutoff(t){let d=new Date(t+28800000),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+(10-d.getUTCDay())%7, -2);return b<=t?b+604800000:b}
@@ -34,7 +34,7 @@ function tracker(){return heading('tool','紫洞追蹤')+'<p>台服 · 通往深
 function calibrate(){let t=ms($('#anchor').value),now=Date.now();if(!Number.isFinite(t)||t>now+3600000||cutoff(t)<=now||t<ms(anchorData.reset)){$('#feedback').textContent='請填入本週三重置後的有效時刻，最晚可填未來一小時。';return}put('manual',[t]);tick(true);$('#feedback').textContent='已儲存於此瀏覽器。'}
 function toggleMap(i,t){let a=get('map'+t);put('map'+t,a.includes(i)?a.filter(x=>x!==i):[...a,i]);tick(true)}
 function tick(force=false){let c=$('#clock');if(!c)return;let r=tracking(),now=Date.now(),ok=r&&r.start<r.end,t=ok?r.start:0,left=t-now
-if(!ok)c.innerHTML='<h2>開洞時間待確認</h2><p>目前缺少維護後可驗證的時刻。可先核對遊戲地圖，再用下方欄位啟動倒數。</p>'
+if(!ok)c.innerHTML='<h2>開洞時間待確認</h2><p>截至 '+anchorData.checked+'，尚無本次維護後可驗證的台服開洞時間。可先核對遊戲地圖，再用下方欄位啟動倒數。</p>'
 else{let sec=Math.max(0,Math.ceil((left>0?left:left+duration)/1000)),clock=[Math.floor(sec/3600),Math.floor(sec/60)%60,sec%60].map(x=>String(x).padStart(2,'0')).join(':')
 c.innerHTML='<small>'+(r.manual?'個人校準':'<a href="'+anchorData.url+'" target="_blank" rel="noopener">社群紀錄 ↗</a>')+' · '+stamp(r.t)+'</small><h2>'+(t===r.t?'校準場次':'週期推估')+' · 距'+(left>0?'開啟':'結束')+' '+clock+'</h2><p>'+stamp(t)+' – '+stamp(t+duration).slice(11)+'</p>'+[1,2,3,4].filter(i=>t+i*period<r.end).map(i=>'<div>預估　'+stamp(t+i*period)+' – '+stamp(t+i*period+duration).slice(11)+'</div>').join('')}
 let box=$('#maps');if(force||box.dataset.key!==String(t)){box.dataset.key=t;let a=get('map'+t);box.innerHTML=ok?'<h3>本場進度 '+a.length+' / 3</h3>'+['女神庭園','冰霜峽谷','雲海曠野'].map((x,i)=>'<label><input type="checkbox" '+(a.includes(i)?'checked':'')+' onchange="toggleMap('+i+','+t+')"> '+x+'</label>').join(''):'';if($('#feedback'))$('#feedback').textContent=''}}
@@ -65,4 +65,5 @@ for(const [difficulty,dice,pots,stones,runes,boost] of [['入門',3,1,50,100,30]
 }
 add(b,'重複通關','abyssTW','愛心幣*少量、金幣*少量')
 for(const area of ['深淵','團隊副本'])add(area,'寵物裝備製作材料','patch','共鳴的圖紙*未公布')
+for(const area of ['地下城','狩獵場'])add(area,'冬季慶典 · 通關（兩者合計每日上限 120）','snowShop16','冬季喵腳掌印章*60')
 }else{for(let i=loot.length-1;i>=0;i--)if(loot[i][4]==='forum')loot.splice(i,1)}

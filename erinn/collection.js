@@ -1,3 +1,14 @@
+// Apply the TW S1 recipe only to the exact pre-update ingredients.
+function readTaiwanLife(){
+ const db=JSON.parse(document.getElementById('life-data').textContent)
+ const recipe=db.recipes.find(r=>r.id==='r56'&&r.name==='增幅蘑菇汁液')
+ const m=recipe?.materials
+ if(m?.length===2&&m[0].name==='增幅蘑菇孢子'&&m[0].qty===10&&m[1].name==='咻咻蘑菇汁液'&&m[1].qty===10){
+  m[1]={name:'裝水的瓶子',qty:1}
+  recipe.source='https://tw.nexon.com/mabinogimobile/home/news/update/3586805'
+ }
+ return db
+}
 (function(){
 
 'use strict';const D=JSON.parse(document.getElementById('data').textContent), C=D.classes,R=D.runes,byId=new Map(R.map(r=>[r.id,r])), $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); const key='erinn-s1-guide-v1';let saved={owned:{},custom:{}};try{const a=JSON.parse(localStorage.getItem(key)||'null');if(a&&typeof a==='object'){saved.owned=a.owned||{};saved.custom=a.custom||{}}}catch(e){}let active=C.findIndex(c=>c.name==='樂師'),bi=0,editing=false,view='guide';const notify=t=>{const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(()=>el.hidden=true,2300)};function persist(){try{localStorage.setItem(key,JSON.stringify(saved))}catch(e){notify('瀏覽器未允許本機儲存；請匯出資料。')}}
@@ -84,7 +95,7 @@ $('#importFile').addEventListener('change',async e=>{const f=e.target.files[0];i
   if(b.id==='lifeClearShop'){$l('lifeShopQ').value='';$l('lifeRegion').value='';$l('lifeKind').value='';$l('lifeReset').value='';activeNpc=null;shopLimit=60;shops();}
   if(b.id==='lifeClearMat'){$l('lifeMatQ').value='';$l('lifeMatMatch').value='exact';reverse();}
  });
-})(JSON.parse(document.getElementById('life-data').textContent),(function lifeCore(data){
+})(readTaiwanLife(),(function lifeCore(data){
  const normalize=s=>String(s??'').normalize('NFKC').trim();
  const canonical=s=>Object.prototype.hasOwnProperty.call(data.aliases,normalize(s))?data.aliases[normalize(s)]:normalize(s);
  const match=(s,q,exact=false)=>exact?canonical(s).toLowerCase()===canonical(q).toLowerCase():canonical(s).toLowerCase().includes(canonical(q).toLowerCase());
@@ -119,7 +130,7 @@ $('#importFile').addEventListener('change',async e=>{const f=e.target.files[0];i
   return {steps,need:[...need].map(([name,qty])=>({name,qty})),spare:[...spare].filter(x=>x[1]>0).map(([name,qty])=>({name,qty})),time,warnings:[...warnings]};
  }
  return {normalize,canonical,match,findRecipes,findShops,reverse,plan,recipeById};
-})(JSON.parse(document.getElementById('life-data').textContent)));
+})(readTaiwanLife()));
 ;
 /* S1 personal tracker, embedded in index.html for offline use. */
 (function trackerApp(d,c){
@@ -172,7 +183,7 @@ $('#importFile').addEventListener('change',async e=>{const f=e.target.files[0];i
  $('trCheck').addEventListener('click',async()=>{const btn=$('trCheck');btn.disabled=true;$('trRemote').textContent='正在查詢本站資料檔…';try{if(location.protocol==='file:')throw Error('離線模式無法檢查網站');const u=new URL('data/life.json',location.href);u.searchParams.set('_',Date.now());const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const latest=await r.json();if(!Array.isArray(latest.trades)||!Array.isArray(latest.recipes))throw Error('格式不符');const diff=s.items.flatMap(i=>c.diff(c.snapshot(i.name),c.snapshot(i.name,latest))),m=new Map(latest.trades.map(t=>[c.key(t),t]));for(const x of s.routes){const a=m.get(x.id),b=c.map.get(x.id);if((a?c.sig(a):'missing')!==(b?c.sig(b):'missing'))diff.push(x.label+'：交易已變更')}$('trRemote').textContent=JSON.stringify(latest)===JSON.stringify(d)?'網站資料與此頁相同。':'網站資料與此頁不同，請重新載入網站以同步。'+(diff.length?' 收藏相關差異：'+[...new Set(diff)].slice(0,10).join('；'):' 未發現收藏相關差異。')+' 資料日期：'+(latest.updated||'—');c.reconcile(s);refresh()}catch(err){$('trRemote').textContent='無法確認網站更新：'+err.message+'。個人紀錄不受影響。'}finally{btn.disabled=false}});
  function tick(){if(view==='tracker'&&clocks()!==lastPeriod)render()}setInterval(tick,15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
  window.addEventListener('storage',e=>{if(e.key===storageKey&&e.newValue)try{s=c.sanitize(JSON.parse(e.newValue));if(view==='tracker')render();else syncStars()}catch(err){}});
-})(JSON.parse(document.getElementById('life-data').textContent),(function trackerCore(d){
+})(readTaiwanLife(),(function trackerCore(d){
  const canon=x=>{const n=String(x??'').normalize('NFKC').trim().slice(0,150);return Object.prototype.hasOwnProperty.call(d.aliases,n)?d.aliases[n]:n};
  const key=t=>JSON.stringify([t.region,t.npc,t.kind,t.name,t.cost.map(c=>c.name).sort()]);
  const map=new Map(d.trades.map(t=>[key(t),t]));
@@ -196,7 +207,7 @@ $('#importFile').addEventListener('change',async e=>{const f=e.target.files[0];i
  function reconcile(s,ms=Date.now()){for(const i of s.items){const a=snapshot(i.name),changes=diff(i.snapshot,a);if(changes.length)s.alerts.unshift({at:ms,title:i.name,detail:changes.join('\n')});i.snapshot=a}for(const r of s.routes){const t=map.get(r.id),v=t?sig(t):'missing';if(v!==r.signature){s.alerts.unshift({at:ms,title:'追蹤交易變更',detail:r.label+' → '+(t?label(t):'目前未收錄')});r.signature=v;if(t){r.label=label(t);r.goal=goal(r,t)}}}s.alerts=s.alerts.slice(0,500);s.checked=new Date(ms).toISOString()}
  function pending(s,ms=Date.now()){const a=new Map();for(const r of s.routes){const t=map.get(r.id);if(!t)continue;const n=Math.max(0,goal(r,t)-count(s,'route',r.id,t.reset,ms));if(!n)continue;for(const m of t.cost){const k=canon(m.name),v=a.get(k)||{name:k,daily:0,weekly:0};v[t.reset==='每週'?'weekly':'daily']+=m.qty*n;a.set(k,v)}}return [...a.values()].map(x=>{const i=s.items.find(i=>i.name===x.name);return {...x,stock:i?i.stock:null,missing:i?Math.max(0,x.daily+x.weekly-i.stock):null}}).sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant'))}
  return {canon,key,map,num,cap,label,sig,snapshot,diff,periods,period,blank,sanitize,record,addItem,addRoute,count,goal,change,reconcile,pending};
-})(JSON.parse(document.getElementById('life-data').textContent)));
+})(readTaiwanLife()));
 
 window.showCollection=function(v,q){
  const fields={guide:'classSearch',catalog:'query',craft:'lifeCraftQ',materials:'lifeMatQ',shops:'lifeShopQ'};

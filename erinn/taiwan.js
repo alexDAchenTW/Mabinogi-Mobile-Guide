@@ -1,7 +1,7 @@
 const kr=new URLSearchParams(location.search).has('kr')
 const base='https://alexdachentw.github.io/Mabinogi-Mobile-Guide/'
 const hub=location.hostname.endsWith('github.io')?'../':base
-Object.assign(sources,{"v4":"https://mabinogimobile.nipponhashi.com/guides/s1-daily-weekly-checklist-1208/","v1":"https://mabinogimobile.nipponhashi.com/abyss/","v3":"https://mabinogimobile.nipponhashi.com/guides/darkmage-day-one-1216/","w0":"https://mabinogimobile.nipponhashi.com/guides/unlock-gates/","w1":"https://mabinogimobile.nipponhashi.com/guides/limited-system-notices/","tw2":"https://tw.nexon.com/mabinogimobile/home/info/guide/3474661","w2":"https://tw.nexon.com/mabinogimobile/home/info/guide","officialtw":"https://tw.nexon.com/mabinogimobile/20261125s1/","z0":"https://mabinogimobile.nipponhashi.com/abyss-hole/","z3":"https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8","tw3":"https://tw.nexon.com/mabinogimobile/home/news/update/3510984"},{patch:'https://tw.nexon.com/mabinogimobile/home/news/update/3586805'})
+Object.assign(sources,{passDec:'https://tw.nexon.com/mabinogimobile/home/news/notice/3605141',warlockEvent:'https://tw.nexon.com/mabinogimobile/home/news/event/3605099',"v4":"https://mabinogimobile.nipponhashi.com/guides/s1-daily-weekly-checklist-1208/","v1":"https://mabinogimobile.nipponhashi.com/abyss/","v3":"https://mabinogimobile.nipponhashi.com/guides/darkmage-day-one-1216/","w0":"https://mabinogimobile.nipponhashi.com/guides/unlock-gates/","w1":"https://mabinogimobile.nipponhashi.com/guides/limited-system-notices/","tw2":"https://tw.nexon.com/mabinogimobile/home/info/guide/3474661","w2":"https://tw.nexon.com/mabinogimobile/home/info/guide","officialtw":"https://tw.nexon.com/mabinogimobile/20261125s1/","z0":"https://mabinogimobile.nipponhashi.com/abyss-hole/","z3":"https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8","tw3":"https://tw.nexon.com/mabinogimobile/home/news/update/3510984"},{patch:'https://tw.nexon.com/mabinogimobile/home/news/update/3586805'})
 Object.assign(sources,{
  winterTasks16:'https://tw.nexon.com/mabinogimobile/home/news/event/3605093',
  fairy16:'https://tw.nexon.com/mabinogimobile/home/news/event/3605084',
@@ -59,5 +59,30 @@ const twNews=`
 12.16|活動|冬季慶典・五項生活挑戰與營火獎勵|winterTasks16|台服 S1 官方活動，已開放，可信度高。2026/12/16 維護後至 12/30 05:59（台灣時間）。每服限領一輪，任一角色可完成，領取後無法移給其他角色。|先吃料理｜吃 10 個料理可領高級鍊金術再燃燒催化劑 5 個。每項挑戰都另送冬季生存營火套組 1 個，可用第一份設置營火，冷卻 180 秒。|取暖與演奏｜營火取暖 600 秒得金幣 20,000。為慶典演奏樂器 600 秒得符文碎片 200 個。兩項各需 10 分鐘。|堆雪人與拍照｜堆雪人一次得稀有鍊金術再燃燒催化劑 3 個。在希德斯特雪原參加冬季慶典並拍照一次得金幣 50,000。|五項合計｜冬季生存營火套組 5 個、金幣 70,000、符文碎片 200 個，高級鍊金術再燃燒催化劑 5 個、稀有鍊金術再燃燒催化劑 3 個。
 12.16|公告|Mac 遊玩問題已修正，平台支援範圍不變|mac16|台服 S1 官方公告，可信度高。營運團隊於 2026/12/16（台灣時間）確認，11/18 維護後 Mac 無法遊玩的問題已修正。macOS 仍非正式支援平台，選購電腦前請參閱官方建議規格。
 12.16|公告|冬日假期動作寶箱與冬莓紅染色劑|boxes16|台服 S1 官方商店，已開賣，可信度高。販售期間為 2026/12/16 維護後至 2027/01/13 05:59（台灣時間）。|冬日假期的動作！寶箱｜商城 → 道具商店 → 德卡。每伺服器限購 1 次，售價 2,000 德卡。開箱一次取得噴雪罐、我就是禮物、堆雪人各 1 個。動作以伺服器為單位使用，寶箱不能放入公用保管箱。|染色劑選擇箱：冬莓紅｜道具商店以 500 商城點數購買，不限次數。可從 #D94449、#CF2E33、#B71F33、#A21934、#880F0F 選一色取得 5 個指定染色劑。未拆箱時可放入公用保管箱。
+12.16|活動|暗黑術士攻略募集・投稿資格與獎勵|warlockEvent|台服 S1 官方活動，已開放，可信度高。2026/12/15 22:00 公告。自 12/16 維護後至 2027/01/13 05:59（台灣時間）。|有效投稿｜先綁定 Nexon 與 Discord 帳號。在官方 Discord 指定頻道分享暗黑術士攻略、養成心得或職業構築，標題須含 [暗黑術士養成計畫]，並附截圖或影片。得獎公告前請保留貼文。|獎勵｜有效投稿者可得時裝票券 10 張及金幣 100,000。官方另選 30 篇優秀心得，各獲 MyCard 1,000 點。每人限中獎一次，同帳號不得重複中獎。發獎日另行公告。|公開範圍｜主辦方可能將投稿內容、截圖及角色名稱用於影片或廣告，請勿附上個人資料。
+12.16|公告|冒險家通行證・70 階獎勵查詢與燃燒期間|passDec|台服 S1 官方公告，已開放，可信度高。2026/12/15 22:00 發布。活動及領獎期間為 12/16 維護後至 2027/01/13 05:59（台灣時間）。|燃燒期間｜2026/12/30 06:00 起至活動結束，免費方案獲得 2 倍冒險家點數，已啟用頂級方案者為 3 倍。倍數只適用於點數。|啟用與到期｜頂級票券售價 1,980 M 幣，發放 198 商城點數。每個角色須個別啟用。達成但未領的獎勵於結束後寄至角色信箱，未達成的獎勵消失。買票後若未及時啟用，票券失效且頂級獎勵不補寄。
 `.trim().split('\n').map(s=>s.split('|'))
 const rows=kr?krRows:twRows,news=kr?krNews:twNews
+
+function passRewards(stage){
+ const gold='未加工黃金原石',stone='粗糙的星光稜晶',ticket='頂級時裝票券',rare='稀有鍊金術再燃燒催化劑'
+ if(stage===1)return ['不死粉末',3,stone,1,ticket,10]
+ if(stage===2||stage===4)return ['粗糙的三重石英',1,'粗糙的三重石英',2,gold,5]
+ if(stage===3)return ['粗糙的暗光石',1,'粗糙的暗光石',2,gold,5]
+ if(stage===5)return ['解除詛咒藥水',10,'解除詛咒藥水',20,'神秘鑰匙耳環',1]
+ if(stage<10)return ['符文碎片',100,'符文碎片',400,gold,5]
+ if(stage===10||stage===20)return [stage===10?'粗糙的暗光石':'粗糙的三重石英',1,stone,1,ticket,10]
+ if(stage<15)return [rare,1,'菁英鍊金術再燃燒催化劑',1,gold,5]
+ if(stage===15)return ['強化再燃燒催化劑',5,'強化再燃燒催化劑',10,'史詩鍊金術再燃燒催化劑',1]
+ if(stage<20)return ['增幅碎片',10,'增幅碎片',40,gold,5]
+ if(stage<25){const item=stage<23?'符文重設稜鏡':'寶石技能雕琢器';return [item,5,item,10,gold,5]}
+ if(stage===25)return ['秘術地下城次元鑰匙',1,'高階秘術地下城次元鑰匙',1,'尋路者收藏包',1]
+ return stage%3===1?['高級鍊金術再燃燒催化劑',1,rare,1,'符文碎片',100]:[gold,2,gold,2,gold,2]
+}
+function passDetail(stage){
+ const [a,b,c,d,e,f]=passRewards(stage)
+ return '<p>免費可領　'+a+' × '+b+'</p><p>頂級加領　'+c+' × '+d+'、'+e+' × '+f+'</p>'
+}
+function passPanel(){
+ return '<section class="box"><h3>每階獎勵</h3><label>選擇階段　<select onchange="document.getElementById(\'passDetail\').innerHTML=passDetail(Number(this.value))">'+Array.from({length:70},(_,i)=>'<option value="'+(i+1)+'">第 '+(i+1)+' 階</option>').join('')+'</select></label><div id="passDetail" aria-live="polite">'+passDetail(1)+'</div><p>70 階合計（依公告加總）<br>符文碎片　免費 400，頂級另加 3,100。<br>未加工黃金原石　免費 60，頂級另加 215。</p></section>'
+}

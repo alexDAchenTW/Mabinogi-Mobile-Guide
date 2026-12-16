@@ -33,7 +33,7 @@ const form='<form class="search" onsubmit="event.preventDefault();search(this.q.
 function search(s){const target='#guides/'+encodeURIComponent(s.trim());if(location.hash===target)render();else location.hash=target}
 function feed(n){return '<div class="box feed">'+news.map(([d,c,t],i)=>({d,c,t,i})).sort((a,b)=>b.d.localeCompare(a.d)||b.i-a.i).slice(0,n).map(({d,c,t,i})=>'<button class="item" onclick="read('+(100+i)+')"><time>'+d+'</time><span class="tag t'+c+'">'+c+'</span><strong>'+t+'</strong><span>›</span></button>').join('')+'</div>'}
 function read(i){let [c,t,s,k,...ps]=i>=100?news[i-100]:rows[i]
-$('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>'+((kr?[111,112]:[1,4,9,100,101,106,107,108,109,110,111,112,113,114,115,116]).includes(i)?'2026.12.16':(kr?[103,110]:[1,2,4,7,9,10,11,12,100,107]).includes(i)?'2026.12.15':'2026.12.14')+' 查核 · '+(kr?'韓服日期以 KST 為準':k.split(' ').every(key=>sources[key]?.startsWith('https://tw.nexon.com/'))?'台服官方資料':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
+$('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>'+((kr?[111,112]:[1,4,8,9,12,100,101,106,107,108,109,110,111,112,113,114,115,116]).includes(i)?'2026.12.16':(kr?[103,110]:[1,2,4,7,9,10,11,12,100,107]).includes(i)?'2026.12.15':'2026.12.14')+' 查核 · '+(kr?'韓服日期以 KST 為準':k.split(' ').every(key=>sources[key]?.startsWith('https://tw.nexon.com/'))?'台服官方資料':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
 dialog.showModal();dialog.scrollTop=0}
 function link(k){let u=sources[k];return '<a target="_blank" rel="noopener" href="'+u+'">'+(u.includes('tw.nexon')?'台灣 NEXON':u.includes('nexon.com')?'韓國 NEXON':u.includes('gamer.com')?'巴哈姆特':'台服社群 Wiki')+' · '+u.split('/').filter(Boolean).slice(-2).join(' / ')+' ↗</a>'}
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
@@ -63,7 +63,7 @@ else content='<section class="hero"><div class="wrap"><div class="eyebrow">MABIN
 main.innerHTML=p==='home'?content:'<div class="wrap page">'+content+'</div>'
 if(main.querySelector('#list')){if($('.search'))$('.search').q.value=query;list()}
 if(p==='guides'&&query){
-if(!kr)globalResults(query);let matches=loot.filter(r=>query.toLowerCase().split(/\s+/).every(x=>r.join(' ').toLowerCase().includes(x)))
+if(!kr)globalResults(query);let matches=listedLoot.filter(r=>query.toLowerCase().split(/\s+/).every(x=>r.join(' ').toLowerCase().includes(x)))
 if(matches.length){let a=document.createElement('a');a.className='item';a.href='#loot/find/'+encodeURIComponent(query);a.textContent='查看「'+query+'」的 '+matches.length+' 筆掉落紀錄 →';$('#list').before(a)}
 if(!kr&&/機率|晉階|掉率|寶箱/.test(query))$('#list').insertAdjacentHTML('beforebegin','<a class="pill" href="#chance">台服機率與實測 →</a>');if(query.includes('紫洞'))$('#list').insertAdjacentHTML('beforebegin','<a class="pill" href="#purple">紫洞追蹤 →</a>')
 }

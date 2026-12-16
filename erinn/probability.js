@@ -56,7 +56,10 @@ function oddsUpdate(){
  let result=chanceAtLeastOnce(p,n)
  $('#oddsAnswer').textContent=Number.isInteger(n)&&n>0&&n<=1000000&&p>=0&&p<=100?(mode==='weapon'?slot+' ★'+(i+2)+' → ★8　':'')+'單次 '+pretty(p)+'%　·　'+n+' 次至少成功一次 '+(result===100&&p<100?'>99.999999%':riskLabel(result)):'請輸入 0～100% 與 1～1,000,000 次整數。'
 }
-const sampleKey=()=> 'samples-v1-'+loot[Number($('#dropPick').value)].slice(0,3).join('|')
+function sampleKey(){
+ const row=loot[Number($('#dropPick').value)]
+ return 'samples-v1-'+(row.sampleId||row.slice(0,3).join('|'))
+}
 function sampleAdd(){
  const n=$('#runsN').valueAsNumber,k=$('#winsN').valueAsNumber
  if(!Number.isInteger(n)||n<1||n>1000000||!Number.isInteger(k)||k<0||k>n){$('#sampleAnswer').textContent='請輸入有效的整數場次，成功場次不可超過有效場次。';return}

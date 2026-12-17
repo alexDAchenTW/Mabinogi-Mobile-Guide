@@ -33,7 +33,7 @@ const form='<form class="search" onsubmit="event.preventDefault();search(this.q.
 function search(s){const target='#guides/'+encodeURIComponent(s.trim());if(location.hash===target)render();else location.hash=target}
 function feed(n){return '<div class="box feed">'+news.map(([d,c,t],i)=>({d,c,t,i})).sort((a,b)=>b.d.localeCompare(a.d)||b.i-a.i).slice(0,n).map(({d,c,t,i})=>'<button class="item" onclick="read('+(100+i)+')"><time>'+d+'</time><span class="tag t'+c+'">'+c+'</span><strong>'+t+'</strong><span>›</span></button>').join('')+'</div>'}
 function read(i){let [c,t,s,k,...ps]=i>=100?news[i-100]:rows[i]
-$('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+(!kr&&k==='passDec'?passPanel():'')+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>'+((kr?[113]:[117,118]).includes(i)?'2026.12.17':(kr?[111,112]:[1,4,8,9,12,100,101,106,107,108,109,110,111,112,113,114,115,116]).includes(i)?'2026.12.16':(kr?[103,110]:[1,2,4,7,9,10,11,12,100,107]).includes(i)?'2026.12.15':'2026.12.14')+' 查核 · '+(kr?'韓服日期以 KST 為準':k.split(' ').every(key=>sources[key]?.startsWith('https://tw.nexon.com/'))?'台服官方資料':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
+$('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+(!kr&&k==='passDec'?passPanel():'')+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>'+(k.includes('krMaint17')||k.includes('krGift17')||(kr?[113]:[4,13,117,118,119]).includes(i)?'2026.12.17':(kr?[111,112]:[1,4,8,9,12,100,101,106,107,108,109,110,111,112,113,114,115,116]).includes(i)?'2026.12.16':(kr?[103,110]:[1,2,4,7,9,10,11,12,100,107]).includes(i)?'2026.12.15':'2026.12.14')+' 查核 · '+(kr?'韓服日期以 KST 為準':k.split(' ').every(key=>sources[key]?.startsWith('https://tw.nexon.com/'))?'台服官方資料':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
 dialog.showModal();dialog.scrollTop=0}
 function link(k){let u=sources[k];return '<a target="_blank" rel="noopener" href="'+u+'">'+(u.includes('tw.nexon')?'台灣 NEXON':u.includes('nexon.com')?'韓國 NEXON':u.includes('gamer.com')?'巴哈姆特':'台服社群 Wiki')+' · '+u.split('/').filter(Boolean).slice(-2).join(' / ')+' ↗</a>'}
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
@@ -74,7 +74,7 @@ if(p==='chance'&&!kr){if(loot[+q])$('#dropPick').value=String(+q);oddsUpdate();s
 if(p==='tools'){if(!kr)main.querySelector('.page .line').insertAdjacentHTML('afterend','<a class="item box" href="#chance"><strong>機率表、晉階試算與個人掉落紀錄</strong>→</a>');let d=main.querySelectorAll('details')[Number(q)||0];if(d)d.open=true;calc()}
 scrollTo(0,0)}
 const names=kr?['第三季改版待辦清單','茉莉化石兌換試算','住宅購屋試算','MML 聲部字數檢查']:['每日與每週清單','茉莉魔石兌換試算','MML 聲部字數檢查']
-const tasks=['12/16 22:59 前完成龍之血事前登錄','12/16 22:59 前完成倫達排名、秘密自警團任務及 S2 成就領獎','12/17 維護後核對符文分解與無主戰利品箱內容','12/21 04:59 前完成白色魅魔與舊區地獄成就','12/21 05:00 後先挑戰倫達新區，再安排舊區','12/28 05:00 後至官廳找艾文領新區結算','2027/01/14 04:59 前向西蒙兌換鏡片']
+const tasks=['已截止 · 12/16 22:59 前完成龍之血事前登錄','已截止 · 12/16 22:59 前完成倫達排名、秘密自警團任務及 S2 成就領獎','12/17 維護後核對符文分解與無主戰利品箱內容','12/21 04:59 前完成白色魅魔與舊區地獄成就','12/21 05:00 後先挑戰倫達新區，再安排舊區','12/28 05:00 後至官廳找艾文領新區結算','2027/01/14 04:59 前向西蒙兌換鏡片']
 const num=(id,l)=>'<label>'+l+'　<input type="number" min="0" value="0" id="'+id+'"></label>'
 function periodKey(weekly){
 const d=new Date(Date.now()+7200000)
@@ -84,7 +84,7 @@ return (weekly?'week':'day')+d.toISOString().slice(0,10)
 function checklist(){
 return [['每日',['檢查登入與限時活動','確認魔族貢品和深層地下城','週幾地下城','檢查 06:00、18:00 兼職']],['每週',['巴里深淵第一區','巴里深淵第二區','巴里深淵第三區','格里斯貝恩','白魅魔','野外首領','公會定期委託','週日地下城額外箱']]].map(([n,a],i)=>'<h3>'+n+' · '+(i?'週一':'每天')+' 06:00 重置</h3>'+a.map((t,j)=>'<label><input type="checkbox" data-period="'+periodKey(i)+'" value="'+j+'" '+(get(periodKey(i)).includes(j)?'checked':'')+'> '+t+'</label>').join('')).join('')+'<output></output>'+link('v4')
 }
-function toolsPage(){let parts=['<p>韓服預告時程，以下已換算台灣時間。勾選紀錄保存在本機。</p>'+tasks.map((s,i)=>'<label><input type="checkbox" '+(get('tasks').includes(i)?'checked':'')+'> '+s+'</label>').join('')+'<output></output>'+link('n45')+'　'+link('n49'),
+function toolsPage(){let parts=['<p>韓服第三季時程，以下已換算台灣時間。勾選紀錄保存在本機。</p>'+tasks.map((s,i)=>'<label><input type="checkbox" '+(get('tasks').includes(i)?'checked':'')+'> '+s+'</label>').join('')+'<output></output>'+link('n45')+'　'+link('n49'),
 '<p>採 6/25 韓服深海化石價格，不含第三季新商品。</p>'+num('have','已有化石')+'<select id="cost" aria-label="商品">'+['武器符文壺 · 900','防具符文壺 · 900','飾品符文壺 · 600','飾品碎片 50 個 · 240','一般許願壺 · 10','變異深淵化石 · 1'].map((s,i)=>'<option value="'+[900,900,600,240,10,1][i]+'">'+s+'</option>').join('')+'</select>'+num('qty','購買份數')+'<output></output>'+link('oq5'),
 num('gold','持有金幣')+num('score','裝潢分數')+'<output></output>'+link('oq1'),
 '<p>韓服每聲部上限 2,400 字元，含空白及換行。僅計字數，未驗證 MML 語法。</p>'+Array.from({length:6},(_,i)=>'<label>聲部 '+(i+1)+'<textarea rows="2"></textarea><small></small></label>').join('')+link('ob3')]

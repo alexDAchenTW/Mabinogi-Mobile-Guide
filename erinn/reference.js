@@ -53,8 +53,237 @@ const handbook = (() => {
  }
  // Preserve source order. Keep translated lines separate from editorial annotations.
  const transcripts = {
+"n49":{"scope":"2026.12.03 07:35 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。","lines":[["12/3(목) 마비노기 모바일 시즌3 ‘용의 피’ 사전등록 안내","12 月 3 日《瑪奇 Mobile》第三季「龍之血」事前登錄公告"],["※ 사전등록은 핸드폰 번호를 기준으로 진행되니, 스토어 선택을 잘못하신 경우에도 철회나 재진행은 필요하지 않습니다.","事前登錄以手機號碼為準，選錯商店也無須撤銷或重新登錄。"]]},
+
+
+ "p48": {
+  "scope": "2026.11.04 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(수정) 11/5(목) 업데이트 노트",
+    "（修訂）11 月 5 日更新日誌"
+   ],
+   [
+    "- 신규 레이드 '적월의 스카스'에 매우 어려움 난이도가 추가됩니다.",
+    "新增團隊副本「赤月死卡斯」的非常困難難度。"
+   ],
+   [
+    "- 뱅가드 브리치의 주간 전리품 획득 횟수가 3회에서 1회로 변경됩니다.",
+    "Vanguard Breach 每週領取戰利品的次數從 3 次改為 1 次。"
+   ]
+  ]
+ },
+ "p47": {
+  "scope": "2026.11.11 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(추가) 11/12(목) 업데이트 노트",
+    "（追加）11 月 12 日更新日誌"
+   ],
+   [
+    "- 퀘스트 기간 중 던바튼에 위치한 NPC '누아르 조' 혹은 '네로 콜'에게 대화를 걸어 진행할 수 있습니다.",
+    "任務期間可在杜巴頓與 NPC「努瓦爾・喬」或「尼洛・柯爾」交談以進行任務。"
+   ]
+  ]
+ },
+ "p46": {
+  "scope": "2026.11.18 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(수정) 11/19(목) 업데이트 노트",
+    "（修訂）11 月 19 日更新日誌"
+   ],
+   [
+    "- '카브락' 레이드에 '매우 어려움' 난이도가 추가됩니다.",
+    "「卡布拉克」團隊副本新增「非常困難」難度。"
+   ],
+   [
+    "- 카브락 레이드 매우 어려움 난이도는 함께하기 또는 혼자하기로 입장이 가능합니다.",
+    "卡布拉克非常困難難度可選擇組隊或單人入場。"
+   ]
+  ]
+ },
+ "p45": {
+  "scope": "2026.11.25 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "11/26(목) 업데이트 노트",
+    "11 月 26 日更新日誌"
+   ],
+   [
+    "- 얼굴 꾸밈 2종/몸 꾸밈 2종/수염 2종은 '에린의 정수를 찾아서' 이벤트를 통해 획득하실 수 있습니다.",
+    "兩種臉部裝飾、兩種身體裝飾及兩種鬍鬚可透過「尋找愛爾琳的精髓」活動取得。"
+   ]
+  ]
+ },
+ "p43": {
+  "scope": "2026.12.02 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "12/3(목) 업데이트 노트",
+    "12 月 3 日更新日誌"
+   ],
+   [
+    "- [게임 내 메뉴(≡)] → [캐시샵] → [패키지] → [스페셜] 패키지에서 패키지 구입을 통해 획득하실 수 있는 헤어 3종이 추가됩니다.",
+    "新增三種髮型，可從遊戲選單 → 付費商店 → 套組 → 特別套組購買取得。"
+   ]
+  ]
+ },
+ "n48": {
+  "scope": "2026.12.08 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(추가) 12/17(목) 정기점검 관련 사전 안내",
+    "（追加）12 月 17 日例行維護事前公告"
+   ],
+   [
+    "게임 이용에 참고하실 수 있도록 종료되는 이벤트/상품을 사전 안내드립니다.",
+    "為方便各位安排遊戲時間，提前說明即將結束的活動與商品。"
+   ]
+  ]
+ },
+ "n47": {
+  "scope": "2026.12.08 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(완료) 12/10(목) 정기점검 안내 (06:00~07:30)",
+    "（完成）12 月 10 日例行維護公告（06:00～07:30）"
+   ],
+   [
+    "(2026/12/10(목) 07:30 업데이트) 점검이 완료되어 게임을 이용하실 수 있습니다.",
+    "（12 月 10 日 07:30 更新）維護已完成，可以進入遊戲。"
+   ],
+   [
+    "- '오늘의 스텔라 픽' 화면이 더 빠르게 노출되도록 개선됩니다.",
+    "改善「今日 Stella Pick」畫面，使其更快顯示。"
+   ]
+  ]
+ },
+ "n45": {
+  "scope": "2026.12.11 23:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "시즌3 콘텐츠 변경 사전 안내 공지",
+    "第三季內容變更事前公告"
+   ],
+   [
+    "12월 17일(목) 시즌3 업데이트 시점부터 주요 주간/일일 콘텐츠 보상과 일부 업적이 변경되며, 나이트메어 드릴은 일시 종료됩니다.",
+    "自 12 月 17 日第三季更新起，主要每週及每日內容獎勵與部分成就將有變動，夢魘演練將暫時關閉。"
+   ]
+  ]
+ },
+ "n43": {
+  "scope": "2026.12.14 11:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "넥슨＆삼성 “PlayConnect” 서비스 CBT 예정사항 및 사전 안내",
+    "NEXON 與三星 PlayConnect 服務封閉測試預告"
+   ],
+   [
+    "※ CBT 일정은 개발 및 검증 상황에 따라 일부 조정될 수 있습니다.",
+    "封閉測試時程可能視開發與驗證狀況略作調整。"
+   ]
+  ]
+ },
+ "krS3gear": {
+  "scope": "2026.12.14 22:10 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "시즌3 마도 저항 장비 및 신규 룬 관련 사전 안내",
+    "第三季魔道抵抗裝備與新符文事前公告"
+   ],
+   [
+    "- 영혼석은 서리의 장비와 혹한의 장비 제작에, 마력석은 혹한의 장비 제작에만 사용됩니다.",
+    "靈魂石可製作霜寒及酷寒裝備，魔力石僅用於製作酷寒裝備。"
+   ]
+  ]
+ },
+ "krMaint17": {
+  "scope": "2026.12.15 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(완료) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
+    "（完成）12 月 17 日例行維護公告（00:00～08:00）"
+   ],
+   [
+    "(2026/12/17(목) 08:00 업데이트) 점검이 완료되어 게임을 이용하실 수 있습니다.",
+    "（12 月 17 日 08:00 更新）維護已結束，可以進入遊戲。"
+   ]
+  ]
+ },
+ "krPet17": {
+  "scope": "2026.12.16 14:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "12/17(목) 펫 럭키박스 안내",
+    "12 月 17 日寵物幸運箱公告"
+   ],
+   [
+    "- 50/100/150 회 개봉 시마다 [펭귄 행운 캐리어] 1개 확정 획득",
+    "開啟第 50、100、150 次時，各必得 1 個企鵝幸運提籃。"
+   ]
+  ]
+ },
+ "krPoints": {
+  "scope": "2026.12.17 00:30 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "Google Play Points 6배 적립 프로모션 안내",
+    "Google Play Points 六倍點數活動公告"
+   ],
+   [
+    "- Google Play 포인트 적립 이후 결제를 취소하실 경우, 적립된 포인트가 플레이 포인트 잔액에서 차감됩니다.",
+    "累積 Google Play 點數後若取消付款，已獲得的點數會從 Play 點數餘額扣除。"
+   ]
+  ]
+ },
+ "krGift17": {
+  "scope": "2026.12.17 08:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "마비노기 모바일 시즌3 ‘용의 피’ 사전등록 선물, 카카오게임 사전예약 선물 지급 확인 방법 안내",
+    "《瑪奇 Mobile》第三季「龍之血」官網事前登錄及 Kakao 遊戲預約禮物發放確認方式"
+   ],
+   [
+    "※ 선물은 서버 우편함으로 지급되어 서버당 1개의 캐릭터에서만 수령하실 수 있습니다.",
+    "禮物寄往伺服器信箱，每個伺服器只能由一名角色領取。"
+   ]
+  ]
+ },
+ "krUpdate17": {
+  "scope": "2026.12.16 14:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "(추가) 12/17(목) 업데이트 노트",
+    "（追加）12 月 17 日更新日誌"
+   ],
+   [
+    "- 신규 마을 '글란'이 추가됩니다.",
+    "新增村莊「格蘭」。"
+   ],
+   [
+    "* '글란'은 메인 퀘스트 '눈보라 치는 계곡' 진행 후 해금됩니다.",
+    "推進主線任務「暴風雪中的峽谷」後解鎖「格蘭」。"
+   ]
+  ]
+ },
+ "nPolicy17": {
+  "scope": "2026.12.17 16:30 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "lines": [
+   [
+    "12/17(목) 운영정책 위반 계정 조사 안내",
+    "12 月 17 日違反營運政策帳號調查公告"
+   ],
+   [
+    "- 운영정책 위반 단속 결과는 신고 및 모니터링으로 단속된 내용을 포함합니다.",
+    "查處結果包含透過檢舉及監控發現的違規情形。"
+   ]
+  ]
+ }
+,
+
   krTemp18: {
-   scope:'2026/12/17 22:00 發布 · 韓國時間（KST） · 維護說明與補償。末尾注意事項尚未取得，未收錄全文。',
+   scope:'2026/12/17 22:00 發布 · 韓國時間（KST） · 維護說明與補償。末尾注意事項另附繁中整理，未收錄完整韓文。',
    lines: [
  [
   "마비노기 모바일 임시점검 안내드립니다.",
@@ -195,11 +424,29 @@ const handbook = (() => {
 ]
   }
  }
+ function selectSource(button){
+  const box=button.closest('.notice-sources')
+  box.querySelectorAll('[data-source]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+  box.querySelector('.notice-selected').innerHTML=transcript(button.dataset.source)
+ }
+ function readers(k){
+  const urls=new Set(),keys=k.split(' ').filter(key=>{
+   const u=sources[key];if(!u||urls.has(u))return false
+   urls.add(u);return true
+  })
+  if(keys.length<2)return transcript(keys[0])
+  return '<div class="notice-sources"><div class="script-tabs" role="group" aria-label="選擇官方來源">'+keys.map((key,i)=>'<button type="button" data-source="'+key+'" aria-pressed="'+(i===0)+'" onclick="handbook.selectSource(this)">'+(sources[key].includes('/Update/')?'更新':'公告')+' '+sources[key].split('/').pop()+'</button>').join('')+'</div><div class="notice-selected">'+transcript(keys[0])+'</div></div>'
+ }
+ function notes(key){
+  if(key==='p48')return '<h3>11/05 更新與後續修訂</h3><p>韓服 S2 · 2026/11/05 維護後開放赤月死卡斯非常困難，可單人或組隊。首次週獎勵重置為 11/16 06:00。以下採韓國時間。</p>'+table(['項目','赤月死卡斯・非常困難','女神庭院・普通'],[['必要戰力','104,500','30,000'],['推薦戰力','110,000','42,900'],['壓制戰力','126,500','49,300']])+'<p>11/09 06:00 起，女神庭院普通難度開放。每週領取次數由三次集中為一次，總量不變。週戰利品包含精靈之翼 1,000、金幣 350,000、上鎖的稀有秘術骰與高級秘術骰（3983）各 6 個、★10 超越精髓碎片 25 個。</p><p>11/10 16:40 補充入場條件。角色須達 100 級。支線若只進行到與艾文交談，還要到狼之森林入口，完成 Vanguard Breach 並結束該支線。</p>'
+  if(key==='krTemp18')return '<h3>維護注意事項・繁中整理</h3><p>維護期間電腦與手機均無法登入，兌換頁可能受影響。請先領取即將到期的郵件，維護中過期仍可能自動刪除。開始前請離線，結束後若更新不完整，請完全關閉客戶端再登入。維護可能提早或延後，時間與內容變更會另在原公告說明。</p>'
+  return ''
+ }
  function transcript(key){
   const item=transcripts[key]
   if(!item)return '<p class="script-missing">韓文逐字稿與逐句翻譯待補。下方僅有原有摘要或節錄。</p>'
   const safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
-  return '<section class="script-reader" data-view="both"><h3>韓文逐字稿與繁中逐句翻譯</h3><p>'+safe(item.scope)+'</p><small>繁中為非官方翻譯，專有名詞暫譯。表格依原列順序排列。'+source(key,'官方原文')+'</small><div class="script-tabs" role="group" aria-label="閱讀模式">'+[['both','雙語對照'],['ko','韓文原文'],['zh','繁中譯文']].map(([v,t])=>'<button type="button" data-mode="'+v+'" aria-pressed="'+(v==='both')+'" onclick="handbook.mode(this)">'+t+'</button>').join('')+'</div>'+item.lines.map(([ko,zh],i)=>'<div class="script-row"><small>'+String(i+1).padStart(2,'0')+'</small><div lang="ko">'+safe(ko)+'</div><div lang="zh-Hant">'+safe(zh)+'</div></div>').join('')+'</section>'
+  return '<section class="script-reader" data-view="both"><h3>韓文原文節錄與繁中逐句翻譯</h3><p>'+safe(item.scope)+'</p><small>繁中為非官方翻譯，專有名詞暫譯。'+source(key,'官方原文')+'</small><div class="script-tabs" role="group" aria-label="閱讀模式">'+[['both','雙語對照'],['ko','韓文原文'],['zh','繁中譯文']].map(([v,t])=>'<button type="button" data-mode="'+v+'" aria-pressed="'+(v==='both')+'" onclick="handbook.mode(this)">'+t+'</button>').join('')+'</div>'+item.lines.map(([ko,zh],i)=>'<div class="script-row"><small>'+String(i+1).padStart(2,'0')+'</small><div lang="ko">'+safe(ko)+'</div><div lang="zh-Hant">'+safe(zh)+'</div></div>').join('')+notes(key)+'</section>'
  }
  function mode(button){
   const panel=button.closest('.script-reader')
@@ -208,8 +455,9 @@ const handbook = (() => {
  }
  function bilingual(k){
   let keys=k.split(' '),data=pairs[keys[0]]
-  return '<section class="ref-card"><h3>'+(data?'韓文原文節錄與繁中詳解':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
+  if(!data||keys[0]==='krTemp18')return ''
+  return '<section class="ref-card"><h3>'+(data?'相關用語與補充說明':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
  }
  function page(){return heading('book',kr?'韓服數據與玩家機率':'台服玩家表格與機率')+nav()+'<div class="ref-page">'+(kr?krTables():tw())+'</div>'}
- return {nav,page,filter,twRates,bilingual,transcript,mode}
+ return {nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
 })()

@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-18',reset:'2026-12-16T09:35'}
+const anchorData={time:'',url:'',checked:'2026-12-19',reset:'2026-12-16T09:35'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
@@ -22,7 +22,7 @@ add(ru,t+' · 週結算','oq5','深淵稀有神秘骰子 3983（武器／防具�
 for(let z of ['紫洞','紅洞','藍洞'])add(z,'台服社群紀錄','forum',z==='藍洞'?'精靈痕跡*未定、蘑菇洞金幣*未定、魔像洞印章*未定':'金幣*未定、徽章符文*未定、符文碎片*未定'+(z==='紫洞'?'、巨大符文碎片*未定':''))
 function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 歷史紀錄與 S3 官方資料（12/17 查核，韓國時間，名稱暫譯）。S3 地下城已開放，列出取得時的最低數量。巨人之墓首領預定 12/21 06:00 登場。':'台服 S1 · 冬季慶典已開放至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(listedLoot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(listedLoot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
 function results(){let q=$('#find').value.toLowerCase().trim().split(/\s+/),a=listedLoot.filter(r=>r[0].includes($('#zone').value)&&r[1].includes($('#mode').value)&&q.every(x=>r.join(' ').toLowerCase().includes(x)))
-$('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({krUpdate17:z.includes('預告')?'韓服預告':'韓服官方',p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方',fairy16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
+$('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({krUpdate17:z.includes('預告')?'韓服預告':'韓服官方',p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',mysticReports:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方',fairy16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
 const period=2175*60000,duration=900000
 const tw=t=>new Date(t+28800000).toISOString().slice(0,16),stamp=t=>tw(t).replace('T',' '),ms=x=>Date.parse(x+'+08:00')
 function cutoff(t){let d=new Date(t+28800000),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+(10-d.getUTCDay())%7, -2);return b<=t?b+604800000:b}
@@ -80,6 +80,8 @@ for(const row of loot){
 }
 for(const area of ['地下城','狩獵場'])add(area,'冬季慶典 · 通關（兩者合計每日上限 120）','snowShop16','冬季喵腳掌印章*60')
 add('雲海曠野','任意難度 · 冬季妖精活動（12/30 05:59 截止，每服一次）','fairy16','德卡*200、金幣*20000')
+add('秘術地下城','級別提升 · S1 玩家回報','mysticReports','對應魔像最終級別的刻印裝備*未列數量')
+add('秘術地下城','發現的戰利品 · S1 玩家回報','mysticReports','金幣*數量不定、★8 超越的精髓*機率未明、高階秘術地下城次元鑰匙*機率未明')
 }else{for(let i=loot.length-1;i>=0;i--)if(loot[i][4]==='forum')loot.splice(i,1)
 const dungeon=(zone,mode,items)=>add('S3 已實裝 · '+zone,'12/17 · '+mode,'krUpdate17',items)
 dungeon('一般地下城','基本','魔物討伐證明*10、賽季經驗*100、未知靈魂碎片*1')

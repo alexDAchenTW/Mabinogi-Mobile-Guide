@@ -36,3 +36,5 @@
 .bari-budget output{display:block}
 .bari-budget .ref-scroll{max-height:none}
 .bari-budget td:last-child,.bari-budget th:last-child{text-align:right;white-space:nowrap}
+.ref-card .sample-limit{background:#edf6ef;border-left:3px solid #267356;padding:12px 15px;color:#184d39}
+.script-reader ol{padding-inline-start:2em;line-height:1.8}

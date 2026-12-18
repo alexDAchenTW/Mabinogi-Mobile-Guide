@@ -10,7 +10,8 @@ const handbook = (() => {
  const source = (key,text) => external(sources[key],text)
  const nav = () => '<div class="ref-links"><a href="./#tables">台服玩家表格</a><a href="?kr#tables">韓服數據與機率</a><a href="?kr#news">韓文公告對照</a></div>'
  function tw(){
-  return card('每週刷本速查','台服 S1 · 玩家整理／nipponhashi.com。排程供參考，IV 級須達 80 級，最後一欄只列週日額外寶箱。',table(['日期','地下城 IV','週日額外箱內容'],[
+  return card('星辰與藍月印章','台服 S1 · 官方指南 2026/11/03 22:00，12/18 查核。可信度高。',table(['裝備欄位','屬性','星辰','藍月'],[['武器','攻擊力','+300','+500'],['項鍊','攻擊力','+150','+250'],['戒指','防禦力','+50','+80'],['徽章','追加攻擊力','+10%','+11%'],['帽子、上衣、下著、手套、鞋子','各欄防禦力','+100','+180']])+'<p>藍月另附兩項能力，各 +25～30。數值範圍不代表各結果等機率。</p>',source('sealGuide','印章指南'))+
+  card('每週刷本速查','台服 S1 · 玩家整理／nipponhashi.com。排程供參考，IV 級須達 80 級，最後一欄只列週日額外寶箱。',table(['日期','地下城 IV','週日額外箱內容'],[
   ['週一、四','閃耀洞穴','黃金錠堆 ×8'],['週二、五','璀璨宅邸','粗糙的寶石 ×1'],['週三、六','燦爛遺跡','高級至史詩鍊金術再燃燒催化劑 ×1']
   ])+'<p>週日依缺少的資源選一座。玩家建議先接每週兼職，再消耗入場次數。</p>',source('v4','玩家日週清單')+source('patch','11/25 官方獎勵表'))+
   card('深層地下城與貢品','台服 S1 · 社群整理，可信度中等。進場前以遊戲顯示為準。',table(['區域','等級','玩家提醒'],[['北方廢墟深層','80','貢品上限 10'],['南方廢墟深層','85','每 12 小時恢復 1']])+'<p>兩區共用上述貢品規則。出口可查看茉莉對話。玩家曾回報材料、料理及聖水，缺乏完整樣本，掉率待確認。</p>',source('v4','玩家攻略')+'<a href="#chance">記錄個人掉落 →</a>')+
@@ -21,7 +22,8 @@ const handbook = (() => {
   document.getElementById('refRate').innerHTML=table(['材料','單次直升','10 次至少一次'],slotOdds[slot].map((row,i)=>{const p=row.at(-1);return ['★'+(i+2),p+'%',(100*(1-(1-p/100)**10)).toFixed(3)+'%']}))
  }
  function krTables(){
-  return card('第三季地下城門檻','韓服 S3 · 官方更新，可信度高。12/17 維護後開放，時間採 KST。',table(['地下城','難度／區域','角色等級'],[['霜之谷','普通 1 樓','98'],['霜之谷','普通 2 樓、困難 1～2 樓','100'],['倫達、피오드','非常困難','100'],['페론 古墳深層','困難','100']])+'<p>12/21 06:00 預告開放 아에라칸，須先擊敗 혹한의 감시자。普通需 90 級，困難需 95 級。</p>',source('krUpdate17','12/17 更新')+'<a href="#loot">韓服掉落圖鑑 →</a>')+
+  return card('符文升級・★8 與 ★9','韓服 S2～S3 · NEXON NOW 官方設定，2026/12/18 查核，可信度高。每列以該部位、該星級一次普通升級為分母，未使用再燃燒催化劑。',table(['部位與材料','失敗','升至 ★9','★10 傳說','★10 神話'],[['武器、防具 ★8','60%','39.6%','0.36%','0.04%'],['飾品、徽章 ★8','60%','39.6%','0.4%','—'],['武器、防具 ★9','90%','—','9.95%','0.05%'],['飾品、徽章 ★9','90%','—','10%','—']])+'<p>同列部位各自適用。破折號表示該欄沒有列出此升級結果。失敗維持原星級。表內只列設定值，未採用即時實測比例。</p>',external('https://now.nexon.com/service/mabinogimobile?page=3cbbe3dc-c23d-485a-8343-01a3a5dac719','NEXON NOW · 룬 승급'))+
+  card('第三季地下城門檻','韓服 S3 · 官方更新，可信度高。12/17 維護後開放，時間採 KST。',table(['地下城','難度／區域','角色等級'],[['霜之谷','普通 1 樓','98'],['霜之谷','普通 2 樓、困難 1～2 樓','100'],['倫達、피오드','非常困難','100'],['페론 古墳深層','困難','100']])+'<p>12/21 06:00 預告開放 아에라칸，須先擊敗 혹한의 감시자。普通需 90 級，困難需 95 級。</p>',source('krUpdate17','12/17 更新')+'<a href="#loot">韓服掉落圖鑑 →</a>')+
   card('企鵝幸運箱累積獎勵','韓服 S3 · 官方販售公告，可信度高。預定 2026/12/17 維護後至 2027/02/11 05:59（KST）。',table(['每輪開箱次數','額外獎勵','數量'],[['50、100、150','幸運提籃','各 1'],['200','夥伴提籃','1']])+'<p>第 250 次重新領取第 50 次獎勵。里程碑不代表單抽機率。韓服本期單抽率待核對。</p>',source('krPet17','官方原文'))+
   card('韓國玩家的符文壺機率表','韓文社群 · Baemint2 模擬器，2025/05/27 歷史版本。以下只列模型設定，沒有實測樣本，無法確認適用賽季。不可作為台服或韓服 S3 官方機率。',table(['類型','項目數','設定值合計'],groups.map((g,i)=>{let list=pool.filter(r=>r[0]===i);return [g,list.length,(list.reduce((n,r)=>n+Math.round(r[2]*1e6),0)/1e6).toFixed(6)+'%']}))+
   '<p>原表合計 100.000051%，保留原始精度，未重新分配。</p><div class="ref-links"><select aria-label="符文類型" id="refType" onchange="handbook.filter()"><option value="">全部類型</option>'+groups.map((g,i)=>'<option value="'+i+'">'+g+'</option>').join('')+'</select><input type="search" id="refQuery" aria-label="搜尋韓文名稱" placeholder="搜尋韓文名稱或數量" oninput="handbook.filter()"></div><div id="refRows" aria-live="polite"></div>',external(repo+'tree/'+ref+'/src/main/resources/rune','玩家原始表格'))+
@@ -53,6 +55,7 @@ const handbook = (() => {
  }
  // Preserve source order. Keep translated lines separate from editorial annotations.
  const transcripts = {
+  krHam18:{"scope":"2026.12.18 10:30 發布（KST） · 11:50 修訂。僅收錄標題、修訂與下載方式，其餘正文、圖片與注意事項未收錄。","lines":[["(수정) 카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내","（修訂）KakaoTalk 貼圖《愛爾琳的快樂倉鼠朋友們》上市公告"],["(2026/12/18(금) 11:50 업데이트) 이모티콘샵 바로가기 링크가 수정되었습니다.","（2026/12/18 週五 11:50 更新）已修正貼圖商店的直達連結。"],["카카오 이모티콘샵에서 구매 및 다운로드하실 수 있습니다.","可在 Kakao 貼圖商店購買及下載。"]]},
 "n49":{"scope":"2026.12.03 07:35 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。","lines":[["12/3(목) 마비노기 모바일 시즌3 ‘용의 피’ 사전등록 안내","12 月 3 日《瑪奇 Mobile》第三季「龍之血」事前登錄公告"],["※ 사전등록은 핸드폰 번호를 기준으로 진행되니, 스토어 선택을 잘못하신 경우에도 철회나 재진행은 필요하지 않습니다.","事前登錄以手機號碼為準，選錯商店也無須撤銷或重新登錄。"]]},
 
 
@@ -283,9 +286,11 @@ const handbook = (() => {
 ,
 
   krTemp18: {
-   scope:'2026/12/17 22:00 發布 · 韓國時間（KST） · 維護說明與補償。末尾注意事項另附繁中整理，未收錄完整韓文。',
+   scope:'2026/12/17 22:00 發布 · 韓國時間（KST） · 12/18 09:30 已開服，原訂 11:30。修訂前言及新增成就說明未全錄，末尾注意事項僅節錄首條，其餘見繁中整理。',
    lines: [
  [
+  "현재 점검이 완료되어 게임을 이용하실 수 있습니다.", "維護已結束，現在可以進入遊戲。"
+ ], [
   "마비노기 모바일 임시점검 안내드립니다.",
   "以下為《瑪奇 Mobile》臨時維護公告。"
  ],
@@ -298,8 +303,8 @@ const handbook = (() => {
   "◾ 實施日期為 2026 年 12 月 18 日（五）。"
  ],
  [
-  "◾ 시간: 오전 6시 ~ 오전 11시 30분까지",
-  "◾ 時間為上午 6 點至上午 11 點 30 分。"
+  "◾ 시간: 오전 6시 ~ 오전 9시 30분까지",
+  "◾ 時間為上午 6 點至上午 9 點 30 分。"
  ],
  [
   "◾ 대상: 전체 서버",
@@ -420,7 +425,7 @@ const handbook = (() => {
  [
   "* 우편함으로 지급되는 기간제 아이템은 우편함에서부터 유효 기간이 적용됩니다. 기간 내 꼭 수령 및 사용 부탁드립니다.",
   "＊透過信箱發放的限期道具，從進入信箱時就開始計算有效期限。請務必於期限內領取並使用。"
- ]
+ ],["- 점검 중 우편 만료 기간 초과 시 우편이 자동으로 삭제될 수 있습니다.","維護期間若超過郵件有效期限，郵件可能會自動刪除。"]
 ]
   }
  }
@@ -429,13 +434,14 @@ const handbook = (() => {
   box.querySelectorAll('[data-source]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
   box.querySelector('.notice-selected').innerHTML=transcript(button.dataset.source)
  }
- function readers(k){
+ function readers(k,sourceId){
   const urls=new Set(),keys=k.split(' ').filter(key=>{
    const u=sources[key];if(!u||urls.has(u))return false
    urls.add(u);return true
   })
+  const selected=keys.find(key=>sources[key].endsWith('/'+sourceId))||keys[0]
   if(keys.length<2)return transcript(keys[0])
-  return '<div class="notice-sources"><div class="script-tabs" role="group" aria-label="選擇官方來源">'+keys.map((key,i)=>'<button type="button" data-source="'+key+'" aria-pressed="'+(i===0)+'" onclick="handbook.selectSource(this)">'+(sources[key].includes('/Update/')?'更新':'公告')+' '+sources[key].split('/').pop()+'</button>').join('')+'</div><div class="notice-selected">'+transcript(keys[0])+'</div></div>'
+  return '<div class="notice-sources"><div class="script-tabs" role="group" aria-label="選擇官方來源">'+keys.map((key,i)=>'<button type="button" data-source="'+key+'" aria-pressed="'+(key===selected)+'" onclick="handbook.selectSource(this)">'+(sources[key].includes('/Update/')?'更新':'公告')+' '+sources[key].split('/').pop()+'</button>').join('')+'</div><div class="notice-selected">'+transcript(selected)+'</div></div>'
  }
  function notes(key){
   if(key==='p48')return '<h3>11/05 更新與後續修訂</h3><p>韓服 S2 · 2026/11/05 維護後開放赤月死卡斯非常困難，可單人或組隊。首次週獎勵重置為 11/16 06:00。以下採韓國時間。</p>'+table(['項目','赤月死卡斯・非常困難','女神庭院・普通'],[['必要戰力','104,500','30,000'],['推薦戰力','110,000','42,900'],['壓制戰力','126,500','49,300']])+'<p>11/09 06:00 起，女神庭院普通難度開放。每週領取次數由三次集中為一次，總量不變。週戰利品包含精靈之翼 1,000、金幣 350,000、上鎖的稀有秘術骰與高級秘術骰（3983）各 6 個、★10 超越精髓碎片 25 個。</p><p>11/10 16:40 補充入場條件。角色須達 100 級。支線若只進行到與艾文交談，還要到狼之森林入口，完成 Vanguard Breach 並結束該支線。</p>'

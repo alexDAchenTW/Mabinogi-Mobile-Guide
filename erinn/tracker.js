@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-17',reset:'2026-12-16T09:35'}
+const anchorData={time:'',url:'',checked:'2026-12-18',reset:'2026-12-16T09:35'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}

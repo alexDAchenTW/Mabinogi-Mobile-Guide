@@ -32,8 +32,8 @@ const heading=(i,t,l='',a='查看更多')=>'<div class="line"><h2>'+icon(i)+t+'<
 const form='<form class="search" onsubmit="event.preventDefault();search(this.q.value)">'+icon('search')+'<input name="q" type="search" aria-label="搜尋攻略" placeholder="搜尋職業、符文、副本或素材…" autocomplete="off"><button class="go">搜尋</button></form>'
 function search(s){const target='#guides/'+encodeURIComponent(s.trim());if(location.hash===target)render();else location.hash=target}
 function feed(n){return '<div class="box feed">'+news.map(([d,c,t],i)=>({d,c,t,i})).sort((a,b)=>b.d.localeCompare(a.d)||b.i-a.i).slice(0,n).map(({d,c,t,i})=>'<button class="item" onclick="read('+(100+i)+')"><time>'+d+'</time><span class="tag t'+c+'">'+c+'</span><strong>'+t+'</strong><span>›</span></button>').join('')+'</div>'}
-function read(i){let [c,t,s,k,...ps]=i>=100?news[i-100]:rows[i]
-$('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+(!kr&&k==='passDec'?passPanel():'')+(kr&&i>=100?handbook.readers(k)+'<h3>公告摘要</h3>':'')+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+(kr&&i>=100?handbook.bilingual(k):'')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>'+(kr&&i>=100?'2026.12.18':k.includes('krMaint17')||k.includes('krGift17')||(kr?[113,115]:[4,13,14,15,117,118,119]).includes(i)?'2026.12.17':(kr?[111,112]:[1,4,8,9,12,100,101,106,107,108,109,110,111,112,113,114,115,116]).includes(i)?'2026.12.16':(kr?[103,110]:[1,2,4,7,9,10,11,12,100,107]).includes(i)?'2026.12.15':'2026.12.14')+' 查核 · '+(kr?'韓服日期以 KST 為準':k.split(' ').every(key=>sources[key]?.startsWith('https://tw.nexon.com/'))?'台服官方資料':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
+function read(i,sourceId){let [c,t,s,k,...ps]=i>=100?news[i-100]:rows[i]
+$('#reading article').innerHTML='<span class="tag">'+(i>=100?''+region+'情報 · 2026.'+c+' · '+t:c)+'</span> '+mark(i)+'<h2>'+(i>=100?s:t)+'</h2>'+(!kr&&k==='passDec'?passPanel():'')+(kr&&i>=100?handbook.readers(k,sourceId)+'<h3>公告摘要</h3>':'')+ps.map(p=>{let [a,b]=p.split('｜');return b?'<h3>'+a+'</h3><p>'+b+'</p>':'<p>'+a+'</p>'}).join('')+(kr&&i>=100?handbook.bilingual(k):'')+'<h3>資料來源</h3>'+k.split(' ').map(x=>link(x)).join('')+'<small>'+((kr?i>=100:i===16)?'2026.12.18':k.includes('krMaint17')||k.includes('krGift17')||(kr?[113,115]:[4,13,14,15,117,118,119]).includes(i)?'2026.12.17':(kr?[111,112]:[1,4,8,9,12,100,101,106,107,108,109,110,111,112,113,114,115,116]).includes(i)?'2026.12.16':(kr?[103,110]:[1,2,4,7,9,10,11,12,100,107]).includes(i)?'2026.12.15':'2026.12.14')+' 查核 · '+(kr?'韓服日期以 KST 為準':k.split(' ').every(key=>sources[key]?.startsWith('https://tw.nexon.com/'))?'台服官方資料':'台服社群細節尚未逐項經官方確認')+'，以實裝公告為準。</small>'
 dialog.showModal();dialog.scrollTop=0}
 function link(k){let u=sources[k];return '<a target="_blank" rel="noopener" href="'+u+'">'+(u.includes('tw.nexon')?'台灣 NEXON':u.includes('nexon.com')?'韓國 NEXON':u.includes('gamer.com')?'巴哈姆特':'台服社群 Wiki')+' · '+u.split('/').filter(Boolean).slice(-2).join(' / ')+' ↗</a>'}
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
@@ -78,7 +78,8 @@ if(p==='tools'){if(!kr)main.querySelector('.page .line').insertAdjacentHTML('aft
 scrollTo(0,0)
 if(kr&&p==='news'&&/^\d+$/.test(q||'')){
  const idx=news.findIndex(row=>sources[row[3].split(' ')[0]]?.endsWith('/'+q))
- if(idx>=0)read(100+idx)
+ const match=idx>=0?idx:news.findIndex(row=>row[3].split(' ').some(key=>sources[key]?.endsWith('/'+q)))
+ if(match>=0)read(100+match,q)
 }
 }
 const names=kr?['第三季改版待辦清單','茉莉化石兌換試算','住宅購屋試算','MML 聲部字數檢查']:['每日與每週清單','茉莉魔石兌換試算','MML 聲部字數檢查']

@@ -38,3 +38,6 @@
 .bari-budget td:last-child,.bari-budget th:last-child{text-align:right;white-space:nowrap}
 .ref-card .sample-limit{background:#edf6ef;border-left:3px solid #267356;padding:12px 15px;color:#184d39}
 .script-reader ol{padding-inline-start:2em;line-height:1.8}
+
+.script-reader .script-count{display:block;color:#19533d;margin-bottom:6px}
+.script-reader .script-gap{border-left:3px solid #54886a;margin:10px 0;line-height:1.7;font-size:.94em}

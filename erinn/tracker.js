@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-19',reset:'2026-12-16T09:35'}
+const anchorData={time:'',url:'',checked:'2026-12-20',reset:'2026-12-16T09:35'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
@@ -20,7 +20,7 @@ add(ru,t+' · 重複通關','oq5','賽季經驗*200、愛心代幣、魔物討�
 add(ru,t+' · 週結算','oq5','深淵稀有神秘骰子 3983（武器／防具／飾品）*各 3、倫達許願壺*'+(h?2:1)+'、深海化石*'+(h?90:80)+'、深海化石袋、符文碎片*'+(h?150:100)+'、S2 次元鑰匙碎片*'+(h?80:40)+'、S2 穩定次元鑰匙碎片*'+(h?40:20)+'、增幅碎片*'+(h?50:30)+'、未知 ★10 武器符文碎片*2、未知 ★10 防具符文碎片*3、未知 ★10 飾品符文碎片*2、未知 ★10 徽章符文碎片、★10 超越精髓碎片*'+(h?8:5)+'、寵物裝備共鳴圖樣')
 }
 for(let z of ['紫洞','紅洞','藍洞'])add(z,'台服社群紀錄','forum',z==='藍洞'?'精靈痕跡*未定、蘑菇洞金幣*未定、魔像洞印章*未定':'金幣*未定、徽章符文*未定、符文碎片*未定'+(z==='紫洞'?'、巨大符文碎片*未定':''))
-function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 歷史紀錄與 S3 官方資料（12/17 查核，韓國時間，名稱暫譯）。S3 地下城已開放，列出取得時的最低數量。巨人之墓首領預定 12/21 06:00 登場。':'台服 S1 · 冬季慶典已開放至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(listedLoot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(listedLoot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
+function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 歷史紀錄與 S3 官方資料（12/20 查核，韓國時間，名稱暫譯）。S3 地下城已開放，列出取得時的最低數量。巨人之墓首領預定 12/21 06:00 登場。':'台服 S1 · 冬季慶典已開放至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(listedLoot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(listedLoot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
 function results(){let q=$('#find').value.toLowerCase().trim().split(/\s+/),a=listedLoot.filter(r=>r[0].includes($('#zone').value)&&r[1].includes($('#mode').value)&&q.every(x=>r.join(' ').toLowerCase().includes(x)))
 $('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({krUpdate17:z.includes('預告')?'韓服預告':'韓服官方',p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',mysticReports:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方',fairy16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
 const period=2175*60000,duration=900000
@@ -101,5 +101,8 @@ for(const mode of ['普通','困難']){
  add(boss,'12/21 · '+mode+'通關','krUpdate17','符文碎片*100、強化再燃燒催化劑*1、菁英鍊金術再燃燒催化劑*1、神秘骰子鑰匙箱*6、金幣*'+(hard?'210000':'200000')+'、S2 防具附魔（菁英）*1')
  add(boss,'12/21 · '+mode+'特殊','krUpdate17','星之印章 S*1、S2 徽章附魔（菁英～傳說）'+(hard?'或 S3 徽章附魔（傳說）':'')+'*1、S2 飾品附魔（菁英）*1'+(hard?'':'、大塊肉*1'))
 }
+}
+if(kr)for(const [zone,wings,gold,shards] of [['女神庭院',1000,350000,25],['狼之森林',900,300000,15]]){
+ add('S2 歷史 · '+zone,'11/09 · 每週一次','p48','精靈之翼*'+wings+'、金幣*'+gold+'、上鎖稀有秘術骰（3983）*6、高級秘術骰（3983）*6、★10 超越精髓碎片*'+shards)
 }
 const listedLoot=loot.filter(row=>!row.archived)

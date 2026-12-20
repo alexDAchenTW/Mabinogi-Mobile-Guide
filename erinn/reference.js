@@ -55,13 +55,35 @@ const handbook = (() => {
    card('飾品符文許願壺・玩家假設試算','台服 S1 · 採用萌萌的愛麗絲 2026/12/18 的八種符文模型。分母為選定暗黑術士後開啟的每一壺。沒有開壺實測樣本。','<p class="sample-limit">假設每壺獨立、八種各占 1/8、可以重複。壺內權重未經官方確認。此模型不適用於未知的符文或符文晉階。</p>'+
    '<div class="jar-model" oninput="handbook.jarChange(this)"><label>尚缺幾種指定符文<select>'+Array.from({length:8},(_,i)=>'<option'+(i===2?' selected':'')+'>'+(i+1)+'</option>').join('')+'</select></label><label>預計開幾壺<input type="number" min="0" max="500" step="1" value="15" inputmode="numeric"></label><output aria-live="polite">'+jarResult(3,15)+'</output></div>',guide+source('patch','茉莉交換價格'))
  }
+ function goldResult(silver,reserved,member,sunday,bari,jobs){
+  if(![silver,reserved,member,sunday,bari,jobs].every(Number.isSafeInteger)||silver<0||reserved<0||reserved>silver||silver>100000)return '請輸入非負整數，預留量不可超過本週可用銀幣。'
+  const available=silver-reserved-10*sunday
+  if(available<0)return '剩餘銀幣不足 10 枚，請調整預留量或取消週日閃耀洞穴。'
+  const runs=Math.floor(available/10),fmt=n=>n.toLocaleString('zh-TW')
+  const amounts=[runs*(33000+member*1664),bari*100000,sunday*8*5000,jobs*3240]
+  return '<strong>四項合計約 '+fmt(amounts.reduce((a,b)=>a+b))+' 金幣</strong><p>雲海曠野可刷 '+runs+' 場，另餘 '+available%10+' 枚銀幣。</p>'+table(['收入來源','估算依據','金幣'],[
+   ['雲海曠野 IV 非常困難',runs+' 場 × '+fmt(33000+member*1664)],['巴里通關戰利品',bari+' 次 × 100,000'],['閃耀洞穴 IV 週日加碼',sunday*8+' 堆 × 5,000'],['艾明馬夏兼職',jobs+' 份 × 3,240']
+  ].map((row,i)=>[...row,fmt(amounts[i])]))
+ }
+ function goldChange(form){
+  const values=Array.from(form.querySelectorAll('input,select'),el=>el.tagName==='INPUT'?el.valueAsNumber:Number(el.value))
+  form.querySelector('output').innerHTML=goldResult(...values)
+ }
+ function goldPanel(){
+  const select=(name,options,initial)=>'<label>'+name+'<select>'+options.map((v,i)=>'<option value="'+i+'"'+(initial===i?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'
+  const range=n=>Array.from({length:n+1},(_,i)=>i)
+  return card('一週金幣預算・狩獵場與週日地下城','台服 S1 · 萌萌的愛麗絲（愛麗沙）2026/12/20 玩家整理，當日查核。單位為每角色每週。玩家回報未列完整樣本數，可信度中等。','<p>先扣除其他用途，再為週日閃耀洞穴保留 10 枚，剩餘每 10 枚刷一場狩獵場。週日只計黃金錠堆售價。預設自然恢復 336 枚，若有溢出或額外補給，請調整總量。</p>'+
+   '<div class="jar-model gold-budget" oninput="handbook.goldChange(this)"><label>本週可用銀幣<input type="number" min="0" max="100000" value="336" inputmode="numeric"></label><label>其他用途預留（不含下列週日場）<input type="number" min="0" value="0" inputmode="numeric"></label>'+
+   select('狩獵場會員加成',['無','每場另加 1,664 金幣'],0)+select('週日閃耀洞穴 IV',['不計入','扣 10 銀幣，賣出 8 堆'],1)+select('巴里領取次數',range(3),3)+select('兼職完成份數',range(14),14)+'<output aria-live="polite">'+goldResult(336,0,0,1,3,14)+'</output></div><p>會員選項只調整結算金幣。若全週每天另領 20 枚，可將總量填為 476。未計其他掉落、團隊副本及交易所收入，實際收益依角色進度而定。</p>',
+   external('https://mabinogimobile.nipponhashi.com/guides/s1-weekly-budget-gold-materials-1217/','玩家預算與計算條件')+source('patch','官方副本獎勵'))
+ }
  function tw(){
   const samples=[['洛星辰（6 角色）',180,1,240],['靈界大師（綠鑰匙）',14,0],['貝克',11,2],['Surreal（分身）',15,2],['默默（分身、綠鑰匙）',16,1],['Yu',26,2]]
   const reports=samples.map(([who,n,hits,max])=>{
    const ratio=d=>(hits*100/d).toFixed(2)
    return [who,max?'約 '+n+'～'+max:n,hits,(max?'約 '+ratio(max)+'～':'')+ratio(n)+'%']
   })
-  return darkMage()+card('秘術地下城・★8 神話裝備玩家紀錄','台服 S1 · 2026/11/27～12/08 巴哈玩家自述，由瑪奇Mobile Wiki DB 彙整（站長萌萌的愛麗絲，文章未另署名）。12/08 更新，12/19 查核。二手資料，可信度有限。',
+  return goldPanel()+darkMage()+card('秘術地下城・★8 神話裝備玩家紀錄','台服 S1 · 2026/11/27～12/08 巴哈玩家自述，由瑪奇Mobile Wiki DB 彙整（站長萌萌的愛麗絲，文章未另署名）。12/08 更新，12/19 查核。二手資料，可信度有限。',
    '<p class="sample-limit">表內比值為神話件數 ÷ 消耗鑰匙數。鑰匙級別、角色和紀錄方式不同，且有選擇性回報。請勿當作官方掉率或魔像晉階機率。</p>'+table(['回報者','鑰匙（把）','神話（件）','件數／鑰匙'],reports)+
    '<p>洛星辰的場次為回憶估計，兩個端點來自同一筆回報。只列具名紀錄，不合併樣本。0 件僅表示該次未取得。官方指南說明鑰匙會影響起始級別，未列出各階機率。</p>',source('mysticReports','玩家整理及截圖')+source('mysticTW','台服官方規則')+'<a href="#loot">掉落物圖鑑 →</a>')+
   bariPanel()+
@@ -174,7 +196,7 @@ const handbook = (() => {
   ]
  },
  "p45": {
-  "scope": "2026.11.25 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "scope": "2026.11.25 18:00 發布（KST） · 韓文僅收錄標題與外觀取得方式。使魔修正與交易限制有繁中整理，預覽圖、商品與活動清單、註記及其他段落未完整收錄。",
   "lines": [
    [
     "11/26(목) 업데이트 노트",
@@ -515,6 +537,9 @@ const handbook = (() => {
   return '<div class="notice-sources"><div class="script-tabs" role="group" aria-label="選擇官方來源">'+keys.map((key,i)=>'<button type="button" data-source="'+key+'" aria-pressed="'+(key===selected)+'" onclick="handbook.selectSource(this)">'+(sources[key].includes('/Update/')?'更新':'公告')+' '+sources[key].split('/').pop()+'</button>').join('')+'</div><div class="notice-selected">'+transcript(selected)+'</div></div>'
  }
  function notes(key){
+  if(key==='p45')return '<div lang="zh-Hant"><h3>11/26 回憶篇章・繁中整理</h3><p>韓服 S2 歷史資料，2026/11/26 更新。使魔技能說明曾只顯示實際傷害的一半，本次修正顯示值，不能據此認定傷害翻倍。</p>'+
+   table(['使魔','調整類型','修正結果'],[['庭園守衛魔像','說明','附近角色與使魔各自獲得最大生命值 20% 的護盾，原文案誤列 10%。冷卻 30 秒'],['哥布林弓手','效果','毒箭中毒持續時間補足至 20 秒'],['雄鹿','說明','防禦力提高 10%，持續 15 秒，冷卻 20 秒'],['工蟲','施放距離','從 5 公尺縮至 3 公尺，避免在命中範圍外施放'],['黃蘑菇、胖蘑菇','普攻中毒','由必定中毒 1 秒改為每次 50% 中毒 6 秒。再次觸發時，將新時長加到剩餘時間'],['史萊姆、巨型感染史萊姆','說明','移除自爆技能多餘的冷卻文字']])+
+   '<h4>外觀與交易限制</h4><p>活動提供的兩款鬍鬚限轉生時的男性成人或男孩角色使用。冬季點心自選籃修正後無期限，每個可售 100 金幣。官方安排回收並補發受影響的未使用籃子，另標不可交易的版本不適用。</p></div>'
   if(key==='p46')return '<div lang="zh-Hant"><h3>卡布拉克・非常困難｜繁中整理</h3><p>韓服 S2 歷史資料，時間為 KST。2026/11/23 06:00 開放，首次週重置為 11/30 06:00。必要、推薦與壓制戰力依序為 109,000、115,000、126,500。魔道抵抗需求 3,900，魔道壓力 4,400。</p>'+
    table(['類別','數量與限制'],[['通關','遠征證明 ×30、符文 ×4、S2 秘術地下城次元鑰匙 ×2、穩定鑰匙 ×1、賽季經驗 ×300、光之痕跡 ×120'],['通關其餘項目','武器附魔卷軸、超越精髓、聖騎士神器與上鎖秘術骰（3983）各 ×1'],['特殊','含 ★10+ 傳說裝備、★10 神話裝備、魔力龍鱗等。各列取得時為 1 件，非全數保證'],['重複通關・全難度','愛心代幣 ×3、賽季經驗 ×300、金幣 ×1,200、魔物討伐證明 ×400'],['重複特殊','難度愈高或組隊時機率提高，未列百分比。原版與鑽石雕像須開箱才可交易，買入後 7 天內不能轉售']])+
    '<h4>週結算異常與更正</h4><p>11/26 16:45 更正異常起始日，從 11/09 改為 11/05 06:00，至 11/19 06:00。結算前額外取得通關獎勵者在 11/23 06:00～11/30 05:59 扣一次領取資格。11/19 10:08 已公告退還消耗的魔物討伐證明。</p><a href="?kr#loot/find/卡布拉克">查閱各項掉落物 →</a></div>'
@@ -548,5 +573,5 @@ const handbook = (() => {
   return '<section class="ref-card"><h3>'+(data?'相關用語與補充說明':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
  }
  function page(){return heading('book',kr?'韓服數據與玩家機率':'台服玩家表格與機率')+nav()+'<div class="ref-page">'+(kr?krTables():tw())+'</div>'}
- return {jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
+ return {goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
 })()

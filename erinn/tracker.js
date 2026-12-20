@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-20',reset:'2026-12-16T09:35'}
+const anchorData={time:'',url:'',checked:'2026-12-21',reset:'2026-12-16T09:35'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
@@ -20,7 +20,7 @@ add(ru,t+' · 重複通關','oq5','賽季經驗*200、愛心代幣、魔物討�
 add(ru,t+' · 週結算','oq5','深淵稀有神秘骰子 3983（武器／防具／飾品）*各 3、倫達許願壺*'+(h?2:1)+'、深海化石*'+(h?90:80)+'、深海化石袋、符文碎片*'+(h?150:100)+'、S2 次元鑰匙碎片*'+(h?80:40)+'、S2 穩定次元鑰匙碎片*'+(h?40:20)+'、增幅碎片*'+(h?50:30)+'、未知 ★10 武器符文碎片*2、未知 ★10 防具符文碎片*3、未知 ★10 飾品符文碎片*2、未知 ★10 徽章符文碎片、★10 超越精髓碎片*'+(h?8:5)+'、寵物裝備共鳴圖樣')
 }
 for(let z of ['紫洞','紅洞','藍洞'])add(z,'台服社群紀錄','forum',z==='藍洞'?'精靈痕跡*未定、蘑菇洞金幣*未定、魔像洞印章*未定':'金幣*未定、徽章符文*未定、符文碎片*未定'+(z==='紫洞'?'、巨大符文碎片*未定':''))
-function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 歷史紀錄與 S3 官方資料（12/20 查核，韓國時間，名稱暫譯）。S3 地下城已開放，列出取得時的最低數量。巨人之墓首領預定 12/21 06:00 登場。':'台服 S1 · 冬季慶典已開放至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(listedLoot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(listedLoot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
+function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'韓服 S2 歷史紀錄與 S3 官方資料（12/21 查核，韓國時間，名稱暫譯）。S3 地下城已開放，列出取得時的最低數量。依官方時程，巨人之墓首領與倫達新區自 12/21 06:00 開放。倫達新舊區每週共用 3 次通關獎勵，首次新區週結算為 12/28 06:00。特殊品項非必得，重複通關時提高難度或組隊可提升特殊掉落機會，公告未列百分比。':'台服 S1 · 冬季慶典已開放至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(listedLoot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(listedLoot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
 function results(){let q=$('#find').value.toLowerCase().trim().split(/\s+/),a=listedLoot.filter(r=>r[0].includes($('#zone').value)&&r[1].includes($('#mode').value)&&q.every(x=>r.join(' ').toLowerCase().includes(x)))
 $('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({krUpdate17:z.includes('預告')?'韓服預告':'韓服官方',p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',mysticReports:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方',fairy16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
 const period=2175*60000,duration=900000
@@ -94,7 +94,7 @@ dungeon('深層地下城','特殊','符文連結裝飾（★10）*1、符文刻�
 dungeon('페론 深層','1 樓特殊','復仇靈魂石*1')
 dungeon('페론 深層','2 樓特殊','褻瀆靈魂石*1')
 dungeon('深層地下城','非常困難特殊','復仇靈魂石*1、褻瀆靈魂石*1')
-const boss='S3 預告 · 巨人之墓 아에라칸'
+const boss='S3 · 巨人之墓 아에라칸'
 add(boss,'12/21 · 共通基本','krUpdate17','魔物討伐證明*2、金幣*100')
 for(const mode of ['普通','困難']){
  const hard=mode==='困難'
@@ -104,5 +104,24 @@ for(const mode of ['普通','困難']){
 }
 if(kr)for(const [zone,wings,gold,shards] of [['女神庭院',1000,350000,25],['狼之森林',900,300000,15]]){
  add('S2 歷史 · '+zone,'11/09 · 每週一次','p48','精靈之翼*'+wings+'、金幣*'+gold+'、上鎖稀有秘術骰（3983）*6、高級秘術骰（3983）*6、★10 超越精髓碎片*'+shards)
+}
+if(kr){
+ const drop=(mode,items)=>add('S3 倫達深淵・新區',mode,'krUpdate17',items)
+ const dice=(quality,count=1)=>['武器','防具','飾品'].map(slot=>'深淵'+quality+'秘術骰（4420）・'+slot+'*'+count).join('、')
+ for(const [level,quality,fossil,proof,gold,pot,rune,key,stable,amp,essence] of [
+  ['入門','稀有',80,100,100,1,100,40,20,30,15],
+  ['困難','菁英',90,200,150,2,150,80,40,50,24]
+ ]){
+  drop(level+'・限時挑戰',dice(quality)+'、倫達許願壺＋*3、悠遠深海化石*'+fossil)
+  drop(level+'・重複通關','賽季經驗*400、魔物討伐證明*'+proof+'、愛心代幣、金幣*'+gold)
+  drop(level+'・週結算','倫達許願壺＋*'+pot+'、悠遠深海化石*'+fossil+'、悠遠深海化石袋、符文碎片*'+rune+'、S3 次元鑰匙碎片*'+key+'、S3 穩定次元鑰匙碎片*'+stable+'、增幅碎片*'+amp+'、★10 超越精髓碎片*'+essence)
+ }
+ drop('入門／困難・通關',dice('稀有～菁英')+'、金幣*100000、魔物討伐證明*200、賽季經驗*400')
+ drop('入門／困難・週結算',dice('菁英',3)+'、未知 ★10 武器古代符文碎片*2、未知 ★10 防具古代符文碎片*3、未知 ★10 飾品符文碎片*2、未知 ★10 徽章古代符文碎片、寵物裝備共鳴圖樣')
+ for(const mode of ['入門／困難・通關特殊','入門／困難・重複特殊']){
+  drop(mode,'沉迷魔力石（海底廢棄神殿）、執念魔力石（幻影之錨）、服從魔力石（深紅搖籃）、符文刻印裝飾 ★10 或 ★10+、符文結合裝飾 ★10 或 ★10+')
+ }
+ drop('入門／困難・通關特殊','酷寒裝備配方、酷寒裝備、菁英料理配方、★8～10++ 防具附魔卷軸、★8～10++ 飾品附魔卷軸、★10 神話裝備、職業大師勳章、盛宴材料・不滅之火')
+ drop('入門／困難・重複特殊','Umbra Velvet 時裝一部位或時裝選擇箱、依區域取得深海珊瑚裝飾或魔法陣地飾／紅水晶裝飾／冰霜王座之一（買入 7 日後可轉售）')
 }
 const listedLoot=loot.filter(row=>!row.archived)

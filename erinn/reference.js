@@ -30,13 +30,38 @@ const handbook = (() => {
   return card('巴里深淵・每週戰利品試算','台服 S1 · 依官方 11/25 更新日誌，2026/12/18 查核，可信度高。每區只選本週最高結算難度。未打的區域請選「未通關」。',
    '<div class="bari-budget" onchange="handbook.bariChange(this)"><div>'+picks+'</div><output aria-live="polite">'+table(['每週戰利品','三區合計'],bariTotals([3,3,3]))+'</output></div><p>預設三區非常困難。秘術骰數量按武器、防具、飾品各自計算。不含通關、限時挑戰、補領、魔石袋內容或地獄難度。</p>',source('patch','台服獎勵表')+'<a href="#loot">掉落物圖鑑 →</a>')
  }
+ // Hypothetical independent equal-weight draws, with duplicates. TW community only.
+ function jarResult(missing,count){
+  if(!Number.isInteger(count)||count<0||count>500)return '請輸入 0～500 的整數。'
+  const p=Array(missing+1).fill(0)
+  p[missing]=1
+  for(let i=0;i<count;i++){
+   for(let j=0;j<=missing;j++)p[j]=p[j]*(8-j)/8+(p[j+1]||0)*(j+1)/8
+  }
+  let mean=0
+  for(let j=1;j<=missing;j++)mean+=8/j
+  const fmt=n=>Math.round(n).toLocaleString('zh-TW')
+  const chance=count<missing?'0%':p[0]<.00005?'低於 0.005%':p[0]>=.99995?'高於 99.995%':(p[0]*100).toFixed(2)+'%'
+  return '<strong>模擬集齊機率 '+chance+'</strong><br>'+count+' 壺需 '+fmt(count*900)+' 顆魔石。若持續開到集齊，平均需 '+mean.toFixed(2)+' 壺，約 '+fmt(mean*900)+' 顆魔石。平均值不代表保底。'
+ }
+ function jarChange(panel){
+  panel.querySelector('output').innerHTML=jarResult(+panel.querySelector('select').value,panel.querySelector('input').valueAsNumber)
+ }
+ function darkMage(){
+  const guide=external('https://mabinogimobile.nipponhashi.com/guides/darkmage-tw-s1-build-1216/','萌萌的愛麗絲・台服攻略')
+  return card('暗黑術士・飾品搭配','台服 S1 · 萌萌的愛麗絲（愛麗沙），2026/12/16 發布、12/18 更新，12/20 查核。玩家建議，可信度中等。缺少同條件傷害樣本，無法判定最佳配置。',
+   table(['玩法','三格飾品','使用時機'],[['成長過渡','束縛或墮落、深淵、狂氣','職業等級 20 選 ★4，25、30 各領一顆 ★5'],['手動黃昏','束縛＋、墮落＋、狂氣＋','需要走位或轉場時，可先試這套'],['持續疊層','束縛＋、地獄＋、祭司長＋','目標停留較久時試用，轉場可能中斷疊層']])+
+   '<p>成長支援至 2027/02/10 05:59（台灣時間），每服限領一次。玩家建議把地獄＋與狂氣＋分開搭配。武器可按用途換用劍舞＋（一般）、破壞者＋（破防）或結晶（清怪）。</p>',guide+source('growth16','成長支援獎勵'))+
+   card('飾品符文許願壺・玩家假設試算','台服 S1 · 採用萌萌的愛麗絲 2026/12/18 的八種符文模型。分母為選定暗黑術士後開啟的每一壺。沒有開壺實測樣本。','<p class="sample-limit">假設每壺獨立、八種各占 1/8、可以重複。壺內權重未經官方確認。此模型不適用於未知的符文或符文晉階。</p>'+
+   '<div class="jar-model" oninput="handbook.jarChange(this)"><label>尚缺幾種指定符文<select>'+Array.from({length:8},(_,i)=>'<option'+(i===2?' selected':'')+'>'+(i+1)+'</option>').join('')+'</select></label><label>預計開幾壺<input type="number" min="0" max="500" step="1" value="15" inputmode="numeric"></label><output aria-live="polite">'+jarResult(3,15)+'</output></div>',guide+source('patch','茉莉交換價格'))
+ }
  function tw(){
   const samples=[['洛星辰（6 角色）',180,1,240],['靈界大師（綠鑰匙）',14,0],['貝克',11,2],['Surreal（分身）',15,2],['默默（分身、綠鑰匙）',16,1],['Yu',26,2]]
   const reports=samples.map(([who,n,hits,max])=>{
    const ratio=d=>(hits*100/d).toFixed(2)
    return [who,max?'約 '+n+'～'+max:n,hits,(max?'約 '+ratio(max)+'～':'')+ratio(n)+'%']
   })
-  return card('秘術地下城・★8 神話裝備玩家紀錄','台服 S1 · 2026/11/27～12/08 巴哈玩家自述，由瑪奇Mobile Wiki DB 彙整（站長萌萌的愛麗絲，文章未另署名）。12/08 更新，12/19 查核。二手資料，可信度有限。',
+  return darkMage()+card('秘術地下城・★8 神話裝備玩家紀錄','台服 S1 · 2026/11/27～12/08 巴哈玩家自述，由瑪奇Mobile Wiki DB 彙整（站長萌萌的愛麗絲，文章未另署名）。12/08 更新，12/19 查核。二手資料，可信度有限。',
    '<p class="sample-limit">表內比值為神話件數 ÷ 消耗鑰匙數。鑰匙級別、角色和紀錄方式不同，且有選擇性回報。請勿當作官方掉率或魔像晉階機率。</p>'+table(['回報者','鑰匙（把）','神話（件）','件數／鑰匙'],reports)+
    '<p>洛星辰的場次為回憶估計，兩個端點來自同一筆回報。只列具名紀錄，不合併樣本。0 件僅表示該次未取得。官方指南說明鑰匙會影響起始級別，未列出各階機率。</p>',source('mysticReports','玩家整理及截圖')+source('mysticTW','台服官方規則')+'<a href="#loot">掉落物圖鑑 →</a>')+
   bariPanel()+
@@ -132,7 +157,7 @@ const handbook = (() => {
   ]
  },
  "p46": {
-  "scope": "2026.11.18 18:00 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。",
+  "scope": "2026.11.18 18:00 發布（KST） · 節錄標題、卡布拉克新增難度及入場模式。11/19、11/26 修訂與戰利品表僅提供繁中整理，系統修正及其他註記未完整收錄。",
   "lines": [
    [
     "(수정) 11/19(목) 업데이트 노트",
@@ -490,6 +515,9 @@ const handbook = (() => {
   return '<div class="notice-sources"><div class="script-tabs" role="group" aria-label="選擇官方來源">'+keys.map((key,i)=>'<button type="button" data-source="'+key+'" aria-pressed="'+(key===selected)+'" onclick="handbook.selectSource(this)">'+(sources[key].includes('/Update/')?'更新':'公告')+' '+sources[key].split('/').pop()+'</button>').join('')+'</div><div class="notice-selected">'+transcript(selected)+'</div></div>'
  }
  function notes(key){
+  if(key==='p46')return '<div lang="zh-Hant"><h3>卡布拉克・非常困難｜繁中整理</h3><p>韓服 S2 歷史資料，時間為 KST。2026/11/23 06:00 開放，首次週重置為 11/30 06:00。必要、推薦與壓制戰力依序為 109,000、115,000、126,500。魔道抵抗需求 3,900，魔道壓力 4,400。</p>'+
+   table(['類別','數量與限制'],[['通關','遠征證明 ×30、符文 ×4、S2 秘術地下城次元鑰匙 ×2、穩定鑰匙 ×1、賽季經驗 ×300、光之痕跡 ×120'],['通關其餘項目','武器附魔卷軸、超越精髓、聖騎士神器與上鎖秘術骰（3983）各 ×1'],['特殊','含 ★10+ 傳說裝備、★10 神話裝備、魔力龍鱗等。各列取得時為 1 件，非全數保證'],['重複通關・全難度','愛心代幣 ×3、賽季經驗 ×300、金幣 ×1,200、魔物討伐證明 ×400'],['重複特殊','難度愈高或組隊時機率提高，未列百分比。原版與鑽石雕像須開箱才可交易，買入後 7 天內不能轉售']])+
+   '<h4>週結算異常與更正</h4><p>11/26 16:45 更正異常起始日，從 11/09 改為 11/05 06:00，至 11/19 06:00。結算前額外取得通關獎勵者在 11/23 06:00～11/30 05:59 扣一次領取資格。11/19 10:08 已公告退還消耗的魔物討伐證明。</p><a href="?kr#loot/find/卡布拉克">查閱各項掉落物 →</a></div>'
   if(key==='p48')return '<div lang="zh-Hant"><h3>11/05 更新與後續修訂</h3><p>韓服 S2 · 2026/11/05 維護後開放赤月死卡斯非常困難，可單人或組隊。首次週獎勵重置為 11/16 06:00。以下採韓國時間。</p><h4>11/05 修訂紀錄・繁中整理</h4><ul><li>12:30 更新合作任務條件，次數調整自 11/09 06:00 生效。另補充符文與聖騎士神器取得說明。使用 85 級跳級券後未正常出現支線的受影響角色，補發的 S1 秘術地下城次元鑰匙可領至 2027/11/05 23:59。</li><li>15:20 補充購買角色綁定商品時的提醒。</li><li>18:30 開放分職業的回憶篇章排名。依最高層排序，同層先到者優先，測試期間每六小時更新，季末重置。</li></ul>'+table(['項目','赤月死卡斯・非常困難','女神庭院・普通'],[['必要戰力','104,500','30,000'],['推薦戰力','110,000','42,900'],['壓制戰力','126,500','49,300']])+'<p>赤月死卡斯非常困難另需魔導抵抗 3,400，魔導壓力為 4,000。以下為 S2 當時的設定。</p>'+table(['重複通關','數量或條件'],[['一般獎勵（各難度）','愛心代幣 ×3、賽季經驗 ×200、金幣 ×1,200'],['特殊獎勵','雕像箱 ×1，難度較高或組隊時取得機率提高，未列百分比']])+'<p>貓船長商店的死卡斯分頁可用 4 個月光護身符碎片換 1 張 ★10 赤月賦予卷軸，或用 1 個碎片換 2 堆黃金錠。原版與鑽石雕像開箱後才可交易，從交易所買入須等 7 天才可再交易。</p><p>11/09 06:00 起，女神庭院普通難度開放。每週領取次數由三次集中為一次，總量不變。狼之森林普通難度由五區縮為三區。手動擊敗寶物搬運甲蟲可撿取獎勵，擊敗亡靈核心可降低附近怪物的防禦。</p>'+table(['S2 週戰利品','女神庭院','狼之森林'],[['精靈之翼','1,000','900'],['金幣','350,000','300,000'],['上鎖稀有秘術骰（3983）','6','6'],['高級秘術骰（3983）','6','6'],['★10 超越精髓碎片','25','15']])+'<p>11/10 16:40 補充入場條件。角色須達 100 級。支線若只進行到與艾文交談，還要到狼之森林入口，完成 Vanguard Breach 並結束該支線。</p></div>'
   if(key==='p47')return '<div lang="zh-Hant"><h3>杜巴頓秘密義警隊・繁中整理</h3><p>韓服 S2，已結束。四項任務均至 2026/12/16 23:59（KST）。前置主線為「前往杜巴頓」。</p>'+table(['任務與開放日','條件','報酬'],[['秘密義警隊・11/12 維護後','完成前置主線','符文碎片 ×200、菁英鍊金術再燃燒催化劑 ×2'],['暗影所向・11/13 06:00','完成秘密義警隊','史詩鍊金術再燃燒催化劑 ×1、金幣 ×20,000'],['致命蘋果香・11/14 06:00','完成暗影所向','符文碎片 ×200、強化再燃燒催化劑 ×3'],['秘密義警隊的低調品格・11/12 維護後','完成前置主線，集齊黑色緘默或街頭哥德貓任一套裝','傳說裁縫剪刀 ×5、代號稱號 ×1']])+'<h4>回憶篇章技能修正</h4><p>誓約黃蘑菇的噴嚏孢子減益持續 15 秒。活力孢子使附近使魔與角色的攻速、移速提高 20%，持續 15 秒，冷卻 20 秒。卓越加速卷軸的說明改為角色技能冷卻縮短 4.5%。</p></div>'
   return ''
@@ -520,5 +548,5 @@ const handbook = (() => {
   return '<section class="ref-card"><h3>'+(data?'相關用語與補充說明':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
  }
  function page(){return heading('book',kr?'韓服數據與玩家機率':'台服玩家表格與機率')+nav()+'<div class="ref-page">'+(kr?krTables():tw())+'</div>'}
- return {bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
+ return {jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
 })()

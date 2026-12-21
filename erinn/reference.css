@@ -73,3 +73,8 @@
 .cat-calc label{display:grid;gap:4px;min-width:0}
 .cat-calc input,.cat-calc select{box-sizing:border-box;width:100%;min-width:0}
 .cat-calc output{grid-column:1/-1;background:#edf7ef;color:#174932;padding:12px;border-left:3px solid #287356}
+
+.year-quests summary{cursor:pointer;color:#206649;font-weight:700;padding:.6rem 0}
+.year-quests td:first-child{white-space:nowrap}
+.year-quests .ref-scroll{max-width:100%;overflow-x:auto}
+.year-quests table{min-width:34rem}

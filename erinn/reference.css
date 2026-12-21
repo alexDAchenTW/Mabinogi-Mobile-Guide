@@ -64,3 +64,7 @@
  .mage-guide .ref-scroll td,.mage-guide .ref-scroll th{vertical-align:top;line-height:1.6}
  .mage-guide .ref-scroll td:not(:first-child){overflow-wrap:anywhere}
 }
+
+.mage-options .ref-scroll td:nth-child(2){white-space:nowrap;font-weight:700;color:#19533d}
+.mage-options .ref-scroll td{vertical-align:top}
+@media(max-width:480px){.mage-options .ref-scroll td:first-child{min-width:2.6em}}

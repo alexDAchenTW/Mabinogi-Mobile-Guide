@@ -47,8 +47,30 @@ const handbook = (() => {
  function jarChange(panel){
   panel.querySelector('output').innerHTML=jarResult(+panel.querySelector('select').value,panel.querySelector('input').valueAsNumber)
  }
+ function magePage(){
+  const rows=[
+   ['武器','先用能施放職業技能的儀式用匕首。若已有可用武器，保留作比較。','同一首領、同一套飾品各測三場，先比較通關時間中位數。'],
+   ['防具五件','帽子、上衣、下著、手套、鞋子逐件看。常倒地時先換能改善生存的那件。','先看 45 級防具符文箱結果，再核對星級與稀有度。每次只換一件。'],
+   ['飾品三格','先看技能效果。活動搭配可從束縛或墮落、深淵、狂氣起步。','先留舊套。替換後若常用技能效果消失，等所需符文齊全再換。'],
+   ['徽章','先分清轉職用的職業徽章與配裝用的徽章符文。後者先用日常能觸發的效果。','核對觸發條件。只在破防時生效的效果，請在同一首領的破防階段比較。']
+  ]
+  return heading('book','暗黑術士・七星過渡裝備')+'<div class="ref-page mage-guide">'+
+   card('★7 換到 ★8，先換哪一件？','台服 S1 · 2026/12/21 站內整理。以下為換裝建議，未取得同條件傷害樣本。七星指角色目前的裝備階段，並非下列符文的統一星級。',
+    '<p><b>先補缺的技能效果，再看生存，最後比較輸出。</b> 例如換上八星飾品後少了狂氣，可以先留七星飾品，改測不影響技能的防具。</p>'+
+    table(['部位','七星先留什麼','換八星前檢查'],rows)+
+    '<p>角色 65 級開放記憶刻印預設。套用時，符文星級與稀有度都要相符，職業專用飾品也要對應。換裝前先記下原搭配與費用。</p>',
+    source('memoryPreset','官方・記憶刻印預設')+'<a href="#chance">按部位試算符文晉階 →</a>')+
+   card('★7 符文晉階結果','台服 S1 · NEXON NOW 站內最後查核 2026/12/17。以一次 ★7 材料晉階為分母，四個部位分別讀取既有機率表。',
+    table(['部位','結果 ★7','結果 ★8'],Object.entries(slotOdds).map(([slot,odds])=>[slot,...odds[5].map(v=>v+'%')]))+
+    '<p>只表示結果星級，未指定符文名稱。取得某一顆暗黑術士飾品符文的機率仍待確認。</p>',external(runePage,'NEXON NOW・符文晉階'))+
+   card('轉職與成長支援','台服官方活動 · 2026/12/16 維護後至 2027/02/10 05:59（台灣時間）。每服一次，獎勵綁定領取角色。',
+    '<p>治癒師系列持有暗黑術士徽章或儀式用匕首即可轉職。阿蘭雯以 5 個職業大師勳章交換徽章。庫漢阿爾米斯販售蛇紋儀式用匕首，售價 3,000 金幣。</p>'+
+    table(['職業等級','配裝相關獎勵'],[['20','★4 菁英飾品符文箱，榨取、節制、束縛、墮落四選一'],['25／30','依序領取 ★5 深淵、★5 狂氣，各 1 顆'],['40','狐狸附魔卷軸 ×1'],['45','★8 傳說防具符文箱 ×1，非整套八星裝備']]),
+    source('update16','官方・轉職條件')+source('growth16','官方・完整活動獎勵'))+
+   darkMage()+'<a href="#tables">回台服玩家表格與機率 →</a></div>'
+ }
  function darkMage(){
-  const guide=external('https://mabinogimobile.nipponhashi.com/guides/darkmage-tw-s1-build-1216/','萌萌的愛麗絲・台服攻略')
+  const guide=source('mageBuild','萌萌的愛麗絲・台服攻略')
   return card('暗黑術士・飾品搭配','台服 S1 · 萌萌的愛麗絲（愛麗沙），2026/12/16 發布、12/18 更新，12/20 查核。玩家建議，可信度中等。缺少同條件傷害樣本，無法判定最佳配置。',
    table(['玩法','三格飾品','使用時機'],[['成長過渡','束縛或墮落、深淵、狂氣','職業等級 20 選 ★4，25、30 各領一顆 ★5'],['手動黃昏','束縛＋、墮落＋、狂氣＋','需要走位或轉場時，可先試這套'],['持續疊層','束縛＋、地獄＋、祭司長＋','目標停留較久時試用，轉場可能中斷疊層']])+
    '<p>成長支援至 2027/02/10 05:59（台灣時間），每服限領一次。玩家建議把地獄＋與狂氣＋分開搭配。武器可按用途換用劍舞＋（一般）、破壞者＋（破防）或結晶（清怪）。</p>',guide+source('growth16','成長支援獎勵'))+
@@ -114,7 +136,7 @@ const handbook = (() => {
    const ratio=d=>(hits*100/d).toFixed(2)
    return [who,max?'約 '+n+'～'+max:n,hits,(max?'約 '+ratio(max)+'～':'')+ratio(n)+'%']
   })
-  return card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
+  return '<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
   table(['計分項目','從「排名 → 深淵」查看職業榜'],[
    ['角色與職業','每帳號在各伺服器取最高分 3 名角色。依通關時職業，合計該職業各區最佳分，再取總分最高的職業。每 24 小時更新。'],
    ['刷新紀錄','難度更高、用時更短或接近季末可提高分數。同區同難度重複加分至第 30 次封頂，較低分不覆蓋紀錄。'],
@@ -616,5 +638,5 @@ const handbook = (() => {
   return '<section class="ref-card"><h3>'+(data?'相關用語與補充說明':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
  }
  function page(){return heading('book',kr?'韓服數據與玩家機率':'台服玩家表格與機率')+nav()+'<div class="ref-page">'+(kr?krTables():tw())+'</div>'}
- return {goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
+ return {magePage,goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
 })()

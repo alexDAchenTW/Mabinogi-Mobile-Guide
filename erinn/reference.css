@@ -56,3 +56,11 @@
 .winter-packs .ref-scroll{max-height:none}
 .winter-packs table{min-width:470px}
 .winter-packs td:first-child{white-space:nowrap}
+
+.mage-guide .ref-scroll{max-height:none}
+.mage-guide .ref-scroll td:first-child{min-width:4.5em;font-weight:700;color:#19533d}
+@media(max-width:540px){
+ .mage-guide .ref-scroll th{white-space:normal}
+ .mage-guide .ref-scroll td,.mage-guide .ref-scroll th{vertical-align:top;line-height:1.6}
+ .mage-guide .ref-scroll td:not(:first-child){overflow-wrap:anywhere}
+}

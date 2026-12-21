@@ -68,3 +68,8 @@
 .mage-options .ref-scroll td:nth-child(2){white-space:nowrap;font-weight:700;color:#19533d}
 .mage-options .ref-scroll td{vertical-align:top}
 @media(max-width:480px){.mage-options .ref-scroll td:first-child{min-width:2.6em}}
+
+.cat-calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px;margin:1rem 0}
+.cat-calc label{display:grid;gap:4px;min-width:0}
+.cat-calc input,.cat-calc select{box-sizing:border-box;width:100%;min-width:0}
+.cat-calc output{grid-column:1/-1;background:#edf7ef;color:#174932;padding:12px;border-left:3px solid #287356}

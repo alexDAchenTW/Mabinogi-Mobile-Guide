@@ -145,13 +145,30 @@ const handbook = (() => {
    table(['套組','職業等級','獎勵一','獎勵二'],rows)+'</details></div>',
    external('https://tw.nexon.com/mabinogimobile/home/news/notice/3586208','11/25 套組公告')+official+source('growth16','另查免費成長支援'))
  }
+ function catResult(held,bags){
+  if(!Number.isSafeInteger(held)||held<0||held>999999||!Number.isInteger(bags)||bags<0||bags>4)return '請輸入 0～999999 的整數券數。'
+  const left=held-25*bags
+  return left<0?'尚缺 '+(-left)+' 張。若全用喵幣補足，需要 '+(-left*1000000).toLocaleString('zh-TW')+' 喵幣。':'預留 '+(25*bags)+' 張後剩 '+left+' 張。若全數出售，可得 '+(left*10000).toLocaleString('zh-TW')+' 金幣。'
+ }
+ function catChange(panel){
+  panel.querySelector('output').textContent=catResult(panel.querySelector('input').valueAsNumber,Number(panel.querySelector('select').value))
+ }
+ function decemberEnd(){
+  const expired=Date.now()>=Date.parse('2026-12-23T06:00:00+08:00')
+  const form='<div class="cat-calc" oninput="handbook.catChange(this)"><label>持有優惠券（張）<input type="number" min="0" max="999999" step="1" value="0" inputmode="numeric"></label><label>還想換幾款<select>'+[0,1,2,3,4].map(n=>'<option value="'+n+'"'+(n===1?' selected':'')+'>'+n+' 款</option>').join('')+'</select></label><output aria-live="polite">'+catResult(0,1)+'</output></div>'
+  return card((expired?'已截止・':'')+'12/23 05:59 前領獎與換券','台服 S1 · 台灣時間，2026/12/21 查核。活動期限參照瑪奇 Mobile Wiki，換券及回歸細節依愛爾琳網轉錄，可信度中等。以下按活動規則計算，無抽樣或機率估計。',
+   '<h4>貓咪背包禮物喵！</h4><p>每天 06:00 重置。連線 60、90、120 分鐘可累計領到 2、3、4 張。地下城貓商人每款收 25 張，每帳號每款一次。請只選尚未兌換的款式。每張可用 100 萬喵幣換入，或賣得 1 萬金幣，券到期即消失。</p>'+
+   (expired?'<p>活動已結束，優惠券無法再使用。</p>':form)+
+   table(['同時截止','領取前確認'],[['公會出席','第 7 天領史詩徽章符文選擇箱。'],['14 日出席','第 14 天另領重生石，與公會出席分開計。'],['愛麗沙回歸','限至少 14 日未登入且解鎖出席簿者。第 7 天領史詩鍊金術再燃燒催化劑。'],['冒險挑戰','第 6、8、10 項依序領鬼影長袍、手套、靴子，雪球活動已截止，優先核對其他任務。'],['製作、收集、裝飾','檢查七類進度及各階領獎狀態。']]),
+   source('catGift','貓咪背包公告')+source('catCopy','兌換表轉錄')+source('returnGift','回歸出席公告')+source('returnCopy','出席表轉錄')+external('https://mabinogimobile.nipponhashi.com/','社群活動日曆'))
+ }
  function tw(){
   const samples=[['洛星辰（6 角色）',180,1,240],['靈界大師（綠鑰匙）',14,0],['貝克',11,2],['Surreal（分身）',15,2],['默默（分身、綠鑰匙）',16,1],['Yu',26,2]]
   const reports=samples.map(([who,n,hits,max])=>{
    const ratio=d=>(hits*100/d).toFixed(2)
    return [who,max?'約 '+n+'～'+max:n,hits,(max?'約 '+ratio(max)+'～':'')+ratio(n)+'%']
   })
-  return '<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
+  return decemberEnd()+'<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
   table(['計分項目','從「排名 → 深淵」查看職業榜'],[
    ['角色與職業','每帳號在各伺服器取最高分 3 名角色。依通關時職業，合計該職業各區最佳分，再取總分最高的職業。每 24 小時更新。'],
    ['刷新紀錄','難度更高、用時更短或接近季末可提高分數。同區同難度重複加分至第 30 次封頂，較低分不覆蓋紀錄。'],
@@ -225,6 +242,15 @@ const handbook = (() => {
  }
  // Preserve source order. Keep translated lines separate from editorial annotations.
  const transcripts = {
+  krMaint23:{
+   scope:'2026.12.21 18:00 發布（KST） · 節錄標題、日期、時段及對象。開頭說明、作業項目、到期表、補償表及八項注意事項尚缺逐句對照。',
+   lines:[
+    ['12/23(수) 정기점검 안내 (06:00 ~ 11:30)','12 月 23 日（三）例行維護公告（06:00～11:30）'],
+    ['◾ 적용 날짜: 2026년 12월 23일(수)','◾ 適用日期　2026 年 12 月 23 日（三）'],
+    ['◾ 시간: 오전 6시 ~ 오전 11시 30분까지','◾ 時間　上午 6 時至上午 11 時 30 分'],
+    ['◾ 대상: 전체 서버','◾ 對象　所有伺服器']
+   ]
+  },
   krHam18:{"scope":"2026.12.18 10:30 發布（KST） · 11:50 修訂。僅收錄標題、修訂與下載方式，其餘正文、圖片與注意事項未收錄。","lines":[["(수정) 카카오톡 이모티콘 <에린의 즐거운 햄스터 친구들> 출시 안내","（修訂）KakaoTalk 貼圖《愛爾琳的快樂倉鼠朋友們》上市公告"],["(2026/12/18(금) 11:50 업데이트) 이모티콘샵 바로가기 링크가 수정되었습니다.","（2026/12/18 週五 11:50 更新）已修正貼圖商店的直達連結。"],["카카오 이모티콘샵에서 구매 및 다운로드하실 수 있습니다.","可在 Kakao 貼圖商店購買及下載。"]]},
 "n49":{"scope":"2026.12.03 07:35 發布（KST） · 僅收錄標題與部分段落，其餘正文、圖表及註記請見官方原文。","lines":[["12/3(목) 마비노기 모바일 시즌3 ‘용의 피’ 사전등록 안내","12 月 3 日《瑪奇 Mobile》第三季「龍之血」事前登錄公告"],["※ 사전등록은 핸드폰 번호를 기준으로 진행되니, 스토어 선택을 잘못하신 경우에도 철회나 재진행은 필요하지 않습니다.","事前登錄以手機號碼為準，選錯商店也無須撤銷或重新登錄。"]]},
 
@@ -337,7 +363,7 @@ const handbook = (() => {
   ]
  },
  "n45": {
-  "scope": "2026.12.11 23:00 發布（KST） · 12/21 12:00 修訂。收錄標題、修訂首句與部分正文。修訂細項另列繁中表，原表、其餘正文及註腳待補。",
+  "scope": "2026.12.11 23:00 發布（KST） · 12/21 12:00、18:15 修訂。收錄標題、午間修訂首句與部分正文。晚間修訂韓文待補。修訂細項另列繁中表，原表、其餘正文及註腳待補。",
   "lines": [
    [
     "(수정) 시즌3 콘텐츠 변경 사전 안내 공지",
@@ -380,7 +406,7 @@ const handbook = (() => {
   ]
  },
  "krMaint17": {
-  "scope": "2026.12.15 18:00 發布（KST） · 12/21 12:00 修訂。收錄標題、修訂首句與部分正文。修訂細項另列繁中表，原表、其餘正文及註腳待補。",
+  "scope": "2026.12.15 18:00 發布（KST） · 12/21 12:00、18:15 修訂。收錄標題、午間修訂首句與部分正文。晚間修訂韓文待補。修訂細項另列繁中表，原表、其餘正文及註腳待補。",
   "lines": [
    [
     "(완료)(수정) 12/17(목) 정기점검 안내 (00:00 ~ 08:00)",
@@ -630,7 +656,10 @@ const handbook = (() => {
   return '<div class="notice-sources"><div class="script-tabs" role="group" aria-label="選擇官方來源">'+keys.map((key,i)=>'<button type="button" data-source="'+key+'" aria-pressed="'+(key===selected)+'" onclick="handbook.selectSource(this)">'+(sources[key].includes('/Update/')?'更新':'公告')+' '+sources[key].split('/').pop()+'</button>').join('')+'</div><div class="notice-selected">'+transcript(selected)+'</div></div>'
  }
  function notes(key){
-  if(key==='n45'||key==='krMaint17')return '<div lang="zh-Hant"><h3>12/21 12:00 KST 修訂・繁中整理</h3><p>原先預告舊團戰改發第三季戰利品的文字已劃除。三場既有團戰、六個既有野外首領繼續發放第二季戰利品。</p>'+raidSeason()+'<a href="?kr#tables">查看新團戰門檻與商店 →</a></div>'
+  if(key==='krMaint23')return '<div lang="zh-Hant"><h3>韓服維護預告・繁中整理</h3><p>韓國時間 12/23 06:00～11:30，台灣時間 05:00～10:30。韓服限定，作業時間可能異動。</p>'+
+   table(['預定補償','數量'],[['金幣','70,000'],['精靈之翼','200'],['解除詛咒藥水','3'],['堤爾克那高級料理選擇箱（三選一）','1'],['小銀幣箱（每箱 1 枚）','10']])+
+   '<p>以下採 KST。12/21 23:59 為公告所列 Google Play 點數商店商品截止時間。NEXON ESSENTIAL 新品折扣券定時活動預定 12/27 23:59 結束。</p><h4>注意事項整理</h4><p>維護前先領取將到期的郵件並離線。維護中電腦及手機皆無法登入，兌換頁也可能受影響。若更新未正常套用，請完全關閉遊戲再開啟。時段與項目變動以原公告為準。</p></div>'
+  if(key==='n45'||key==='krMaint17')return '<div lang="zh-Hant"><h3>12/21 18:15 KST 補充・繁中整理</h3><p>黑洞淨化與不祥召喚結界的 S3 獎勵須完成巨人之墓（困難）調查 IV，解鎖偵察加成。僅限女神庭園、冰霜峽谷、雲海曠野、森麥平原及蒼白山的非常困難難度（地名暫譯）。指定無主戰利品箱的跨季開箱規則另計。</p><h3>12/21 12:00 KST 修訂・繁中整理</h3><p>原先預告舊團戰改發第三季戰利品的文字已劃除。三場既有團戰、六個既有野外首領繼續發放第二季戰利品。</p>'+raidSeason()+'<a href="?kr#tables">查看新團戰門檻與商店 →</a></div>'
   if(key==='krUpdate17')return '<div lang="zh-Hant"><h3>倫達深淵新區・繁中整理</h3><p>韓服 S3 官方時程為 2026/12/21 06:00 KST。玩過 S2 倫達深淵可直接進行。尚未解鎖者在 85 級開啟選單，100 級需進行「깊은 바다의 심연으로」。</p>'+
    table(['門檻','入門','困難'],[['必要戰力','88,000','105,000'],['建議戰力','93,000','111,000'],['壓倒戰力','106,500','127,000'],['必要魔導抗性','1,500','2,200'],['魔導壓力','2,500','3,200']])+
    '<p>每角色每週依通關順序領取 3 次，新舊區共用。兩區都通關優先結算新區。曾通過新區、本週只打舊區時，可用魔物討伐證明提升至新區獎勵。首度結算為 12/28 06:00 KST。</p><a href="#loot/find/倫達深淵">查看分難度戰利品 →</a></div>'
@@ -673,5 +702,5 @@ const handbook = (() => {
   return '<section class="ref-card"><h3>'+(data?'相關用語與補充說明':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
  }
  function page(){return heading('book',kr?'韓服數據與玩家機率':'台服玩家表格與機率')+nav()+'<div class="ref-page">'+(kr?krTables():tw())+'</div>'}
- return {magePage,goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
+ return {catChange,magePage,goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
 })()

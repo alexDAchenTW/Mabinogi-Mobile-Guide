@@ -153,6 +153,17 @@ const handbook = (() => {
  function catChange(panel){
   panel.querySelector('output').textContent=catResult(panel.querySelector('input').valueAsNumber,Number(panel.querySelector('select').value))
  }
+ function twMaintenance(){
+  return card('12/23 維護預告・補償與期限','台服 S1 · 預計 2026/12/23 06:00～09:30（台灣時間）。12/22 查核愛爾琳網公告轉錄，可信度中等。實際開服時間待確認。',
+   '<p>預計發放精靈之翼 ×150、小銀幣箱 ×10、金幣 50,000、解除詛咒藥水 ×2、堤爾克那高級料理選擇箱 ×2。</p>'+
+   table(['台灣時間','要做的事'],[
+    ['12/23 05:59 前','完成六項限時活動，先換掉貓咪背包優惠券。'],
+    ['12/24 23:59 前','登入領取維護補償。'],
+    ['12/26 23:59 前','從信箱取出道具。限時道具從寄出時起算。'],
+    ['12/28 23:59 前','使用本次補償的小銀幣箱，每箱 1 枚。']
+   ])+'<p>漏發的 S1 友情袋及暗黑術士挑戰套組 1 短少的小銀幣箱另行補發，數量依個人情況而定。</p>',
+   source('twMaint23','台服官方公告')+source('twMaintCopy23','愛爾琳網轉錄'))
+ }
  function decemberEnd(){
   const expired=Date.now()>=Date.parse('2026-12-23T06:00:00+08:00')
   const form='<div class="cat-calc" oninput="handbook.catChange(this)"><label>持有優惠券（張）<input type="number" min="0" max="999999" step="1" value="0" inputmode="numeric"></label><label>還想換幾款<select>'+[0,1,2,3,4].map(n=>'<option value="'+n+'"'+(n===1?' selected':'')+'>'+n+' 款</option>').join('')+'</select></label><output aria-live="polite">'+catResult(0,1)+'</output></div>'
@@ -200,7 +211,7 @@ const handbook = (() => {
    const ratio=d=>(hits*100/d).toFixed(2)
    return [who,max?'約 '+n+'～'+max:n,hits,(max?'約 '+ratio(max)+'～':'')+ratio(n)+'%']
   })
-  return decemberEnd()+newYear()+houseShop()+'<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
+  return (Date.now()<Date.parse('2026-12-29T00:00:00+08:00')?twMaintenance():'')+decemberEnd()+newYear()+houseShop()+'<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
   table(['計分項目','從「排名 → 深淵」查看職業榜'],[
    ['角色與職業','每帳號在各伺服器取最高分 3 名角色。依通關時職業，合計該職業各區最佳分，再取總分最高的職業。每 24 小時更新。'],
    ['刷新紀錄','難度更高、用時更短或接近季末可提高分數。同區同難度重複加分至第 30 次封頂，較低分不覆蓋紀錄。'],
@@ -768,5 +779,5 @@ const handbook = (() => {
   return '<section class="ref-card"><h3>'+(data?'相關用語與補充說明':'韓文公告全文')+'</h3><div class="ref-links">'+keys.map(x=>source(x,'韓文原文 '+sources[x].split('/').pop())).join('')+'</div>'+(data?'<p>繁中為非官方譯註，專有名詞暫譯。原文連結可能因所在地區轉至英文首頁。</p>'+data.map(([ko,zh])=>'<div class="ref-pair"><strong lang="ko">'+ko+'</strong><span>'+zh+'</span></div>').join(''):'<p>站內提供繁中摘要，逐段對照待補。</p>')+'</section>'
  }
  function page(){return heading('book',kr?'韓服數據與玩家機率':'台服玩家表格與機率')+nav()+'<div class="ref-page">'+(kr?krTables():tw())+'</div>'}
- return {houseShop,catChange,magePage,goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
+ return {twMaintenance,houseShop,catChange,magePage,goldChange,jarChange,bariChange,nav,page,filter,twRates,bilingual,transcript,mode,readers,selectSource}
 })()

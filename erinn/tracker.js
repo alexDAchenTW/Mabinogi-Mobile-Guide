@@ -26,15 +26,20 @@ $('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class
 const period=2175*60000,duration=900000
 const tw=t=>new Date(t+28800000).toISOString().slice(0,16),stamp=t=>tw(t).replace('T',' '),ms=x=>Date.parse(x+'+08:00')
 function cutoff(t){let d=new Date(t+28800000),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+(10-d.getUTCDay())%7, -2);return b<=t?b+604800000:b}
+function maintenanceHint(now){
+ if(kr||now>=ms('2026-12-24T00:00')||ms(anchorData.reset)>=ms('2026-12-23T06:00'))return ''
+ const before=now<ms('2026-12-23T06:00')
+ return '<p>12/23 預定維護 06:00～09:30（台灣時間，社群轉錄）。'+(before?'06:00 起停止沿用本週校準。':'前一週校準已停用，實際開服時間待確認。')+'請在開服後依遊戲地圖重新校準，預定開服時間不能當作開洞時間。</p>'+link('twMaint23')+'　'+link('twMaintCopy23')
+}
 function tracking(){let m=get('manual')[0],a=anchorData.time?ms(anchorData.time):0,t=Math.max(m||0,a||0),now=Date.now()
-if(!t||t<ms(anchorData.reset)||now>=cutoff(t)||t>now+3600000)return null
+if(!t||t>=cutoff(now)||t<ms(anchorData.reset)||now>=cutoff(t)||t>now+3600000)return null
 let start=t+Math.max(0,Math.floor((now-t-duration)/period)+1)*period
 return {start,t,manual:t===m,end:cutoff(t)}}
 function tracker(){return heading('tool','紫洞追蹤')+'<p>台服 · 通往深淵的黑色坑洞　｜　台灣時間 UTC+8</p><div class="box purple"><div id="clock"></div><div id="maps"></div></div><details open><summary>校準開洞時間</summary><p>請輸入遊戲地圖顯示的開啟時間，或本次維護後親眼看到的開洞時刻。不能用發現時間或維護結束時間代替。</p><input type="datetime-local" id="anchor" aria-label="台服開洞時間"> <button class="go" onclick="calibrate()">套用時間</button> <button class="pill" onclick="put(\'manual\',[]);tick(true)">清除個人校準</button><output id="feedback"></output></details><details open><summary>進場與掉落</summary><p>先完成一次深淵入門。社群紀錄指出，開洞前約一小時可在城鎮地圖查看預告。建議預先集合，再依序完成女神庭園、冰霜峽谷、雲海曠野。紫洞與一般探索次數分開。</p><p>社群觀測每 36 小時 15 分開一次，持續 15 分鐘。本站保守地在週三 06:00 停止前一週的推算。臨時維護後請重新校準，遊戲內預告優先。通關狀態依場次保存在此瀏覽器。</p><a class="pill" href="#loot/紫洞">紫洞掉落物 →</a><p><a href="'+wiki+'" target="_blank" rel="noopener">社群時刻表 ↗</a>　<a href="https://mmd-tw.com/" target="_blank" rel="noopener">MMD 看板 ↗</a>　'+link('tw2')+'</p><small>查核日期 '+anchorData.checked+'</small></details>'}
-function calibrate(){let t=ms($('#anchor').value),now=Date.now();if(!Number.isFinite(t)||t>now+3600000||cutoff(t)<=now||t<ms(anchorData.reset)){$('#feedback').textContent='請填入本週三重置後的有效時刻，最晚可填未來一小時。';return}put('manual',[t]);tick(true);$('#feedback').textContent='已儲存於此瀏覽器。'}
+function calibrate(){let t=ms($('#anchor').value),now=Date.now();if(!Number.isFinite(t)||t>=cutoff(now)||t>now+3600000||cutoff(t)<=now||t<ms(anchorData.reset)){$('#feedback').textContent='請輸入本週期內的實測或預告時間，最多提前一小時，不能跨週三 06:00。';return}put('manual',[t]);tick(true);$('#feedback').textContent='已儲存於此瀏覽器。'}
 function toggleMap(i,t){let a=get('map'+t);put('map'+t,a.includes(i)?a.filter(x=>x!==i):[...a,i]);tick(true)}
 function tick(force=false){let c=$('#clock');if(!c)return;let r=tracking(),now=Date.now(),ok=r&&r.start<r.end,t=ok?r.start:0,left=t-now
-if(!ok)c.innerHTML='<h2>開洞時間待確認</h2><p>截至 '+anchorData.checked+'，尚無本次維護後可驗證的台服開洞時間。可先核對遊戲地圖，再用下方欄位啟動倒數。</p>'
+if(!ok)c.innerHTML='<h2>開洞時間待確認</h2>'+(maintenanceHint(now)||'<p>目前沒有可用的校準時間。請先核對遊戲地圖，再用下方欄位啟動倒數。</p>')
 else{let sec=Math.max(0,Math.ceil((left>0?left:left+duration)/1000)),clock=[Math.floor(sec/3600),Math.floor(sec/60)%60,sec%60].map(x=>String(x).padStart(2,'0')).join(':')
 c.innerHTML='<small>'+(r.manual?'個人校準':'<a href="'+anchorData.url+'" target="_blank" rel="noopener">社群紀錄 ↗</a>')+' · '+stamp(r.t)+'</small><h2>'+(t===r.t?'校準場次':'週期推估')+' · 距'+(left>0?'開啟':'結束')+' '+clock+'</h2><p>'+stamp(t)+' – '+stamp(t+duration).slice(11)+'</p>'+[1,2,3,4].filter(i=>t+i*period<r.end).map(i=>'<div>預估　'+stamp(t+i*period)+' – '+stamp(t+i*period+duration).slice(11)+'</div>').join('')}
 let box=$('#maps');if(force||box.dataset.key!==String(t)){box.dataset.key=t;let a=get('map'+t);box.innerHTML=ok?'<h3>本場進度 '+a.length+' / 3</h3>'+['女神庭園','冰霜峽谷','雲海曠野'].map((x,i)=>'<label><input type="checkbox" '+(a.includes(i)?'checked':'')+' onchange="toggleMap('+i+','+t+')"> '+x+'</label>').join(''):'';if($('#feedback'))$('#feedback').textContent=''}}

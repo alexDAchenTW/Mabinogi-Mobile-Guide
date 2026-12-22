@@ -78,3 +78,8 @@
 .year-quests td:first-child{white-space:nowrap}
 .year-quests .ref-scroll{max-width:100%;overflow-x:auto}
 .year-quests table{min-width:34rem}
+
+.house-shop summary{color:#206649;font-weight:700;cursor:pointer;padding:.65rem 0}
+.house-shop .ref-scroll{max-width:100%;overflow:auto}
+.house-shop table{min-width:21rem}
+.house-shop>div table{min-width:29rem}

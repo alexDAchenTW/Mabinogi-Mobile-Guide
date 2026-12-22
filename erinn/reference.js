@@ -153,11 +153,19 @@ const handbook = (() => {
  function catChange(panel){
   panel.querySelector('output').textContent=catResult(panel.querySelector('input').valueAsNumber,Number(panel.querySelector('select').value))
  }
+ function seasonRewards(){
+  const steps=loot.filter(row=>row[4]==='s1Rewards'&&row[2]==='精靈的痕跡')
+  return card('深淵進度獎勵與友情袋','台服 S1 已實裝 · 11/25 官方更新日誌（12/16 修訂），2026/12/23 查核，可信度高。以下為各階段獎勵，不是每次擊殺的掉落量。',
+   table(['深淵進度','精靈的痕跡'],steps.map(r=>[r[1].split(' ').pop(),r[3]+' 個']))+
+   '<p>神秘點數獎勵的高級、稀有秘術骰規格由 2232 調整為 3205。巴里深淵需先達到入場要求，通關可完成支線「深淵攻略的意義」。</p>'+
+   '<h4>沒有收到友情袋，先確認副本</h4><p>賽季切換時重置累積進度。完成符合資格的任務才會取得 S1 友情袋，舊賽季的瑪斯深淵不發袋。12/23 公告提到的補發針對符合資格卻漏發的情況，未公布固定補發數量或開袋機率。</p>'+
+   '<details><summary>組隊和時間累積規則（舊版社群紀錄）</summary><p>萌萌的愛麗絲整理的開放初期規則記載，55 級起可使用。時間型任務須有至少一名其他玩家在同頻道一起參與，結束時一次結算。每週三 06:00 增加角色的賽季上限。此為舊版機制，S1 是否全部沿用待確認，非抽樣統計。</p></details>',
+   source('s1Rewards','台服更新日誌')+source('twMaintCopy23','12/23 維護轉錄（可信度中等）')+external('https://mabinogimobile.nipponhashi.com/patches/','萌萌的愛麗絲・台服改版紀錄')+'<a href="#loot/find/精靈的痕跡">查閱圖鑑 →</a>')
+ }
  function twMaintenance(){
-  return card('12/23 維護預告・補償與期限','台服 S1 · 預計 2026/12/23 06:00～09:30（台灣時間）。12/22 查核愛爾琳網公告轉錄，可信度中等。實際開服時間待確認。',
+  return card('12/23 維護・補償與期限','台服 S1 · 預計 2026/12/23 06:00～09:30（台灣時間）。12/23 查核愛爾琳網公告轉錄，可信度中等。實際開服時間待確認。',
    '<p>預計發放精靈之翼 ×150、小銀幣箱 ×10、金幣 50,000、解除詛咒藥水 ×2、堤爾克那高級料理選擇箱 ×2。</p>'+
    table(['台灣時間','要做的事'],[
-    ['12/23 05:59 前','完成六項限時活動，先換掉貓咪背包優惠券。'],
     ['12/24 23:59 前','登入領取維護補償。'],
     ['12/26 23:59 前','從信箱取出道具。限時道具從寄出時起算。'],
     ['12/28 23:59 前','使用本次補償的小銀幣箱，每箱 1 枚。']
@@ -167,11 +175,12 @@ const handbook = (() => {
  function decemberEnd(){
   const expired=Date.now()>=Date.parse('2026-12-23T06:00:00+08:00')
   const form='<div class="cat-calc" oninput="handbook.catChange(this)"><label>持有優惠券（張）<input type="number" min="0" max="999999" step="1" value="0" inputmode="numeric"></label><label>還想換幾款<select>'+[0,1,2,3,4].map(n=>'<option value="'+n+'"'+(n===1?' selected':'')+'>'+n+' 款</option>').join('')+'</select></label><output aria-live="polite">'+catResult(0,1)+'</output></div>'
-  return card((expired?'已截止・':'')+'12/23 05:59 前領獎與換券','台服 S1 · 台灣時間，2026/12/21 查核。活動期限參照瑪奇 Mobile Wiki，換券及回歸細節依愛爾琳網轉錄，可信度中等。以下按活動規則計算，無抽樣或機率估計。',
+  const archive=card((expired?'已截止・':'')+'12/23 05:59 前領獎與換券','台服 S1 · 台灣時間，2026/12/21 查核。活動期限參照瑪奇 Mobile Wiki，換券及回歸細節依愛爾琳網轉錄，可信度中等。以下按活動規則計算，無抽樣或機率估計。',
    '<h4>貓咪背包禮物喵！</h4><p>每天 06:00 重置。連線 60、90、120 分鐘可累計領到 2、3、4 張。地下城貓商人每款收 25 張，每帳號每款一次。請只選尚未兌換的款式。每張可用 100 萬喵幣換入，或賣得 1 萬金幣，券到期即消失。</p>'+
    (expired?'<p>活動已結束，優惠券無法再使用。</p>':form)+
    table(['同時截止','領取前確認'],[['公會出席','第 7 天領史詩徽章符文選擇箱。'],['14 日出席','第 14 天另領重生石，與公會出席分開計。'],['愛麗沙回歸','限至少 14 日未登入且解鎖出席簿者。第 7 天領史詩鍊金術再燃燒催化劑。'],['冒險挑戰','第 6、8、10 項依序領鬼影長袍、手套、靴子，雪球活動已截止，優先核對其他任務。'],['製作、收集、裝飾','檢查七類進度及各階領獎狀態。']]),
    source('catGift','貓咪背包公告')+source('catCopy','兌換表轉錄')+source('returnGift','回歸出席公告')+source('returnCopy','出席表轉錄')+external('https://mabinogimobile.nipponhashi.com/','社群活動日曆'))
+  return expired?'<details class="box ref-card"><summary>12/23 05:59 已截止・六項活動紀錄</summary>'+archive+'</details>':archive
  }
  function houseShop(){
   const items=[
@@ -211,7 +220,7 @@ const handbook = (() => {
    const ratio=d=>(hits*100/d).toFixed(2)
    return [who,max?'約 '+n+'～'+max:n,hits,(max?'約 '+ratio(max)+'～':'')+ratio(n)+'%']
   })
-  return (Date.now()<Date.parse('2026-12-29T00:00:00+08:00')?twMaintenance():'')+decemberEnd()+newYear()+houseShop()+'<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
+  return (Date.now()<Date.parse('2026-12-29T00:00:00+08:00')?twMaintenance():'')+seasonRewards()+newYear()+houseShop()+decemberEnd()+'<a class="box item" href="#tables/darkmage"><strong>暗黑術士・七星過渡裝備與八星替換順序</strong> →</a>'+card('巴里深淵・首季排名','台服 S1 · 依 12/16 官方時程與 6/11 排名指南，2026/12/21 查核。台灣時間，可信度高。',table(['時程','規則'],[['2026/12/21 06:00 開始','地下大空洞、混沌神殿、復活祭壇，限地獄 1～5'],['2027/01/18 06:00 結束','06:00～07:00 統計。含暗黑術士，各職業分榜'],['2027/01/19 07:00 起','第 1 名及第 2～10 名分組發放排名椅，請查收信箱']])+
   table(['計分項目','從「排名 → 深淵」查看職業榜'],[
    ['角色與職業','每帳號在各伺服器取最高分 3 名角色。依通關時職業，合計該職業各區最佳分，再取總分最高的職業。每 24 小時更新。'],
    ['刷新紀錄','難度更高、用時更短或接近季末可提高分數。同區同難度重複加分至第 30 次封頂，較低分不覆蓋紀錄。'],

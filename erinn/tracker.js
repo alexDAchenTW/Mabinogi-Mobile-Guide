@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-23',reset:'2026-12-23T09:15'}
+const anchorData={time:'',url:'',checked:'2026-12-24',reset:'2026-12-23T09:15'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
@@ -28,6 +28,7 @@ const tw=t=>new Date(t+28800000).toISOString().slice(0,16),stamp=t=>tw(t).replac
 function cutoff(t){let d=new Date(t+28800000),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+(10-d.getUTCDay())%7, -2);return b<=t?b+604800000:b}
 function maintenanceHint(now){
  if(kr||now>=ms('2026-12-30T06:00')||anchorData.reset!=='2026-12-23T09:15')return ''
+ if(now<ms('2026-12-25T03:13'))return '<p>台服 S1 · 社群排程為 12/25 02:57～03:12（台灣時間），可於 01:57 左右查看城鎮地圖。MMD 未標明原始觀測方式，Wiki 也將此場列為推算，暫不啟動倒數。</p><p>若遊戲已預告，請在下方輸入地圖所示時間。<a href="https://mmd-tw.com/api/v1/abyss/schedule" target="_blank" rel="noopener">MMD 公開排程 ↗</a>　<a href="'+wiki+'" target="_blank" rel="noopener">社群時刻表 ↗</a></p>'
  return '<p>12/23 09:15 台服維護結束（愛爾琳網轉錄）。尚無可核對的開洞時間。請使用開服後的遊戲地圖預告或實測，勿輸入開服時間或網站預測。</p>'+link('twMaint23')+'　'+link('twMaintCopy23')
 }
 function tracking(){let m=get('manual')[0],a=anchorData.time?ms(anchorData.time):0,t=Math.max(m||0,a||0),now=Date.now()

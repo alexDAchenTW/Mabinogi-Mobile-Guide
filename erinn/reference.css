@@ -83,3 +83,13 @@
 .house-shop .ref-scroll{max-width:100%;overflow:auto}
 .house-shop table{min-width:21rem}
 .house-shop>div table{min-width:29rem}
+.snow-plan{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);color:#174932}
+.snow-plan label,.snow-plan>div:first-of-type{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.snow-plan input{width:8em;max-width:100%}
+.snow-plan button,.snow-plan select,.snow-plan input{font:inherit;min-height:42px;border:1px solid #88b5a1;border-radius:8px;background:white;color:inherit;padding:6px 9px}
+.snow-plan button:hover,.snow-plan output{background:#edf7ef}
+.snow-plan output{padding:12px;border-left:3px solid #287356;line-height:1.7}
+.snow-plan small{display:block;color:#25684d}
+.snow-plan .ref-scroll{margin:0}
+.snow-plan td:first-child{overflow-wrap:anywhere}
+.snow-plan td:not(:first-child){text-align:center}

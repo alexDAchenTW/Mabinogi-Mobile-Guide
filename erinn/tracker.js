@@ -1,4 +1,4 @@
-const anchorData={time:'',url:'',checked:'2026-12-23',reset:'2026-12-23T06:00'}
+const anchorData={time:'',url:'',checked:'2026-12-23',reset:'2026-12-23T09:15'}
 const wiki='https://mabinogimobile.nipponhashi.com/abyss-hole/',forum='https://forum.gamer.com.tw/C.php?bsn=32564&last=1&snA=2767&tnum=8'
 const loot=[]
 function add(zone,mode,key,items){items.split('、').forEach(x=>{let [item,n]=x.split('*');loot.push([zone,mode,item,n||'1',key])})}
@@ -22,14 +22,13 @@ add(ru,t+' · 週結算','oq5','深淵稀有神秘骰子 3983（武器／防具�
 for(let z of ['紫洞','紅洞','藍洞'])add(z,'台服社群紀錄','forum',z==='藍洞'?'精靈痕跡*未定、蘑菇洞金幣*未定、魔像洞印章*未定':'金幣*未定、徽章符文*未定、符文碎片*未定'+(z==='紫洞'?'、巨大符文碎片*未定':''))
 function lootPage(){return heading('book','掉落物圖鑑')+(kr?'':'<a href="#chance" class="pill">台服機率與個人實測 →</a>')+'<p>'+(kr?'<a href="?kr#news/3609839">12/28 鑰匙替換與舊箱限制 →</a><br>韓服 S2 歷史紀錄與 S3 官方資料（12/22 查核，韓國時間，名稱暫譯）。S3 地下城已開放，列出取得時的最低數量。依官方時程，巨人之墓首領與倫達新區自 12/21 06:00 開放。倫達新舊區每週共用 3 次通關獎勵，首次新區週結算為 12/28 06:00。特殊品項非必得。倫達重複通關時提高難度或組隊可提升特殊掉落機會，公告未列百分比。':'台服 S1 · 冬季慶典已開放至 12/30 05:59，印章同服共用，每天 06:00 重置。巴里一般通關每角色每週最多領 3 次，限時獎勵各階首次達成領 1 次，每區週結算取最高通關難度，社群項目待官方確認。')+' 特殊掉落不保證取得。</p><div class="filters"><input id="find" type="search" placeholder="搜尋道具、地圖或副本" aria-label="搜尋掉落物" oninput="results()"><select id="zone" aria-label="掉落地點" onchange="results()"><option value="">全部地點</option>'+[...new Set(listedLoot.map(x=>x[0]))].map(x=>'<option>'+x+'</option>').join('')+'</select><select id="mode" aria-label="取得方式" onchange="results()"><option value="">取得方式</option>'+[...new Set(listedLoot.map(x=>x[1]))].map(x=>'<option>'+x+'</option>').join('')+'</select></div><div id="found"></div>'}
 function results(){let q=$('#find').value.toLowerCase().trim().split(/\s+/),a=listedLoot.filter(r=>r[0].includes($('#zone').value)&&r[1].includes($('#mode').value)&&q.every(x=>r.join(' ').toLowerCase().includes(x)))
-$('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({s1Rewards:'台服官方',krUpdate23:'韓服預告',krUpdate17:z.includes('預告')?'韓服預告':'韓服官方',p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',mysticReports:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方',fairy16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
+$('#found').innerHTML='<p>'+a.length+' / '+listedLoot.length+' 筆</p><div class="box">'+a.map(row=>{const [z,m,x,n,k]=row;return '<div class="item drop"><strong>'+x+'<small>'+z+' · '+m+'</small></strong>'+(kr?'':'<a class="tag" href="#chance/'+loot.indexOf(row)+'">實測</a>')+'<b>× '+n+'</b><a class="tag" target="_blank" rel="noopener" href="'+(sources[k]||forum)+'">'+({cake23Copy:'台服轉錄',s1Rewards:'台服官方',krUpdate23:'韓服預告',krUpdate17:z.includes('預告')?'韓服預告':'韓服官方',p46:'韓 11/19',p48:'韓 11/05',oq5:'韓 06/25',forum:'台服社群',v1:'台服社群',v4:'台服社群',mysticReports:'台服社群',patch:'台服官方',abyssTW:'台服官方',dec2:'台服官方',snowShop16:'台服官方',fairy16:'台服官方'}[k])+' ↗</a></div>'}).join('')+(a.length?'':'<p>未收錄此組合，請更換篩選條件。</p>')+'</div>'}
 const period=2175*60000,duration=900000
 const tw=t=>new Date(t+28800000).toISOString().slice(0,16),stamp=t=>tw(t).replace('T',' '),ms=x=>Date.parse(x+'+08:00')
 function cutoff(t){let d=new Date(t+28800000),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()+(10-d.getUTCDay())%7, -2);return b<=t?b+604800000:b}
 function maintenanceHint(now){
- if(kr||now>=ms('2026-12-24T00:00')||ms(anchorData.reset)>ms('2026-12-23T06:00'))return ''
- const before=now<ms('2026-12-23T06:00')
- return '<p>12/23 預定維護 06:00～09:30（台灣時間，社群轉錄）。'+(before?'06:00 起停止沿用本週校準。':'前一週校準已停用，實際開服時間待確認。')+'請在開服後依遊戲地圖重新校準，預定開服時間不能當作開洞時間。</p>'+link('twMaint23')+'　'+link('twMaintCopy23')
+ if(kr||now>=ms('2026-12-30T06:00')||anchorData.reset!=='2026-12-23T09:15')return ''
+ return '<p>12/23 09:15 台服維護結束（愛爾琳網轉錄）。尚無可核對的開洞時間。請使用開服後的遊戲地圖預告或實測，勿輸入開服時間或網站預測。</p>'+link('twMaint23')+'　'+link('twMaintCopy23')
 }
 function tracking(){let m=get('manual')[0],a=anchorData.time?ms(anchorData.time):0,t=Math.max(m||0,a||0),now=Date.now()
 if(!t||t>=cutoff(now)||t<ms(anchorData.reset)||now>=cutoff(t)||t>now+3600000)return null
@@ -89,6 +88,10 @@ add('秘術地下城','級別提升 · S1 玩家回報','mysticReports','對應�
 add('秘術地下城','發現的戰利品 · S1 玩家回報','mysticReports','金幣*數量不定、★8 超越的精髓*機率未明、高階秘術地下城次元鑰匙*機率未明')
 // Append milestones so existing local sample IDs and numeric links stay stable.
 for(const pct of [25,50,75,100])add('深淵','S1 · 進度 '+pct+'%','s1Rewards','精靈的痕跡*'+(pct===100?900:700))
+for(const zone of ['地下城','狩獵場'])for(const n of [1,3,5]){
+ const mode='慶典蛋糕 · '+(zone==='狩獵場'?'B 級以上 ':'')+'累計 '+n+' 次（每服一次，1/6 05:59 截止）'
+ add(zone,mode,'cake23Copy','雪花餅乾*3'+(zone==='狩獵場'&&n===1?'、砂糖*5':''))
+}
 }else{for(let i=loot.length-1;i>=0;i--)if(loot[i][4]==='forum')loot.splice(i,1)
 const dungeon=(zone,mode,items)=>add('S3 已實裝 · '+zone,'12/17 · '+mode,'krUpdate17',items)
 dungeon('一般地下城','基本','魔物討伐證明*10、賽季經驗*100、未知靈魂碎片*1')

@@ -2,6 +2,12 @@ const kr=new URLSearchParams(location.search).has('kr')
 const base='https://alexdachentw.github.io/Mabinogi-Mobile-Guide/'
 const hub=location.hostname.endsWith('github.io')?'../':base
 Object.assign(sources,{
+ packs23:'https://forum.nexon.com/mabinogimobiletw/7125?threadId=3610438',packs23Copy:'https://erinn.tw/notices/3610438',
+ patch23:'https://forum.nexon.com/mabinogimobiletw/7127?threadId=3610437',patch23Copy:'https://erinn.tw/notices/3610437',
+ cake23:'https://forum.nexon.com/mabinogimobiletw/7126?threadId=3610441',cake23Copy:'https://erinn.tw/notices/3610441',
+ xmas23:'https://forum.nexon.com/mabinogimobiletw/7126?threadId=3610443',xmas23Copy:'https://erinn.tw/notices/3610443',
+
+ mageFix23:'https://forum.nexon.com/mabinogimobiletw/7125?threadId=3605184',mageFix23Copy:'https://erinn.tw/notices/3605184',
  s1Rewards:'https://forum.nexon.com/MabinogiMobileTW/board_view?board=7127&thread=3586805',
  twMaint23:'https://forum.nexon.com/mabinogimobiletw/7125?threadId=3610469',twMaintCopy23:'https://erinn.tw/notices/3610469',
  house16:'https://tw.nexon.com/mabinogimobile/home/news/notice/3605132',houseCopy:'https://erinn.tw/notices/3605132',
@@ -83,7 +89,11 @@ const twNews=`
 11.25|活動|已截止・愛麗沙的歡迎回歸出席簿・七日獎勵|returnGift returnCopy|台服 S1，2026/11/25 維護後至 12/23 05:59（台灣時間）。依愛爾琳網轉錄，可信度中等。|開啟條件｜至少 14 日未登入且已完成「戰鬥的技術」。在安全區登入或移動後查看選單的出席簿。每天 06:00 後可接續下一天，未在期限內完成的天數無法補領。|第 1～4 天｜依序為小銀幣箱 20 個、時裝票券 10 張、粗糙的星光稜晶 1 個、染色劑 5 個。|第 5～7 天｜依序為強化再燃燒催化劑 2 個、金幣 10 萬、史詩鍊金術再燃燒催化劑 1 個。每服一次，跳過畫面仍寄到伺服器郵件。領取後無法轉移角色，限時品從寄送起計算。
 12.28|預告|喜氣羊羊・新年任務與庫漢跨年煙火|update16 newYearCopy|台服 S1 預告，依 12/16 更新日誌的社群轉錄整理，可信度中等。以下使用台灣時間，維護結束時間待公告。|任務路線｜先完成主線「猛藥的材料」。12/28 維護後到庫漢北側月之門後方找失去記憶的鬼火，白天會看到羊。完成「需要溫暖」後改到庫漢海邊找喜氣羊羊。|每日獎勵｜12/30 06:00 起完成「漸長的溫暖」後，可做「更溫暖一點」。每角色每天一次，06:00 重置。元旦另有裝飾選擇箱任務，兩者前置相同。|跨年倒數｜2026/12/31 23:58 至 2027/01/03 00:15。完成「前往庫漢」後，從任務區按鈕進入庫漢外海。野外首領或狩獵場可能看不到入口。23:59～00:01 倒數與煙火，00:02～00:10 轉入日出。
 12.16|公告|My Home 冬季晚宴與喜氣羊羊・家具單價及套組比較|house16 houseCopy|台服 S1，12/16 維護後開賣，至 2027/01/13 05:59（台灣時間）。商城的「裝扮 → My Home」提供單件購買，「套組 → 特殊」提供三款雪花家具組。|選購提醒｜若只需要一張桌子與四把椅子，單買共 1,200 M幣。需要五桌十五椅時，套組 II 比逐件購買省 1,650 M幣。購買後無法取消或退換。
-12.22|維護|12/23 維護・友情袋與小銀幣箱補發說明|twMaint23 twMaintCopy23|台服 S1，2026/12/22 18:00 公告。依愛爾琳網轉錄，可信度中等。以下均為台灣時間，實際開服與補發進度待確認。|預計修正與補發｜部分地下城、深淵、團隊副本與合作活動漏發的 S1 友情袋將另補。已購買暗黑術士職業等級挑戰套組 1 而短少小銀幣箱的玩家，預計補足差額。兩項均未列固定補發數量，與全體維護補償分開。|其他修正｜預計修正「前往另一個深淵」中伊菲登場後利斯塔停住的問題，以及璀璨誓言時裝幸運箱直式商品圖顯示不全。|已截止｜製作收集裝飾、14 日出席、愛麗沙回歸、貓咪背包、冒險挑戰、公會出席六項活動已於 12/23 05:59 截止。聖騎士更新紀念套組 I～III、空氣感長波浪燙及雙丸子長髮套組同時停售。維護期間無法登入。
+12.22|維護|12/23 09:15 開服・維護補償期限|twMaint23 twMaintCopy23|台服 S1，12/22 18:00 發布，12/23 09:19 修訂。依愛爾琳網轉錄，可信度中等。台灣時間 06:00 開始維護，較原訂 09:30 提早 15 分鐘結束。|已截止｜製作收集裝飾、14 日出席、愛麗沙回歸、貓咪背包、冒險挑戰、公會出席六項活動已於 12/23 05:59 截止。聖騎士更新紀念套組 I～III、空氣感長波浪燙及雙丸子長髮套組同時停售。維護期間無法登入。
+12.23|更新|暗黑術士小銀幣箱已補差額・友情袋修正|patch23 patch23Copy mageFix23 mageFix23Copy|台服 S1 已更新，12/23 06:00 更新日誌與 09:20 商品修訂，依社群轉錄，可信度中等。|挑戰套組 1｜修正前已領取的職業等級 15 獎勵從 3 箱調為 30 箱，差額 27 箱。等級 25 從 4 箱調為 40 箱，差額 36 箱。兩項都曾少領才合計補 63 箱。差額已寄到伺服器信箱，先確認登入角色。|其他修正｜已修正部分副本及合作活動無法取得 S1 友情袋的問題，漏發另補，尚未確認寄送完成。另修正「前往另一個深淵」利斯塔停住、直式時裝幸運箱圖片不全，並調整 Windows 安全更新相容性。
+12.23|公告|冬季德卡五階套組與傳遞心意六項任務|packs23 packs23Copy|台服 S1 已上架，12/23 06:00 公告，依愛爾琳網轉錄，可信度中等。兩款均售至 2027/01/13 05:59。連續套組須逐階購買，挑戰套組需另解任務。遊戲內貨幣購買後無法取消。
+12.23|活動|慶典蛋糕・雪花餅乾與鹿妖精時裝|cake23 cake23Copy|台服 S1 活動已開放。12/23 06:00 公告，依愛爾琳網轉錄，可信度中等。從選單進入活動分頁，完成挑戰後手動領取禮物。雞蛋、牛奶和砂糖可在堤爾克那及杜巴頓取得。
+12.23|預告|聖誕 On-Time・12/24、12/25 分日領取|xmas23 xmas23Copy|台服 S1，12/23 08:10 第三版，依愛爾琳網轉錄，可信度中等。請於當日登入並到活動頁領取，逾日不能補領。
 `.trim().split('\n').map(s=>s.split('|'))
 const rows=kr?krRows:twRows,news=kr?krNews:twNews
 

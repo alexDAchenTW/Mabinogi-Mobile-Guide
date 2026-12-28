@@ -15,7 +15,7 @@ function globalResults(q){
  const {classes,runes}=JSON.parse($('#data').textContent),{recipes,trades}=JSON.parse($('#life-data').textContent)
  const match=(...a)=>a.some(v=>String(v||'').toLowerCase().includes(q.toLowerCase()))
  const hits=[
- ['guide',classes.filter(c=>match(c.name,c.kr))],
+ ['guide',classes.filter(c=>match(c.name,c.kr,...(c.aliases||[])))],
  ['catalog',runes.filter(r=>match(r.name,r.cls,r.kr,r.effect))],
  ['craft',recipes.filter(r=>match(r.name))],
  ['materials',recipes.filter(r=>r.materials.some(m=>match(m.name)))],

@@ -232,7 +232,7 @@ window.showCollection=function(v,q){
    if(v==='craft')document.getElementById('lifeClearCraft').click();
    const target=document.getElementById(fields[v]);target.value=q;
    target.dispatchEvent(new Event('input',{bubbles:true}));
-   if(v==='guide'){let n=C.findIndex(c=>c.name===q);if(n>=0){active=n;bi=0;editing=false}}
+   if(v==='guide'){let n=C.findIndex(c=>c.name===q||(c.aliases||[]).includes(q));if(n>=0){active=n;bi=0;editing=false}}
  }
  updateView(v,true)
 }
